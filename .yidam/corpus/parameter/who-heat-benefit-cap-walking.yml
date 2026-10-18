@@ -1,0 +1,21 @@
+class: parameter
+label: WHO HEAT walking benefit cap
+description: |
+  The cap on the mortality risk reduction from walking in [WHO HEAT](../model/who-heat.yml): 30%.
+  [verified] It is an advisory-group decision informed by inspecting the meta-analyses, not a
+  fitted estimate. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9, p. 29, and Table 1, p. 30.
+properties:
+  symbol: benefit_cap_walking
+  value: 30
+  unit: "%"
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

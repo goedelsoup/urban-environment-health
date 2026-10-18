@@ -1,0 +1,23 @@
+class: parameter
+label: CNOSSOS-EU rolling noise coefficient B_R, category 1, 250 Hz
+description: |
+  The [CNOSSOS-EU rolling noise emission](../source-term/cnossos-rolling-noise.yml) coefficient
+  B_R (the slope with lg(v_m/v_ref)) for category 1 (light motor vehicles) in the 250 Hz octave
+  band: 38.9. [verified] The table states no unit; L_WR is a sound power level in dB.
+  Source: [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), Table F-1 as replaced.
+properties:
+  symbol: B_R
+  value: 38.9
+  unit: unstated
+  distribution: point
+  basis: standard
+  vehicle_class: category 1 (light motor vehicles)
+  octave_band_hz: 250
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2021-1226-cnossos-amendment.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

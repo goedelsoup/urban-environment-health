@@ -1,0 +1,21 @@
+class: parameter
+label: EMEP/EEA Tier 2 PM2.5 mass fraction, tyre wear
+description: |
+  The Tier 2 mass fraction of tyre wear TSP that is PM2.5, behind the [road vehicle non-exhaust
+  PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.42. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-5.
+properties:
+  symbol: "f_T,PM2.5"
+  parameter_set: Tier 2
+  value: 0.42
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

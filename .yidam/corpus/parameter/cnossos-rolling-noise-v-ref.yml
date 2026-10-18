@@ -1,0 +1,21 @@
+class: parameter
+label: CNOSSOS-EU rolling noise reference speed v_ref
+description: |
+  The reference speed v_ref of the [CNOSSOS-EU rolling noise
+  emission](../source-term/cnossos-rolling-noise.yml) formula, L_WR = A_R + B_R·lg(v_m/v_ref) +
+  ΔL_WR: 70 km/h. [verified]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), Annex §2.2.3.
+properties:
+  symbol: v_ref
+  value: 70
+  unit: km/h
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

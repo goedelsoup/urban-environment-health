@@ -1,0 +1,21 @@
+class: parameter
+label: WHO HEAT walking reference volume
+description: |
+  The walking reference volume in [WHO HEAT](../model/who-heat.yml), the volume at which the
+  relative risk applies: 168 minutes/week, for 52 weeks a year, matching the 11.25 MET-h/week
+  common exposure of the meta-analysis. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9 and §3.9.3, pp. 29–30, and Table 1.
+properties:
+  symbol: reference_volume_walking
+  value: 168
+  unit: minutes/week
+  distribution: point
+  basis: derived
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

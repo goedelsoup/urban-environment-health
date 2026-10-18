@@ -1,0 +1,23 @@
+class: parameter
+label: EMEP/EEA Tier 1 PM2.5 factor, tyre and brake wear, passenger cars
+description: |
+  The Tier 1 PM2.5 emission factor for tyre and brake wear combined (1.A.3.b.vi), passenger cars,
+  behind the [road vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml)
+  term: 0.0093 g km-1 vehicle-1, 95% CI 0.0034–0.0150. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-1.
+properties:
+  symbol: EF_PM2.5 (1.A.3.b.vi)
+  parameter_set: Tier 1
+  value: 0.0093
+  unit: g km-1 vehicle-1
+  distribution: point
+  basis: standard
+  vehicle_class: passenger cars
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

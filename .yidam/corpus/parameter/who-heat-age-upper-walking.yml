@@ -1,0 +1,20 @@
+class: parameter
+label: WHO HEAT walking age band, upper bound
+description: |
+  The highest age to which [WHO HEAT](../model/who-heat.yml)'s walking module applies: 74 years,
+  of a 20–74 band. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), Table 1, p. 30.
+properties:
+  symbol: age_upper_walking
+  value: 74
+  unit: years
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

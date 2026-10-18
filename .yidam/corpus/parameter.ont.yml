@@ -1,0 +1,77 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One published value a model or a source term takes: a coefficient, an emission factor, a
+  relative risk, a reference condition. The node holds the value as its source states it, in
+  the source's unit, with the source cited by link. The shape is the one shared across the
+  city-engine family, so one generator can read every corpus; this corpus adds a `parameter-of`
+  edge to source-term and two properties, and renames nothing.
+properties:
+  - name: symbol
+    type: string
+    required: true
+    retrievable: true
+    description: The symbol or name the source gives the value (v_ref, EF_TSP,T, RR_walking).
+  - name: parameter_set
+    type: string
+    retrievable: true
+    description: The named set the source publishes the value in, when it publishes several to be used separately (Tier 1, Tier 2). Absent when there is one.
+  - name: value
+    type: number
+    description: The point value, as the source states it.
+  - name: lower
+    type: number
+    description: The lower end of a range that is the value's distribution.
+  - name: upper
+    type: number
+    description: The upper end of a range that is the value's distribution.
+  - name: spread
+    type: number
+    description: The spread of a normal distribution (its standard deviation).
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The unit as the source states it; `dimensionless` for a pure number, `unstated` if the source gives none.
+  - name: distribution
+    type: string
+    required: true
+    values: [point, normal, uniform, swept, observed-range]
+    description: How the value is given.
+  - name: basis
+    type: string
+    required: true
+    values: [fitted, chosen, standard, derived]
+    description: Where the value comes from — fitted to data, chosen by the model's authors, fixed by a standard, or derived from other values.
+  - name: vehicle_class
+    type: string
+    retrievable: true
+    description: The vehicle class the source publishes the value for (CNOSSOS-EU category 1; EMEP/EEA passenger cars). A local addition to the family shape.
+  - name: octave_band_hz
+    type: number
+    description: The octave band, by centre frequency in Hz, a per-band coefficient is given for. A local addition to the family shape.
+  - name: standing
+    type: claim
+    description: The evidence standing of the value as stated.
+edge_policy: characteristic
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model the value belongs to.
+  - relationship: parameter-of
+    target: source-term
+    direction: out
+    description: The source term the value belongs to. A local addition; a family generator reading `parameter-of` to model does not see these, by design.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: The finding that fitted the value.
+  - relationship: expresses
+    target: population
+    direction: out
+    description: The population the value is published for.

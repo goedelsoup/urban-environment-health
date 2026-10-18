@@ -1,0 +1,23 @@
+class: parameter
+label: EMEP/EEA Tier 2 TSP factor, tyre wear, medium ICE passenger car
+description: |
+  The Tier 2 TSP emission factor for tyre wear from a medium ICE passenger car, behind the [road
+  vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.0107 g/km,
+  uncertainty range 0.0067–0.0162 g/km, quality code B. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-4.
+properties:
+  symbol: "EF_TSP,T"
+  parameter_set: Tier 2
+  value: 0.0107
+  unit: g/km
+  distribution: point
+  basis: standard
+  vehicle_class: passenger cars – ICE – medium
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
