@@ -1,14 +1,18 @@
 class: dose-response
 label: Kelly et al. 2014 — walking and all-cause mortality
 description: |
-  The relative risk of all-cause mortality for 11.25 MET-hours a week of walking, from Kelly
-  et al.'s 2014 meta-analysis: RR 0.89 (95% CI 0.83–0.96). [inference] Recalled, not yet read.
-  WHO HEAT is understood to use this estimate, at a reference of 168 minutes of walking a
-  week. HEAT is understood to scale it linearly with dose and to cap the benefit at a 30% risk
-  reduction. [inference] [open] Both are to be verified against the HEAT methods document
-  before cataloguing, as the elector asked. Kelly et al. themselves reported that the
-  underlying relation is non-linear, with the steepest gains at low doses. So the linear form
-  recorded here is HEAT's simplification, not the shape of the evidence. [inference]
+  The relative risk of all-cause mortality for 11.25 MET-hours a week of walking, adjusted for
+  other physical activity, from Kelly et al.'s 2014 meta-analysis: RR 0.89 (95% CI 0.83–0.96).
+  It pools 18 results from 14 cohorts healthy at baseline, with 280,000 participants and
+  2.6 million person-years. [verified] The point estimates assumed a linear relation, and
+  log-linear and power transforms moved the pooled walking RR only within 0.89–0.90.
+  [verified] The paper's own dose–response analysis finds the benefit slows after about
+  8 MET-h/week, so the linear form recorded here is a modelling choice at the standard dose,
+  not the shape of the evidence. [verified]
+  Source: [Kelly et al. 2014](../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md).
+  WHO HEAT applies this estimate linearly, at a reference of 168 minutes of walking a week, and
+  caps the benefit at a 30% risk reduction. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md).
 properties:
   functional_form: linear
   relative_risk: 0.89
@@ -16,16 +20,22 @@ properties:
   ci_upper: 0.96
   increment: 11.25
   increment_unit: MET-h/week
-  exposure_range: "[open] adult walking volumes in the pooled cohorts, not yet read"
+  exposure_range: walking volumes of about 1–70 MET-h/week across the pooled cohorts; benefit slows after about 8 MET-h/week
   averaging_period: week
   counterfactual: no walking
-  standing: inference
+  standing: verified
 links:
   - target: ../exposure/walking-met-hours.yml
     relationship: takes-dose-of
     claim_tag: inference
+    source: kelly-2014-walking-cycling-mortality-meta-analysis
   - target: ../health-outcome/all-cause-mortality.yml
     relationship: predicts-risk-of
     claim_tag: inference
+    source: kelly-2014-walking-cycling-mortality-meta-analysis
+  - target: ../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

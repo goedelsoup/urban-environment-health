@@ -2,7 +2,10 @@ class: exposure-pathway
 label: Walking and all-cause mortality — the active-travel benefit
 description: |
   Trips made on foot add physical activity, and regular activity lowers all-cause mortality.
-  [inference] Recalled, not yet read. This is a benefit pathway with a behavioural exposure, so
+  [inference] The size of the effect is an 11% lower risk at 11.25 MET-h/week of walking.
+  [verified] Source: [Kelly et al. 2014](../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md),
+  through the dose-response the pathway is quantified by. The chain itself is recalled, not
+  yet read. This is a benefit pathway with a behavioural exposure, so
   it originates in no source term. The dose comes from travel-demand's mode shares. The same
   walker also inhales a dose of traffic pollution and runs a crash risk. Both are held as harm
   pathways on the same footing (crash injury is in traffic-design), so a net effect can be
@@ -19,7 +22,8 @@ properties:
       magnitude: -11
       unit: percent change in relative risk at 11.25 MET-h/week of walking
       horizon: long-run
-      claim_tag: inference
+      claim_tag: verified
+      source: kelly-2014-walking-cycling-mortality-meta-analysis
   standing: inference
 links:
   - target: ../exposure/walking-met-hours.yml
@@ -31,5 +35,7 @@ links:
   - target: ../dose-response/kelly-2014-walking-all-cause-mortality.yml
     relationship: quantified-by
     claim_tag: inference
+  - target: ../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md
+    relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of

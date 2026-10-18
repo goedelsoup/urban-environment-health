@@ -1,41 +1,54 @@
 class: finding
 label: ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts
 description: |
-  The ELAPSE pooled analysis of eight European cohorts (Strak et al., BMJ 2021) covered about
-  325,000 adults. It found a hazard ratio for natural-cause mortality of about 1.13 per 5 µg/m³
-  of annual PM2.5 at the residential address. [inference] Exposure was assigned from a
-  Europe-wide hybrid land-use regression model for 2010. [inference] Associations persisted
-  below the then EU limit value, the US standard and WHO's 2005 guideline value. That
-  low-exposure evidence is part of what moved the 2021 guideline value down. [inference]
-  Recalled, not yet read. Restated per 10 µg/m³ the estimate is about 1.28, steeper than the
-  pooled global meta-analysis. [inference] [open] Whether the difference reflects the
-  low-exposure range, the European setting or the exposure model is not settled here. It
-  supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
-  attributed to traffic, since it measured mass from all sources. [inference]
-  It measures the annual PM2.5 exposure, because its exposure assessment assigned that dose to
-  every participant's address. It observes natural-cause mortality, because that is the outcome
-  whose deaths it counted. [inference]
+  The ELAPSE pooled analysis of eight cohorts from six European countries (Strak et al., BMJ
+  2021) followed 325,367 adults for a mean 19.5 years and observed 47,131 deaths. [verified]
+  The hazard ratio for natural-cause mortality was 1.130 (95% CI 1.106–1.155) per 5 µg/m³ of
+  annual PM2.5 at the baseline residential address. [verified] Exposure was assigned from a
+  Western Europe-wide land-use regression model for 2010, with satellite-derived and
+  chemical-transport-model predictors alongside land use and road traffic. [verified]
+  Associations stayed positive and significant when all observations above 12 µg/m³ were
+  removed, and were steeper at low concentrations, levelling off at high ones. [verified]
+  Source: [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md).
+  That low-exposure evidence is part of what moved WHO's 2021 guideline value down.
+  [inference] Restated per 10 µg/m³ the estimate is about 1.28, steeper than Chen & Hoek's
+  pooled 1.08. [inference] The authors suggest one reason: baseline-year exposure gave clearly
+  smaller estimates, so the 2010 exposure may overstate the effect. [verified] [open] Whether
+  the remaining difference reflects the low-exposure range, the European setting or the
+  exposure model is not settled here.
+  It supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
+  attributed to traffic, since it measured mass from all sources. [inference] It measures the
+  annual PM2.5 exposure, because its exposure assessment assigned that dose to every
+  participant's address. It observes natural-cause mortality (ICD-10 A00–R99), because that is
+  the outcome whose deaths it counted. [verified]
 properties:
   method: cohort
   effect_value: 1.13
   effect_unit: hazard ratio for natural-cause mortality per 5 µg/m³ annual PM2.5
   conditions: |
-    Eight cohorts in European countries, mostly enrolled from the 1990s to the 2000s, with
-    exposure assigned at baseline address for 2010. [inference] Mean exposures were mostly
-    below 20 µg/m³. [inference]
-  standing: inference
+    Eight cohorts in Sweden, Denmark, France, the Netherlands, Germany and Austria, recruited
+    mostly in the 1990s or 2000s; the Austrian cohort is 45% of participants. Exposure was
+    assigned at baseline address for 2010. [verified] Nearly all participants were below
+    25 µg/m³, more than 50,000 below 12 and more than 25,000 below 10. [verified] [open] The
+    paper gives no common study period, so `study_period` is not held.
+  standing: verified
 links:
   - target: ../exposure-pathway/traffic-pm25-mortality.yml
     relationship: supports
     claim_tag: inference
   - target: ../jurisdiction/european-union.yml
     relationship: observed-in
-    claim_tag: inference
+    claim_tag: verified
+    source: strak-2021-elapse-pm25-mortality
   - target: ../exposure/pm25-annual-mean.yml
     relationship: measures
     claim_tag: inference
+    source: strak-2021-elapse-pm25-mortality
   - target: ../health-outcome/natural-cause-mortality.yml
     relationship: observes
     claim_tag: inference
+    source: strak-2021-elapse-pm25-mortality
+  - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

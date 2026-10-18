@@ -3,7 +3,10 @@ label: Road traffic noise and ischaemic heart disease
 description: |
   Tyre–road contact and propulsion emit sound, and that sound raises the noise level at the
   dwelling's façade. Chronic exposure, through stress responses and disturbed sleep, raises
-  the incidence of ischaemic heart disease. [inference] Recalled, not yet read. [open] The
+  the incidence of ischaemic heart disease. [inference] The size of the effect is 8% per 10 dB
+  Lden over about 40–80 dB. [verified] Source: [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md),
+  through the dose-response the pathway is quantified by. The chain is recalled, not yet
+  read. [open] The
   biological mechanism, through stress hormones, blood pressure and sleep fragmentation, is
   held only in prose.
 properties:
@@ -19,7 +22,8 @@ properties:
       magnitude: 8
       unit: percent increase in relative risk per 10 dB Lden
       horizon: long-run
-      claim_tag: inference
+      claim_tag: verified
+      source: van-kempen-2018-noise-cardiometabolic-review
   standing: inference
 links:
   - target: ../source-term/cnossos-rolling-noise.yml
@@ -34,5 +38,7 @@ links:
   - target: ../dose-response/who-eng-2018-road-noise-ihd.yml
     relationship: quantified-by
     claim_tag: inference
+  - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of

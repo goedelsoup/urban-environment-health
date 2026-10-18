@@ -3,7 +3,13 @@ label: Ischaemic heart disease incidence
 description: |
   New cases of ischaemic heart disease: angina, myocardial infarction and chronic IHD. This is
   the cardiovascular outcome WHO's 2018 noise guidelines rated as having the strongest evidence
-  for road traffic noise. [inference] Recalled, not yet read.
+  for road traffic noise. [inference] The review behind those guidelines found the most
+  comprehensive evidence for road traffic noise and IHD, and rated the evidence for IHD
+  incidence high. [verified] Source:
+  [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md).
+  ELAPSE uses ICD-10 I20–I25 for IHD. [verified] Source:
+  [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md). The list of conditions
+  is recalled, not yet read.
 properties:
   outcome_type: morbidity
   icd10: I20–I25
@@ -12,5 +18,9 @@ links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: baseline-rate-in
     claim_tag: inference
+  - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
+  - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
   - target: ../health-outcome.ont.yml
     relationship: instance-of

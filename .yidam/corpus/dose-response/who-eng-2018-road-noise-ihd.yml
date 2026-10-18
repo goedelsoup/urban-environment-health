@@ -3,10 +3,16 @@ label: WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence
 description: |
   The relative risk of incident ischaemic heart disease per 10 dB Lden of road traffic noise,
   from the systematic review behind WHO's 2018 Environmental Noise Guidelines for the European
-  Region: RR 1.08 (95% CI 1.01–1.15). [inference] Recalled, not yet read. WHO set its road
-  traffic guideline level of 53 dB Lden where this relation reaches a 5% relative risk
-  increase, which it took as the relevant risk. [inference] The evidence spans roughly
-  40–80 dB. [open] The exact range is not yet held.
+  Region: RR 1.08 (95% CI 1.01–1.15), over approximately 40–80 dB Lden. [verified] It combines
+  three cohort and four case-control studies, with 67,224 participants and 7,033 incident
+  cases, and the quality of evidence was rated high. [verified] The risk rises continuously
+  from about 50 dB Lden. [verified]
+  Source: [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md).
+  WHO set its road traffic guideline level of 53 dB Lden where this relation reaches a 5%
+  relative risk increase, which it took as the relevant risk. [inference] [open] That
+  derivation is in WHO's guideline document, not the review, and is not yet read. The form is
+  held as log-linear, the usual form for an RR per 10 dB; the review does not name it.
+  [inference]
 properties:
   functional_form: log-linear
   relative_risk: 1.08
@@ -14,16 +20,20 @@ properties:
   ci_upper: 1.15
   increment: 10
   increment_unit: dB Lden
-  exposure_range: "[open] roughly 40–80 dB Lden, not yet read"
+  exposure_range: approximately 40–80 dB Lden
   averaging_period: annual
   counterfactual: none named by the estimate; set by the model that applies it
-  standing: inference
+  standing: verified
 links:
   - target: ../exposure/road-traffic-noise-lden.yml
     relationship: takes-dose-of
     claim_tag: inference
+    source: van-kempen-2018-noise-cardiometabolic-review
   - target: ../health-outcome/ischaemic-heart-disease-incidence.yml
     relationship: predicts-risk-of
     claim_tag: inference
+    source: van-kempen-2018-noise-cardiometabolic-review
+  - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
