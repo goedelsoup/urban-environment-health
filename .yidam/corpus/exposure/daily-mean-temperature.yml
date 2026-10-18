@@ -8,10 +8,16 @@ description: |
   [verified] Source:
   [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
   It is computed as the mean of the daily maximum and minimum, or as the 24-hour average, at a
-  central monitor station. [verified] Same source. Within a
-  city, the urban heat island raises it above the rural reference that most time-series
-  studies use. [open] Whether those studies' estimates transfer to the higher intra-urban
-  temperatures this corpus would compute is not settled.
+  central monitor station. [verified] Same source.
+  Within a city the heat island raises it above the rural surroundings, so a curve fitted on
+  one temperature series does not read off directly against another. The exposure–response
+  functions used for 93 European cities were fitted on ERA5-Land at about 9 km, which covers
+  rural areas; the assessment that applied them to modelled 100 m urban temperatures corrected
+  those temperatures city by city first. [verified] Source:
+  [Iungman et al. 2023](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md). The
+  correction is in its supplement, which was not read.
+  [open] Whether a curve fitted on station or reanalysis temperature holds for the hotter
+  intra-urban temperatures this corpus would compute is not settled.
 properties:
   exposure_kind: environmental
   agent: daily mean temperature
@@ -23,6 +29,8 @@ links:
     relationship: received-by
     claim_tag: inference
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
+  - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
