@@ -7,8 +7,8 @@ foundational_type:
 description: |
   A computational or analytical model of some stage of an exposure pathway — an emission-factor
   model, a noise emission and propagation method, a dispersion or land-use regression model, an
-  urban climate model, a health-impact assessment — with its formulation in prose and its
-  parameters in structure.
+  urban climate model, a health-impact assessment — with its formulation in prose. Its
+  published values are `parameter` nodes that point to it.
 properties:
   - name: model_family
     type: string
@@ -23,11 +23,6 @@ properties:
     type: text
     prose: true
     description: The model's equations or procedure, in words or notation.
-  - name: parameters
-    type: parameter-table
-    description: |
-      Structured parameters an engine can read without a migration — a list of entries, each with
-      `name`, `value` or `distribution`, `unit`, `claim_tag` and `source`.
   - name: standing
     type: claim
     description: The evidence standing of the model.

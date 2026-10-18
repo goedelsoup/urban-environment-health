@@ -1,0 +1,22 @@
+class: parameter
+label: EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h
+description: |
+  The Tier 2 speed correction for tyre wear, behind the [road vehicle non-exhaust
+  PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term, at a mean speed V below 40 km/h:
+  1.39. [verified] Above 40 km/h it falls linearly with speed.
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), equation 5.
+properties:
+  symbol: S_T(V)
+  parameter_set: Tier 2
+  value: 1.39
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

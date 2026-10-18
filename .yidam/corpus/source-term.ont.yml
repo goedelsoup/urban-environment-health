@@ -26,11 +26,6 @@ properties:
   - name: input_from
     type: text
     description: The sibling corpus and class whose instances supply the source activity, aligned by gather.
-  - name: parameters
-    type: parameter-table
-    description: |
-      Structured values an engine can read — a list of entries, each with `name`, `value` or
-      `distribution`, `unit`, `claim_tag` and `source`.
   - name: standing
     type: claim
     description: The evidence standing of the source term.

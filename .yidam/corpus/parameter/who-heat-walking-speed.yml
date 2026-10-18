@@ -1,0 +1,20 @@
+class: parameter
+label: WHO HEAT walking reference speed
+description: |
+  The walking speed [WHO HEAT](../model/who-heat.yml)'s reference volume assumes: 4.8 km/hour.
+  [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9.3, p. 30.
+properties:
+  symbol: walking_speed
+  value: 4.8
+  unit: km/hour
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -42,12 +42,51 @@ Sorted by: kind, then alphabetically.
 | [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 29 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
-| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 4 | 0v / 3i / 0o | 0v / 3i / 0o | 32 |
-| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 5 | 6v / 0i / 1o | 2v / 1i / 0o | 69 |
+| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 4 | 0v / 4i / 0o | 0v / 3i / 0o | 29 |
+| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 5 | 6v / 0i / 1o | 2v / 1i / 0o | 43 |
+| [cnossos-rolling-noise-a-r-1000hz.yml](parameter/cnossos-rolling-noise-a-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 1000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-125hz.yml](parameter/cnossos-rolling-noise-a-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 125 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-2000hz.yml](parameter/cnossos-rolling-noise-a-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 2000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-250hz.yml](parameter/cnossos-rolling-noise-a-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 250 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-4000hz.yml](parameter/cnossos-rolling-noise-a-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 4000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-500hz.yml](parameter/cnossos-rolling-noise-a-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 500 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-63hz.yml](parameter/cnossos-rolling-noise-a-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 63 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-8000hz.yml](parameter/cnossos-rolling-noise-a-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 8000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-1000hz.yml](parameter/cnossos-rolling-noise-b-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 1000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-125hz.yml](parameter/cnossos-rolling-noise-b-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 125 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-2000hz.yml](parameter/cnossos-rolling-noise-b-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 2000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-250hz.yml](parameter/cnossos-rolling-noise-b-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 250 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-4000hz.yml](parameter/cnossos-rolling-noise-b-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 4000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-500hz.yml](parameter/cnossos-rolling-noise-b-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 500 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-63hz.yml](parameter/cnossos-rolling-noise-b-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 63 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-b-r-8000hz.yml](parameter/cnossos-rolling-noise-b-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 8000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-k-m.yml](parameter/cnossos-rolling-noise-k-m.yml) | parameter | CNOSSOS-EU rolling noise temperature coefficient K_m, category 1 | 3 | 1v / 0i / 0o | — | 22 |
+| [cnossos-rolling-noise-source-height.yml](parameter/cnossos-rolling-noise-source-height.yml) | parameter | CNOSSOS-EU road vehicle source height | 3 | 1v / 0i / 0o | — | 21 |
+| [cnossos-rolling-noise-tau-ref.yml](parameter/cnossos-rolling-noise-tau-ref.yml) | parameter | CNOSSOS-EU reference air temperature τ_ref | 3 | 1v / 0i / 0o | — | 20 |
+| [cnossos-rolling-noise-v-ref.yml](parameter/cnossos-rolling-noise-v-ref.yml) | parameter | CNOSSOS-EU rolling noise reference speed v_ref | 3 | 1v / 0i / 0o | — | 21 |
+| [road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml](parameter/road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml) | parameter | EMEP/EEA Tier 1 PM2.5 factor, road surface wear, passenger cars | 3 | 1v / 0i / 0o | — | 23 |
+| [road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml](parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml) | parameter | EMEP/EEA Tier 1 PM2.5 factor, tyre and brake wear, passenger cars | 3 | 1v / 0i / 0o | — | 23 |
+| [road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, road surface wear, medium ICE passenger car | 3 | 1v / 0i / 0o | — | 23 |
+| [road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, brake wear, medium ICE passenger car | 3 | 1v / 0i / 0o | — | 23 |
+| [road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, tyre wear, medium ICE passenger car | 3 | 1v / 0i / 0o | — | 23 |
+| [road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, brake wear | 3 | 1v / 0i / 0o | — | 21 |
+| [road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, road surface wear | 3 | 1v / 0i / 0o | — | 21 |
+| [road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, tyre wear | 3 | 1v / 0i / 0o | — | 21 |
+| [road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
+| [road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
+| [who-heat-age-lower-walking.yml](parameter/who-heat-age-lower-walking.yml) | parameter | WHO HEAT walking age band, lower bound | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-age-upper-walking.yml](parameter/who-heat-age-upper-walking.yml) | parameter | WHO HEAT walking age band, upper bound | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-benefit-cap-walking.yml](parameter/who-heat-benefit-cap-walking.yml) | parameter | WHO HEAT walking benefit cap | 3 | 2v / 0i / 0o | — | 21 |
+| [who-heat-build-up-years.yml](parameter/who-heat-build-up-years.yml) | parameter | WHO HEAT build-up time to full effect | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-cap-volume-walking.yml](parameter/who-heat-cap-volume-walking.yml) | parameter | WHO HEAT walking volume at the cap | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-reference-volume-walking.yml](parameter/who-heat-reference-volume-walking.yml) | parameter | WHO HEAT walking reference volume | 3 | 1v / 0i / 0o | — | 21 |
+| [who-heat-rr-cycling.yml](parameter/who-heat-rr-cycling.yml) | parameter | WHO HEAT cycling relative risk | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-rr-walking.yml](parameter/who-heat-rr-walking.yml) | parameter | WHO HEAT walking relative risk | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 3 | 1v / 0i / 0o | — | 20 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 2 | 0v / 2i / 2o | 0v / 1i / 0o | 33 |
-| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 3v / 3i / 1o | 1v / 0i / 0o | 133 |
-| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 3 | 3v / 3i / 1o | 0v / 1i / 0o | 92 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 2 | 0v / 2i / 2o | 0v / 1i / 0o | 24 |
+| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 3v / 3i / 1o | 1v / 0i / 0o | 42 |
+| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 3 | 3v / 3i / 1o | 0v / 1i / 0o | 41 |
 <!-- /REGEN -->
 
 ## Semantic index status

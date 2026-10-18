@@ -15,15 +15,6 @@ properties:
   source_kind: surface-radiative
   activity_unit: m² of surface
   input_from: "[open] none until land-cover ownership is settled"
-  parameters:
-    - name: albedo_fresh
-      value: 0.05
-      unit: dimensionless
-      claim_tag: inference
-    - name: albedo_weathered
-      distribution: uniform(0.10, 0.15)
-      unit: dimensionless
-      claim_tag: inference
   standing: inference
 links:
   - target: ../jurisdiction/european-union.yml

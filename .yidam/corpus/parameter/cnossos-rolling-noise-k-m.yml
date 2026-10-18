@@ -1,0 +1,22 @@
+class: parameter
+label: CNOSSOS-EU rolling noise temperature coefficient K_m, category 1
+description: |
+  The air-temperature coefficient K_m for category 1 (light motor vehicles) in the [CNOSSOS-EU
+  rolling noise emission](../source-term/cnossos-rolling-noise.yml) temperature correction
+  ΔL_W,temp = K_m·(τ_ref − τ): 0.08 dB/°C, applied on every octave band. [verified]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), Annex §2.2.3, equation 2.2.10.
+properties:
+  symbol: K_m
+  value: 0.08
+  unit: dB/°C
+  distribution: point
+  basis: standard
+  vehicle_class: category 1 (light motor vehicles)
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
