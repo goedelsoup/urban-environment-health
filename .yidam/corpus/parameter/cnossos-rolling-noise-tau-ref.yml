@@ -1,0 +1,20 @@
+class: parameter
+label: CNOSSOS-EU reference air temperature τ_ref
+description: |
+  The reference air temperature τ_ref of the [CNOSSOS-EU rolling noise
+  emission](../source-term/cnossos-rolling-noise.yml) coefficients: 20 °C. [verified]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), Annex §2.2.2–2.2.3.
+properties:
+  symbol: τ_ref
+  value: 20
+  unit: °C
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

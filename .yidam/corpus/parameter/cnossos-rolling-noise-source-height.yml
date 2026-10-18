@@ -1,0 +1,21 @@
+class: parameter
+label: CNOSSOS-EU road vehicle source height
+description: |
+  The height of the point source that represents each vehicle in the [CNOSSOS-EU rolling noise
+  emission](../source-term/cnossos-rolling-noise.yml) method: 0.05 m above the road surface.
+  [verified]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), Annex §2.2.2.
+properties:
+  symbol: source_height
+  value: 0.05
+  unit: m
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
