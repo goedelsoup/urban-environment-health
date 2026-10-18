@@ -41,13 +41,13 @@ Sorted by: kind, then alphabetically.
 | [all-cause-mortality.yml](health-outcome/all-cause-mortality.yml) | health-outcome | All-cause mortality | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
 | [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 29 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
-| [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 3 | 1v / 2i / 0o | 1v / 0i / 0o | 23 |
+| [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 4 | 0v / 3i / 0o | 0v / 3i / 0o | 32 |
 | [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 5 | 6v / 0i / 1o | 2v / 1i / 0o | 69 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 2 | 0v / 2i / 2o | 0v / 1i / 0o | 33 |
-| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 29 |
-| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 37 |
+| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 3v / 3i / 1o | 1v / 0i / 0o | 133 |
+| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 3 | 3v / 3i / 1o | 0v / 1i / 0o | 92 |
 <!-- /REGEN -->
 
 ## Semantic index status
