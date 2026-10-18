@@ -56,3 +56,7 @@ edges:
     target: population
     direction: out
     description: The population the relation was estimated on.
+  - relationship: supersedes
+    target: dose-response
+    direction: out
+    description: An earlier estimate of the same relation that this one replaces; the engine reads the current one.

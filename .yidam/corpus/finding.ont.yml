@@ -61,3 +61,11 @@ edges:
     target: context
     direction: out
     description: A condition under which the result was obtained.
+  - relationship: measures
+    target: exposure
+    direction: out
+    description: An exposure the result observes directly — a monitored concentration, a mapped noise level, an assigned residential dose.
+  - relationship: observes
+    target: health-outcome
+    direction: out
+    description: An outcome whose counts or rates the result reports.

@@ -12,6 +12,9 @@ description: |
   low-exposure range, the European setting or the exposure model is not settled here. It
   supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
   attributed to traffic, since it measured mass from all sources. [inference]
+  It measures the annual PM2.5 exposure, because its exposure assessment assigned that dose to
+  every participant's address. It observes natural-cause mortality, because that is the outcome
+  whose deaths it counted. [inference]
 properties:
   method: cohort
   effect_value: 1.13
@@ -27,6 +30,12 @@ links:
     claim_tag: inference
   - target: ../jurisdiction/european-union.yml
     relationship: observed-in
+    claim_tag: inference
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../health-outcome/natural-cause-mortality.yml
+    relationship: observes
     claim_tag: inference
   - target: ../finding.ont.yml
     relationship: instance-of

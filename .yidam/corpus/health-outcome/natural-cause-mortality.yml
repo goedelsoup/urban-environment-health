@@ -5,7 +5,8 @@ description: |
   [inference] This is the outcome the long-term PM2.5 cohort evidence and most time-series
   temperature studies report, because external causes are not expected to respond to the
   exposure. [inference] Recalled, not yet read. It is part of all-cause mortality, so the two
-  are never summed in one burden.
+  are never summed in one burden. It is subsumed by all-cause mortality because its ICD-10
+  range, A00–R99, lies inside all-cause's A00–Y98. [inference]
 properties:
   outcome_type: mortality
   icd10: A00–R99
@@ -13,6 +14,9 @@ properties:
 links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: baseline-rate-in
+    claim_tag: inference
+  - target: ../health-outcome/all-cause-mortality.yml
+    relationship: subsumed-by
     claim_tag: inference
   - target: ../health-outcome.ont.yml
     relationship: instance-of

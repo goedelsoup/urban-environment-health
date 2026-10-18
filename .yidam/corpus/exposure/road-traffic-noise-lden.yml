@@ -5,7 +5,10 @@ description: |
   dwelling. It is an annual-average A-weighted level, with 5 dB added to evening hours and
   10 dB to night hours. [inference] It is the indicator of the EU Environmental Noise
   Directive's strategic maps and of WHO's 2018 guideline levels. [inference] Recalled, not yet
-  read.
+  read. It co-occurs with annual PM2.5 because both are emitted by the same road traffic, so
+  the dwellings near busy roads that are loud also tend to be polluted. The correlations
+  reported at the address are moderate, not high. [inference] A burden that sums the two
+  pathways must allow for the overlap, or the confounding of each by the other.
 properties:
   exposure_kind: environmental
   agent: Lden
@@ -15,6 +18,9 @@ properties:
 links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: received-by
+    claim_tag: inference
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: co-occurs-with
     claim_tag: inference
   - target: ../exposure.ont.yml
     relationship: instance-of

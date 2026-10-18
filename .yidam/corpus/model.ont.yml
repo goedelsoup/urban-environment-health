@@ -49,3 +49,7 @@ edges:
     target: burden-measure
     direction: out
     description: The burden measure the model's output is expressed in.
+  - relationship: feeds
+    target: model
+    direction: out
+    description: A model that takes this model's output as its input — the next stage of a forward chain.

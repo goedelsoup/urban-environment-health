@@ -27,3 +27,7 @@ edges:
     target: population
     direction: out
     description: A population whose baseline incidence of the outcome a burden calculation multiplies.
+  - relationship: subsumed-by
+    target: health-outcome
+    direction: out
+    description: A broader outcome this one is part of; a burden never sums an outcome with one that subsumes it.

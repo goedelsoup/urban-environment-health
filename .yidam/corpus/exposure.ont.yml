@@ -34,3 +34,7 @@ edges:
     target: population
     direction: out
     description: A group that receives the dose — the equity question.
+  - relationship: co-occurs-with
+    target: exposure
+    direction: out
+    description: An exposure correlated with this one in the same people, usually through a shared source; a multi-exposure burden must allow for the overlap.
