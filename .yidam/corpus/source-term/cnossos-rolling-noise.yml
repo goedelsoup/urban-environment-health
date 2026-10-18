@@ -2,12 +2,25 @@ class: source-term
 label: CNOSSOS-EU rolling noise emission
 description: |
   The sound power a vehicle emits from tyre–road contact, as a function of speed, by the
-  CNOSSOS-EU method. The EU made CNOSSOS-EU the common method for strategic noise mapping by
-  Directive (EU) 2015/996. [inference] Recalled, not yet read. For light vehicles, rolling noise
-  dominates propulsion noise above roughly 30–40 km/h. That is why speed limits and road
-  surfaces, not engines, are the main levers on urban road noise. [inference] The coefficients
-  are given per octave band and vehicle category in the directive's annex. [open] None are
-  held yet.
+  CNOSSOS-EU method. Commission Directive (EU) 2015/996 replaced Annex II of Directive
+  2002/49/EC with these methods, to be used from 31 December 2018. [verified] Each vehicle is a
+  point source 0.05 m above the road, at the lower of the road's and its category's legal speed
+  limit, and its sound power per octave band is the energetic sum of rolling and propulsion
+  noise. Rolling noise is L_WR = A_R + B_R·lg(v_m/70 km/h) + ΔL_WR, where the corrections are
+  for road surface, studded tyres, acceleration and air temperature. The coefficients hold
+  for the reference conditions: constant speed, flat and dry road, 20 °C, a virtual reference
+  surface averaging DAC 0/11 and SMA 0/11 aged 2–7 years, and no studded tyres. Rolling noise
+  falls as air temperature rises, by 0.08 dB/°C for light vehicles. [verified]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.2.
+  The coefficients below are for category 1 (light motor vehicles), from the table as
+  replaced by Delegated Directive (EU) 2021/1226. [verified]
+  Source: [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), Table F-1.
+  Computed from that table's category 1 coefficients at reference conditions, A-weighted and
+  summed over the octave bands, rolling noise exceeds propulsion noise from about 26 km/h,
+  whether the bands run 63 Hz–8 kHz or 125 Hz–4 kHz. At 50 km/h it is about 7 dB higher.
+  [inference] So at urban speeds the levers are speed and road surface, not engines.
+  [inference] [open] Whether the 2021 amendment widened the 2015 text's 125 Hz–4 kHz band range
+  for road sources was not confirmed.
 properties:
   emitted_quantity: sound power level (rolling)
   source_kind: rolling-noise
@@ -19,11 +32,102 @@ properties:
     - name: reference_speed
       value: 70
       unit: km/h
-      claim_tag: inference
-  standing: inference
+      claim_tag: verified
+      source: eu-2015-996-cnossos-eu-directive
+    - name: temperature_coefficient_category_1
+      value: 0.08
+      unit: dB/°C
+      claim_tag: verified
+      source: eu-2015-996-cnossos-eu-directive
+    - name: A_R_category_1_63hz
+      value: 83.1
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_125hz
+      value: 89.2
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_250hz
+      value: 87.7
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_500hz
+      value: 93.1
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_1000hz
+      value: 100.1
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_2000hz
+      value: 96.7
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_4000hz
+      value: 86.8
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: A_R_category_1_8000hz
+      value: 76.2
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_63hz
+      value: 30.0
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_125hz
+      value: 41.5
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_250hz
+      value: 38.9
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_500hz
+      value: 25.7
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_1000hz
+      value: 32.5
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_2000hz
+      value: 37.2
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_4000hz
+      value: 39.0
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+    - name: B_R_category_1_8000hz
+      value: 40.0
+      unit: dB
+      claim_tag: verified
+      source: eu-2021-1226-cnossos-amendment
+  standing: verified
 links:
   - target: ../jurisdiction/european-union.yml
     relationship: applies-in
-    claim_tag: inference
+    claim_tag: verified
+    source: eu-2015-996-cnossos-eu-directive
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../../catalog/eu-2021-1226-cnossos-amendment.md
+    relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of

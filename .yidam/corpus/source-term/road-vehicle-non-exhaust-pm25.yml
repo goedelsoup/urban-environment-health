@@ -2,36 +2,91 @@ class: source-term
 label: Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear
 description: |
   PM2.5 emitted per vehicle-kilometre by tyre wear, brake wear and road-surface abrasion, as
-  the EMEP/EEA guidebook's Tier 1 factors give it for passenger cars. [inference] Recalled, not
-  yet read. Brake wear contributes the largest fine fraction, because about 40% of brake-wear
-  particle mass is PM2.5 against under 10% for tyre wear. [inference] Non-exhaust emissions now
-  exceed exhaust PM emissions from Europe's road fleet, and electrification does not remove
-  them. [inference] The values below are recalled, and every one is to be checked against the
-  guidebook before an engine reads it.
+  the EMEP/EEA guidebook gives it for passenger cars. At Tier 1, tyre and brake wear together
+  emit 0.0093 g/km of PM2.5 (95% CI 0.0034–0.0150) and road-surface wear 0.0041 g/km (95% CI
+  0.0024–0.0055). Tier 1 does not split tyre from brake. At Tier 2 the PM2.5 share of wear TSP
+  is 0.42 for tyre, 0.39 for brake and 0.27 for road wear. The tyre and brake factors are
+  scaled by speed: 1.39 and 1.67 below 40 km/h. Road wear has no speed correction, and studded
+  tyres are not covered. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Tables 3-1 to 3-9.
+  For a medium petrol or diesel car the Tier 2 defaults give 0.0045 g/km of tyre-wear PM2.5 and
+  0.0048 of brake-wear PM2.5, which sum to the Tier 1 value. Below 40 km/h they become about
+  0.0062 and 0.0080, so in urban driving brake wear is the larger of the two. [inference]
+  The guidebook does not settle whether non-exhaust emissions match exhaust. One inventory it
+  cites puts the three sources at 1.7% of the EU-15's PM2.5 emissions; another finds German tyre-wear PM10 alone
+  comparable to diesel exhaust PM10. It attributes the spread to differing methods. [verified]
+  [open] Their share of today's fleet emissions is not held here.
+  Electric vehicles are about 24% heavier, which raises all three sources, while regenerative
+  braking appears from preliminary measurements to cut brake emissions substantially.
+  [verified] For a medium battery-electric car the Tier 2 defaults give about 0.0108 g/km of
+  non-exhaust PM2.5 against 0.0134 for its combustion counterpart: less brake wear, slightly
+  more tyre and road wear. [inference]
 properties:
   emitted_quantity: PM2.5 (non-exhaust)
   source_kind: vehicle-non-exhaust
   activity_unit: veh-km
   input_from: |
-    traffic-design:vehicle-type (vehicle category and mass) and traffic-design:flow-phenomenon
-    (speed regime, since braking frequency drives brake wear). Aligned by gather. [inference]
+    traffic-design:vehicle-type (vehicle category, powertrain and mass) and
+    traffic-design:flow-phenomenon (mean speed, which scales tyre and brake wear). Aligned by
+    gather. [inference]
   parameters:
-    - name: brake_wear_pm25_passenger_car
-      value: 0.0029
+    - name: tyre_and_brake_wear_pm25_passenger_car_tier1
+      value: 0.0093
       unit: g/veh-km
-      claim_tag: inference
-    - name: tyre_wear_pm25_passenger_car
-      value: 0.0007
-      unit: g/veh-km
-      claim_tag: inference
-    - name: road_wear_pm25_passenger_car
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: road_wear_pm25_passenger_car_tier1
       value: 0.0041
       unit: g/veh-km
-      claim_tag: inference
-  standing: inference
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: tyre_wear_tsp_passenger_car_ice_medium_tier2
+      value: 0.0107
+      unit: g/veh-km
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: brake_wear_tsp_passenger_car_ice_medium_tier2
+      value: 0.0122
+      unit: g/veh-km
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: road_wear_tsp_passenger_car_ice_medium_tier2
+      value: 0.0150
+      unit: g/veh-km
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: tyre_wear_pm25_mass_fraction
+      value: 0.42
+      unit: fraction of TSP
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: brake_wear_pm25_mass_fraction
+      value: 0.39
+      unit: fraction of TSP
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: road_wear_pm25_mass_fraction
+      value: 0.27
+      unit: fraction of TSP
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: tyre_wear_speed_correction_below_40kmh
+      value: 1.39
+      unit: dimensionless
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+    - name: brake_wear_speed_correction_below_40kmh
+      value: 1.67
+      unit: dimensionless
+      claim_tag: verified
+      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+  standing: verified
 links:
   - target: ../jurisdiction/european-union.yml
     relationship: applies-in
     claim_tag: inference
+    source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of
