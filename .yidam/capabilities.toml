@@ -1,0 +1,71 @@
+# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
+
+# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+
+# Air-quality station data → annual and short-term aggregates as candidate findings that
+# measure an exposure.
+[capability.air-quality-monitoring]
+kind   = "connector"
+reads  = ["crates/air-quality-monitoring/**"]
+writes = [".yidam/corpus/finding/**"]
+verb   = "extract"
+
+# Registered and modelled baseline rates by ICD-10 range, age and place → the baseline a
+# burden calculation multiplies.
+[capability.baseline-incidence]
+kind   = "connector"
+reads  = ["crates/baseline-incidence/**"]
+writes = [".yidam/corpus/health-outcome/**", ".yidam/corpus/population/**"]
+verb   = "extract"
+
+# ── calculators ───────────────────────────────────────────────────────────────
+
+# A dose-response's relative risk and CI restated at a new exposure increment,
+# RR^(Δ/increment) → the rescaled RR with its bounds.
+[capability.rr-rescale]
+kind   = "calculator"
+reads  = [".yidam/corpus/dose-response/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# PAF × baseline rate × population for an exposure change along a pathway → attributable
+# cases in a burden measure, never summing an outcome with one that subsumes it.
+[capability.attributable-burden]
+kind   = "calculator"
+reads  = [".yidam/corpus/exposure-pathway/**", ".yidam/corpus/dose-response/**", ".yidam/corpus/health-outcome/**", ".yidam/corpus/population/**", ".yidam/corpus/burden-measure/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Dose-responses applied by a model outside their exposure_range or averaging_period →
+# the violations.
+[capability.range-check]
+kind   = "calculator"
+reads  = [".yidam/corpus/dose-response/**", ".yidam/corpus/exposure/**", ".yidam/corpus/model/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# A pathway's leads-to outcome against its dose-responses' predicts-risk-of outcomes →
+# the disagreements.
+[capability.pathway-consistency]
+kind   = "calculator"
+reads  = [".yidam/corpus/exposure-pathway/**", ".yidam/corpus/dose-response/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Benefit and harm pathways sharing one behavioural exposure → their net effect per
+# person-year.
+[capability.net-active-travel]
+kind   = "calculator"
+reads  = [".yidam/corpus/exposure-pathway/**", ".yidam/corpus/exposure/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Observed exposures (finding -measures-> exposure) against the guidelines a jurisdiction
+# adopts → exceedance ratios.
+[capability.guideline-exceedance]
+kind   = "calculator"
+reads  = [".yidam/corpus/finding/**", ".yidam/corpus/guideline/**", ".yidam/corpus/jurisdiction/**", ".yidam/corpus/exposure/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"

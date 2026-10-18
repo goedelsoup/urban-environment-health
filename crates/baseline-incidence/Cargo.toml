@@ -1,0 +1,8 @@
+[package]
+name = "baseline-incidence"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: baseline mortality and incidence rates (WHO Mortality Database, GBD results)"
+
+[dependencies]

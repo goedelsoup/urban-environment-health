@@ -1,0 +1,8 @@
+[package]
+name = "air-quality-monitoring"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: air-quality monitoring station data (EEA AQ e-reporting, OpenAQ)"
+
+[dependencies]
