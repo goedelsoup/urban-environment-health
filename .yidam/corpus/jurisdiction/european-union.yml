@@ -1,0 +1,17 @@
+class: jurisdiction
+label: European Union
+description: |
+  The European Union, whose air-quality directives set binding limit values for its member
+  states, and whose Environmental Noise Directive (2002/49/EC) requires strategic noise maps
+  in the Lden and Lnight indicators. [inference] Recalled, not yet read. Most of the source
+  terms seeded here are European: the EMEP/EEA guidebook's emission factors and the CNOSSOS-EU
+  noise method. So are the pooled cohorts of the ELAPSE finding. [inference]
+properties:
+  level: supranational
+  iso_code: EU
+links:
+  - target: ../guideline/eu-aaq-2024-pm25-annual-limit.yml
+    relationship: adopts
+    claim_tag: inference
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

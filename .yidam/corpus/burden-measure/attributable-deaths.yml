@@ -1,0 +1,23 @@
+class: burden-measure
+label: Attributable deaths
+description: |
+  The number of deaths in a population in a year that would not have occurred at a
+  counterfactual exposure. For a benefit pathway, the same quantity is the deaths prevented.
+  [inference] Recalled, not yet read.
+properties:
+  unit: deaths per year
+  formula: |
+    For a log-linear dose-response with relative risk RR per increment I, and an exposure change
+    ΔC, the relative risk at ΔC is RR_Δ = RR^(ΔC / I). The population attributable fraction is
+    PAF = (RR_Δ − 1) / RR_Δ, and attributable deaths = PAF × baseline mortality rate ×
+    population. [inference] A burden summed over several outcomes must not count an outcome
+    alongside one that subsumes it.
+links:
+  - target: ../health-outcome/natural-cause-mortality.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../health-outcome/all-cause-mortality.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../burden-measure.ont.yml
+    relationship: instance-of

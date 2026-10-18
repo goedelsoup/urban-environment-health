@@ -1,0 +1,25 @@
+class: jurisdiction
+label: Jurisdiction
+foundational_type:
+  ontology: bfo
+  type: site
+  iri: http://purl.obolibrary.org/obo/BFO_0000029
+description: |
+  A place with its own limit values, fleet, demography or baseline health rates — a supranational
+  body's territory, a country, a metropolitan area, a city.
+properties:
+  - name: level
+    type: string
+    required: true
+    values: [global, supranational, national, subnational, metropolitan, municipal]
+    description: The tier of government or geography.
+  - name: iso_code
+    type: string
+    retrievable: true
+    description: The ISO 3166 code, where one applies.
+edge_policy: characteristic
+edges:
+  - relationship: adopts
+    target: guideline
+    direction: out
+    description: A guideline or limit value the place has adopted or legislated.

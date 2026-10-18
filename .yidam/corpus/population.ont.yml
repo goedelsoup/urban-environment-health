@@ -1,0 +1,26 @@
+class: population
+label: Population
+foundational_type:
+  ontology: bfo
+  type: object aggregate
+  iri: http://purl.obolibrary.org/obo/BFO_0000027
+description: |
+  A group of people defined by age, condition or circumstance — adults over thirty, children,
+  older people, people with existing cardiorespiratory disease, residents of a place — for whom a
+  dose-response is estimated or a baseline rate is held.
+properties:
+  - name: age_band
+    type: string
+    description: The age range that defines the group, if any.
+  - name: defining_condition
+    type: string
+    description: The health condition or circumstance that defines the group, if any.
+  - name: standing
+    type: claim
+    description: The evidence standing of the group's definition.
+edge_policy: characteristic
+edges:
+  - relationship: defined-in
+    target: jurisdiction
+    direction: out
+    description: The place whose demography and baseline rates the group is drawn from.

@@ -1,0 +1,133 @@
+id: ontology
+summary: urban-environment-health — what a city's form and flows do to air, noise, heat and health; 12 classes, hub exposure-pathway, BFO-aligned, single elector
+corpus_depth: 24              # target instance count; default is 2 per class, min 13; user accepted the computed default
+governance: single-elector    # single-elector | collective
+electors: [goedelsoup]        # the electors named when the governance question was asked
+context: |
+  This corpus is one of six sibling corpora under goedelsoup/ that drive the city-builder
+  engine `city-engine`. It owns one question: what a city's form and flows do to air, noise,
+  heat and the health of the people in it. Samudaya seeded three axioms (exposure-pathway as
+  hub, exposure, health-outcome), three constraints (a dose-response holds only over its range;
+  this corpus is one of a family and owns one question; engine output is never evidence about
+  cities) and three hints (align shared classes with siblings by gather; seams to
+  traffic-design, travel-demand and urban-land-markets; structured model parameters from
+  genesis).
+
+  The dialogue fixed the central question as the forward one: given a city state, what
+  exposures does it produce, and what health burden follows. Attribution is not a second
+  question but evidence for the first: source-apportionment and receptor-model studies are
+  held as findings that the forward model's source terms and pathways are validated against.
+  Exposures the engine predicts are engine output and never become findings.
+
+  The source end was settled as a conversion owned here (source-term): emission factors per
+  vehicle-km by vehicle type and flow regime, noise-emission models, surface albedo and heat
+  storage — quantities produced by this domain's evidence (measurement campaigns, COPERT,
+  MOVES, CNOSSOS-EU). The source itself (flows, vehicles, buildings, land use) stays with the
+  sibling that owns it. A strawman also offered `mitigation` as a class; it was not adopted,
+  because interventions (street trees, barriers, low-emission zones) act on sibling-owned
+  sources or forms and enter here as changes to source-terms or exposures.
+
+  The alignment options were explained with sketch nodes: under BFO, exposure-pathway as an
+  occurrent (a process from emission through dispersion to the body), population and
+  jurisdiction as continuants, source-term and dose-response as generically dependent
+  continuants holding an estimated quantity; under UFO, population as a Role and
+  dose-response as a Relator among exposure, outcome and population. All five siblings had
+  already chosen BFO.
+decision: |
+  Twelve classes:
+    exposure-pathway  hub — a route from a source, through an exposure, to a health outcome,
+                      with a direction-of-effect (benefit | harm)
+    source-term       conversion from a sibling-owned source to an emission or forcing per
+                      unit of activity
+    exposure          a dose people receive; kind environmental (concentration, noise level,
+                      temperature, green-space access) or behavioural (physical activity,
+                      MET-h/week), with its averaging period
+    health-outcome    a change in mortality, morbidity or wellbeing
+    dose-response     an estimated exposure→outcome relation, held with its population,
+                      exposure range, averaging period and functional form
+    model             a computational or analytical model, with structured `parameters`
+                      beside the prose formulation
+    finding           an empirical result from the domain's evidence; never engine output
+    population        a susceptible group a dose-response is estimated for
+    jurisdiction      a place whose limit values, demography and baseline rates apply
+    guideline         an exposure threshold or limit value, held jurisdiction-neutral
+    burden-measure    attributable deaths, YLL, DALYs
+    context           a meteorological or episodic condition that modifies a pathway or a
+                      dose-response (inversion, wind regime, declared heatwave episode)
+
+  Edges:
+    exposure-pathway →[originates-in]→ source-term      (required only for environmental exposure)
+    exposure-pathway →[produces]→ exposure              (the hub's required edge)
+    exposure-pathway →[leads-to]→ health-outcome
+    exposure-pathway →[quantified-by]→ dose-response
+    dose-response →[takes-dose-of]→ exposure
+    dose-response →[predicts-risk-of]→ health-outcome
+    dose-response →[estimated-for]→ population
+    model →[represents]→ exposure-pathway
+    model →[uses]→ source-term
+    model →[applies]→ dose-response
+    model →[reports-in]→ burden-measure
+    finding →[estimates]→ source-term
+    finding →[estimates]→ dose-response
+    finding →[supports]→ exposure-pathway
+    finding →[contradicts]→ exposure-pathway
+    finding →[validates]→ model
+    finding →[observed-in]→ jurisdiction
+    finding →[observed-under]→ context
+    guideline →[limits]→ exposure
+    guideline →[derived-from]→ dose-response
+    jurisdiction →[adopts]→ guideline
+    burden-measure →[quantifies]→ health-outcome
+    context →[conditions]→ exposure-pathway
+    context →[conditions]→ dose-response                (effect modification)
+    exposure →[received-by]→ population
+    population →[defined-in]→ jurisdiction
+    health-outcome →[baseline-rate-in]→ population
+    source-term →[applies-in]→ jurisdiction
+
+  Consistency rule: a pathway's `leads-to` outcome and its dose-response's `predicts-risk-of`
+  outcome must agree. `leads-to` stays on the pathway because a pathway with no estimated
+  dose-response must still name its outcome, as an [open] claim; once a dose-response exists
+  the two may not diverge.
+
+  Boundary rule between context and exposure: one quantity is never both. Ambient temperature
+  in a heat-health pathway is the exposure; the meteorological regime that modifies a pathway
+  (an inversion, a wind regime, a heatwave declared as an episode) is context.
+
+  Benefit and harm pathways share the one hub class, so that physical-activity benefit, added
+  inhaled dose and crash risk for the same walker or cyclist sit on one footing and a net
+  effect is computable. Crash injury itself stays in traffic-design and is referenced across
+  the boundary.
+
+  Cross-boundary seams, aligned by gather correspondence rather than modelled here:
+    source-term takes input from traffic-design:flow-phenomenon and traffic-design:vehicle-type
+    behavioural exposure takes physical-activity dose from travel-demand's mode shares
+    active-travel pathways reference traffic-design's casualty and fatality measures
+    disamenity pathways feed urban-land-markets
+    context aligns with traffic-design:context; jurisdiction with each sibling's jurisdiction
+  [open] Who owns land cover — tree canopy and surface materials as extents: this corpus,
+  land-use-activity (sketched around use and activity, not physical cover), or
+  civic-infrastructure (surfaces as assets). Held open at genesis, worded for the siblings to
+  match.
+
+  Foundational ontology: bfo.
+  Governance: single-elector; the sole elector is goedelsoup, with agents acting on their
+  behalf. Phases run on phase/<name> branches off main.
+rationale: |
+  The classes follow the family's shared shape — a hub, a model class with structured
+  parameters, a finding class, a population/segment class, jurisdiction, a standard class and
+  a measure class — so gather correspondences across siblings are class-to-class.
+  dose-response is separate from model and health-outcome because the range constraint gives
+  it its own properties and it is an empirical quantity reused across models (the reasoning
+  that kept valuation separate from model in travel-demand). context is a class rather than a
+  property because a property can carry no evidence and cannot be aligned by gather.
+  source-term is owned here because this domain's evidence produces it; the sources it
+  converts are not, because owning them would duplicate siblings' hubs. mitigation was
+  discarded as duplicating sibling-owned sources. Anything that is only a metric is a
+  property, not a class.
+
+  BFO was chosen to match the five siblings, keeping correspondences type-consistent, and
+  because the line between the process the engine simulates (exposure-pathway) and the
+  standing quantities it reads (source-term, dose-response, guideline) is the distinction that
+  carries weight here. Single-elector because only one maintainer was named; the sangha can be
+  adopted later if a second elector appears.

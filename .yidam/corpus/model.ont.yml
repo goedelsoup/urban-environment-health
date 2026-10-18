@@ -1,0 +1,51 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A computational or analytical model of some stage of an exposure pathway — an emission-factor
+  model, a noise emission and propagation method, a dispersion or land-use regression model, an
+  urban climate model, a health-impact assessment — with its formulation in prose and its
+  parameters in structure.
+properties:
+  - name: model_family
+    type: string
+    required: true
+    values: [emission-factor, noise-emission-propagation, dispersion, land-use-regression, urban-climate, health-impact-assessment, comparative-risk-assessment]
+    description: The modelling tradition the model belongs to.
+  - name: spatial_scale
+    type: string
+    values: [street, neighbourhood, city, regional, national]
+    description: The scale the model resolves.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's equations or procedure, in words or notation.
+  - name: parameters
+    type: parameter-table
+    description: |
+      Structured parameters an engine can read without a migration — a list of entries, each with
+      `name`, `value` or `distribution`, `unit`, `claim_tag` and `source`.
+  - name: standing
+    type: claim
+    description: The evidence standing of the model.
+edge_policy: characteristic
+edges:
+  - relationship: represents
+    target: exposure-pathway
+    direction: out
+    description: A pathway, or stage of one, that the model computes.
+  - relationship: uses
+    target: source-term
+    direction: out
+    description: A source term the model takes as input.
+  - relationship: applies
+    target: dose-response
+    direction: out
+    description: A dose-response the model applies to turn exposure into risk.
+  - relationship: reports-in
+    target: burden-measure
+    direction: out
+    description: The burden measure the model's output is expressed in.

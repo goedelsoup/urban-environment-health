@@ -1,0 +1,33 @@
+class: source-term
+label: Asphalt pavement albedo
+description: |
+  The share of incoming shortwave radiation an asphalt road surface reflects. Fresh asphalt
+  reflects about 0.05 and weathered asphalt about 0.10–0.15, so it absorbs most of the sunlight
+  that falls on it, stores it and re-emits it into the urban canopy layer. [inference] Recalled,
+  not yet read. This term converts a surface into a radiative forcing. The surface itself, as an
+  extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
+  materials as extents) is held open across three corpora: this one, land-use-activity, and
+  civic-infrastructure. Until that is settled, this term has no `input_from` corpus to align
+  with. The `applies-in` edge says only where the term is held for use. The physical value is
+  not specific to a jurisdiction. [inference]
+properties:
+  emitted_quantity: shortwave albedo
+  source_kind: surface-radiative
+  activity_unit: m² of surface
+  input_from: "[open] none until land-cover ownership is settled"
+  parameters:
+    - name: albedo_fresh
+      value: 0.05
+      unit: dimensionless
+      claim_tag: inference
+    - name: albedo_weathered
+      distribution: uniform(0.10, 0.15)
+      unit: dimensionless
+      claim_tag: inference
+  standing: inference
+links:
+  - target: ../jurisdiction/european-union.yml
+    relationship: applies-in
+    claim_tag: inference
+  - target: ../source-term.ont.yml
+    relationship: instance-of

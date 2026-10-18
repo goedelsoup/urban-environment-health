@@ -1,0 +1,32 @@
+class: finding
+label: ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts
+description: |
+  The ELAPSE pooled analysis of eight European cohorts (Strak et al., BMJ 2021) covered about
+  325,000 adults. It found a hazard ratio for natural-cause mortality of about 1.13 per 5 µg/m³
+  of annual PM2.5 at the residential address. [inference] Exposure was assigned from a
+  Europe-wide hybrid land-use regression model for 2010. [inference] Associations persisted
+  below the then EU limit value, the US standard and WHO's 2005 guideline value. That
+  low-exposure evidence is part of what moved the 2021 guideline value down. [inference]
+  Recalled, not yet read. Restated per 10 µg/m³ the estimate is about 1.28, steeper than the
+  pooled global meta-analysis. [inference] [open] Whether the difference reflects the
+  low-exposure range, the European setting or the exposure model is not settled here. It
+  supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
+  attributed to traffic, since it measured mass from all sources. [inference]
+properties:
+  method: cohort
+  effect_value: 1.13
+  effect_unit: hazard ratio for natural-cause mortality per 5 µg/m³ annual PM2.5
+  conditions: |
+    Eight cohorts in European countries, mostly enrolled from the 1990s to the 2000s, with
+    exposure assigned at baseline address for 2010. [inference] Mean exposures were mostly
+    below 20 µg/m³. [inference]
+  standing: inference
+links:
+  - target: ../exposure-pathway/traffic-pm25-mortality.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/european-union.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../finding.ont.yml
+    relationship: instance-of

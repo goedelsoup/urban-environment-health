@@ -1,0 +1,24 @@
+class: burden-measure
+label: Burden Measure
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A measure in which a health burden is expressed — attributable deaths, years of life lost,
+  disability-adjusted life years — with the formula that computes it.
+properties:
+  - name: unit
+    type: string
+    required: true
+    description: What one unit of the measure counts.
+  - name: formula
+    type: text
+    prose: true
+    description: How the measure is computed from a dose-response, an exposure change and a baseline rate.
+edge_policy: characteristic
+edges:
+  - relationship: quantifies
+    target: health-outcome
+    direction: out
+    description: An outcome whose burden the measure expresses.

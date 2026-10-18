@@ -1,0 +1,29 @@
+class: dose-response
+label: WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence
+description: |
+  The relative risk of incident ischaemic heart disease per 10 dB Lden of road traffic noise,
+  from the systematic review behind WHO's 2018 Environmental Noise Guidelines for the European
+  Region: RR 1.08 (95% CI 1.01–1.15). [inference] Recalled, not yet read. WHO set its road
+  traffic guideline level of 53 dB Lden where this relation reaches a 5% relative risk
+  increase, which it took as the relevant risk. [inference] The evidence spans roughly
+  40–80 dB. [open] The exact range is not yet held.
+properties:
+  functional_form: log-linear
+  relative_risk: 1.08
+  ci_lower: 1.01
+  ci_upper: 1.15
+  increment: 10
+  increment_unit: dB Lden
+  exposure_range: "[open] roughly 40–80 dB Lden, not yet read"
+  averaging_period: annual
+  counterfactual: none named by the estimate; set by the model that applies it
+  standing: inference
+links:
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: takes-dose-of
+    claim_tag: inference
+  - target: ../health-outcome/ischaemic-heart-disease-incidence.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+  - target: ../dose-response.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: exposure
+label: Walking, MET-hours per week
+description: |
+  Physical activity from walking, in metabolic-equivalent hours per week. This is the
+  behavioural dose of the active-travel benefit pathway. Its quantity comes from
+  travel-demand's mode shares and trip distances, converted at an assumed walking intensity
+  of about 4 MET. [inference] At that intensity, 168 minutes of walking a week is about
+  11.25 MET-hours. [inference] Recalled, not yet read.
+properties:
+  exposure_kind: behavioural
+  agent: MET-h/week
+  metric_unit: MET-h/week
+  averaging_period: week
+  standing: inference
+links:
+  - target: ../population/adults-30-plus-eu.yml
+    relationship: received-by
+    claim_tag: inference
+  - target: ../exposure.ont.yml
+    relationship: instance-of

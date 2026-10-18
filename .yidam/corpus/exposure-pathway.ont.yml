@@ -1,0 +1,52 @@
+class: exposure-pathway
+label: Exposure Pathway
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A route from a source, through a dose people receive, to a change in their health — a
+  pollutant emitted by traffic and inhaled, road noise heard at night, heat stored by surfaces,
+  physical activity done by walking — carrying a direction of effect and a structured effect so
+  benefit and harm can be read on one footing by an engine.
+properties:
+  - name: chain
+    type: text
+    prose: true
+    description: The causal chain, step by step, from the source or behaviour to the outcome.
+  - name: medium
+    type: string
+    required: true
+    values: [air, noise, heat, green-space, physical-activity]
+    description: The channel through which the pathway reaches people.
+  - name: direction_of_effect
+    type: string
+    required: true
+    values: [benefit, harm, ambiguous]
+    description: Whether the pathway improves or worsens the outcome it leads to.
+  - name: effect
+    type: effect
+    description: |
+      Structured effect — a list of entries, each with `measure`, `sign`, `magnitude`, `unit`,
+      `claim_tag` and `source`.
+  - name: standing
+    type: claim
+    description: The evidence standing of the pathway as a whole.
+edge_policy: characteristic
+edges:
+  - relationship: originates-in
+    target: source-term
+    direction: out
+    description: The conversion that turns a sibling-owned source into the emission or forcing; required when the exposure is environmental, absent when it is behavioural.
+  - relationship: produces
+    target: exposure
+    direction: out
+    description: The dose the pathway delivers; every pathway names one.
+  - relationship: leads-to
+    target: health-outcome
+    direction: out
+    description: The outcome the pathway changes; must agree with the outcome its dose-responses predict.
+  - relationship: quantified-by
+    target: dose-response
+    direction: out
+    description: An estimated relation that sizes the pathway's effect.

@@ -1,0 +1,30 @@
+class: exposure-pathway
+label: Urban heat and natural-cause mortality
+description: |
+  Dark, impervious surfaces absorb sunlight, store it and release it at night, which raises
+  urban air temperatures above the rural surroundings: the urban heat island. On hot days the
+  raised temperature raises natural-cause mortality, most of all among older people.
+  [inference] Recalled, not yet read. [open] No dose-response is held. The temperature–mortality
+  relation is non-linear, lagged and specific to each city, and no single estimate is
+  transferable. So the `leads-to` outcome stands here without a `quantified-by` edge, which is
+  what the ontology's consistency rule allows.
+properties:
+  chain: |
+    Surface materials and cover (land-cover owner [open]) → low albedo and high heat storage →
+    raised urban air temperature, mostly at night → heat stress on hot days → raised
+    natural-cause mortality. [inference]
+  medium: heat
+  direction_of_effect: harm
+  standing: inference
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: originates-in
+    claim_tag: inference
+  - target: ../exposure/daily-mean-temperature.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../health-outcome/natural-cause-mortality.yml
+    relationship: leads-to
+    claim_tag: inference
+  - target: ../exposure-pathway.ont.yml
+    relationship: instance-of

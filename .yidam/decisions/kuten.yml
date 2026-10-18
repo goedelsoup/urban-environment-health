@@ -1,0 +1,12 @@
+id: kuten
+summary: kuten `inquiry` adopted at genesis, vendored at revision 2
+kuten: inquiry
+revision: 2
+decision: |
+  The corpus adopts the `inquiry` profile, whose gloss reads: "the corpus grows through
+  sustained inquiry — questions opened, and settled". Its work is aimed at opening questions
+  about how city form and flows reach air, noise, heat and health, and settling them against
+  evidence.
+rationale: |
+  Stated as the single profile the template ships; the elector (goedelsoup) confirmed it
+  without amendment. No other profile was listed, so none was declined.

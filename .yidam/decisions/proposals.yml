@@ -1,0 +1,47 @@
+id: proposals
+summary: all six implied edges, two packs and two crate connectors, and six calculators approved as proposed; no prelude domain
+context: |
+  Implied edges proposed:
+    E1 finding -measures-> exposure — monitoring campaigns and exposure assessments observe a
+       dose directly, not only through a dose-response.
+    E2 finding -observes-> health-outcome — time-series and cohort studies report outcome
+       counts and rates that are not themselves a dose-response.
+    E3 health-outcome -subsumed-by-> health-outcome — cause-specific mortality sits inside
+       all-cause; a burden calculation must know this or it counts the same deaths twice.
+    E4 exposure -co-occurs-with-> exposure — NO2 and road noise, PM2.5 and NO2 share sources and
+       are correlated; multi-pollutant burdens overlap unless the correlation is held.
+    E5 model -feeds-> model — the forward chain is staged: emission factor -> dispersion or LUR
+       -> health-impact assessment.
+    E6 dose-response -supersedes-> dose-response — estimates are revised; an engine reads the
+       current one and keeps the old.
+  Connectors proposed:
+    scholarly — papers by DOI, arXiv id, PMCID; feeds finding, dose-response, model,
+      source-term; pack `scholarly`.
+    archive — pinned snapshots of WHO AQG 2021, WHO Environmental Noise Guidelines 2018, the EU
+      AAQ Directive, the EMEP/EEA guidebook and the CNOSSOS-EU annex; feeds guideline,
+      source-term, model; pack `archive`.
+    air-quality-monitoring — EEA AQ e-reporting and OpenAQ station data; feeds finding,
+      exposure; needs a crate.
+    baseline-incidence — WHO Mortality Database and GBD results; feeds health-outcome,
+      population; needs a crate (GBD licence terms to be checked before redistribution).
+  Calculators proposed:
+    rr-rescale — RR^(Δ/increment) with its CI; no domain.
+    attributable-burden — PAF × baseline rate × population for an exposure change; no domain.
+    range-check — dose-responses applied outside exposure_range or averaging_period; no domain.
+    pathway-consistency — leads-to vs predicts-risk-of agreement; no domain.
+    net-active-travel — net of benefit and harm pathways sharing a behavioural exposure; no domain.
+    guideline-exceedance — observed exposures against adopted guidelines; no domain.
+decision: |
+  Every item was approved as proposed, with no modification and nothing discarded.
+prelude_domains: []
+prelude_sources: [scholarly@^0.1, archive@^0.2]
+rationale: |
+  E1 and E3 matter most: without E1 an exposure cannot be anchored to observation, and without
+  E3 the attributable-burden calculator double counts.
+  Domains: none named. `statistics` exposes mean, variance, z-score and Pearson correlation;
+  pooling dose-response estimates needs inverse-variance weighting, which a plain mean is the
+  wrong method for, so no pooling calculator was proposed and no domain is called. `causal`'s
+  ATE fits no calculator here.
+  Packs: `scholarly` replaces a crate for the epidemiological and emission-factor literature.
+  `archive` replaces a crate for guideline and guidebook documents revised in place.
+  air-quality-monitoring and baseline-incidence match no pack scheme and are stubbed as crates.

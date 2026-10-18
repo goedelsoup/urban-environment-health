@@ -1,0 +1,21 @@
+class: exposure
+label: PM2.5 annual mean concentration
+description: |
+  The annual mean mass concentration of particles of 2.5 µm aerodynamic diameter or less, at
+  the residential address. This is the long-term exposure metric of the cohort studies and of
+  both the WHO guideline and the EU limit value. [inference] Recalled, not yet read. Mass is
+  summed regardless of composition, so traffic-derived particles are assumed as harmful per
+  microgram as any other. [open] Whether non-exhaust and exhaust particles are equally toxic
+  per unit mass is not settled in this corpus.
+properties:
+  exposure_kind: environmental
+  agent: PM2.5
+  metric_unit: µg/m³
+  averaging_period: annual
+  standing: inference
+links:
+  - target: ../population/adults-30-plus-eu.yml
+    relationship: received-by
+    claim_tag: inference
+  - target: ../exposure.ont.yml
+    relationship: instance-of

@@ -1,0 +1,39 @@
+class: model
+label: WHO HEAT — Health Economic Assessment Tool for walking and cycling
+description: |
+  WHO Europe's tool for the health effects of walking and cycling. It estimates the deaths
+  prevented by a volume of active travel from a relative-risk dose-response, and values them
+  with a value of statistical life. [inference] Recalled, not yet read. Later versions are
+  understood to net off added air-pollution dose and crash risk against the activity benefit.
+  [inference] [open] HEAT's use of a relative-risk dose-response, its reference volume and its
+  cap are to be verified against the HEAT methods document before cataloguing, as the elector
+  asked.
+properties:
+  model_family: health-impact-assessment
+  spatial_scale: city
+  formulation: |
+    Risk reduction = (1 − RR) × (observed volume / reference volume), capped. Deaths prevented
+    = risk reduction × baseline all-cause mortality × population of active travellers, for
+    adults within the tool's age band. [inference]
+  parameters:
+    - name: walking_reference_volume
+      value: 168
+      unit: min/week
+      claim_tag: inference
+    - name: walking_benefit_cap
+      value: 0.30
+      unit: maximum fractional risk reduction
+      claim_tag: inference
+  standing: inference
+links:
+  - target: ../exposure-pathway/walking-mortality-benefit.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../dose-response/kelly-2014-walking-all-cause-mortality.yml
+    relationship: applies
+    claim_tag: inference
+  - target: ../burden-measure/attributable-deaths.yml
+    relationship: reports-in
+    claim_tag: inference
+  - target: ../model.ont.yml
+    relationship: instance-of

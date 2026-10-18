@@ -1,0 +1,19 @@
+class: context
+label: Declared heatwave episode
+description: |
+  A run of consecutive hot days that a heat-health warning system declares an episode, usually
+  defined as several days above a local temperature percentile or threshold. [inference]
+  Recalled, not yet read. It is context, not exposure. The day's temperature is the dose, and
+  the episode is the condition that modifies it. Studies that separate the two have found a
+  small added effect of the episode beyond the daily temperatures, which grows with the
+  episode's length. [inference] [open] How large that added effect is, and whether it holds
+  outside the cities studied, is not held.
+properties:
+  context_type: episode
+  standing: inference
+links:
+  - target: ../exposure-pathway/urban-heat-mortality.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../context.ont.yml
+    relationship: instance-of

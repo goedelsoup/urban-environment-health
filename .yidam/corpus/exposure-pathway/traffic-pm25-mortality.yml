@@ -1,0 +1,38 @@
+class: exposure-pathway
+label: Traffic PM2.5 and natural-cause mortality
+description: |
+  Road vehicles emit fine particles from brake, tyre and road wear, as well as from exhaust.
+  The particles add to the annual mean PM2.5 at the places where people live. Long-term
+  exposure raises natural-cause mortality, mainly cardiovascular and respiratory.
+  [inference] Recalled, not yet read. The dose-response is estimated for PM2.5 mass from all
+  sources. Applying it to the traffic increment assumes traffic particles are as harmful per
+  microgram as the mix. [open] That assumption is held open on the exposure.
+properties:
+  chain: |
+    Vehicle activity (traffic-design) → non-exhaust and exhaust PM2.5 per veh-km → dispersion
+    to the residential annual mean → inhaled dose → raised natural-cause mortality. [inference]
+  medium: air
+  direction_of_effect: harm
+  effect:
+    - measure: natural-cause-mortality
+      sign: increases
+      magnitude: 8
+      unit: percent increase in relative risk per 10 µg/m³ annual PM2.5
+      horizon: long-run
+      claim_tag: inference
+  standing: inference
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: originates-in
+    claim_tag: inference
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../health-outcome/natural-cause-mortality.yml
+    relationship: leads-to
+    claim_tag: inference
+  - target: ../dose-response/chen-hoek-2020-pm25-natural-mortality.yml
+    relationship: quantified-by
+    claim_tag: inference
+  - target: ../exposure-pathway.ont.yml
+    relationship: instance-of

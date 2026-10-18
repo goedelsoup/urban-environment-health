@@ -1,0 +1,63 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One empirical result about emissions, exposures or health, with its value, uncertainty and
+  conditions — a measurement campaign, a source-apportionment or receptor study, a cohort or
+  time-series estimate, an intervention evaluation. Never the output of a simulation, which is
+  evidence about the model that produced it and not about a city.
+properties:
+  - name: method
+    type: string
+    required: true
+    values: [measurement-campaign, source-apportionment, receptor-model, cohort, time-series, case-crossover, cross-sectional, meta-analysis, intervention-evaluation, exposure-assessment]
+    description: How the result was obtained. Simulation is deliberately absent.
+  - name: effect_value
+    type: number
+    description: The headline estimate.
+  - name: effect_unit
+    type: string
+    description: What `effect_value` is expressed in.
+  - name: study_period
+    type: date
+    description: When the data were collected, at the precision known.
+  - name: conditions
+    type: text
+    prose: true
+    description: The setting, sample and limits under which the result holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the finding.
+edge_policy: characteristic
+edges:
+  - relationship: estimates
+    target: source-term
+    direction: out
+    description: A source term the result measures.
+  - relationship: estimates
+    target: dose-response
+    direction: out
+    description: A dose-response the result estimates or contributes to.
+  - relationship: supports
+    target: exposure-pathway
+    direction: out
+    description: A pathway the result is evidence for.
+  - relationship: contradicts
+    target: exposure-pathway
+    direction: out
+    description: A pathway the result is evidence against.
+  - relationship: validates
+    target: model
+    direction: out
+    description: A model the result is used to check.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the result was obtained.
+  - relationship: observed-under
+    target: context
+    direction: out
+    description: A condition under which the result was obtained.

@@ -1,0 +1,18 @@
+class: population
+label: Adults aged 30 and over, EU
+description: |
+  Adults aged 30 and over resident in the European Union. This is the group long-term PM2.5
+  mortality burdens are conventionally computed for in Europe, because the cohort evidence is
+  in adults and the HRAPIE recommendations set the age floor at 30. [inference] Recalled, not
+  yet read. A dose-response is not marked `estimated-for` this group unless its cohorts were
+  drawn from it. A pooled global meta-analysis was not, so the group here is the one a burden
+  is computed for, not the one an estimate came from. [inference]
+properties:
+  age_band: "30+"
+  standing: inference
+links:
+  - target: ../jurisdiction/european-union.yml
+    relationship: defined-in
+    claim_tag: inference
+  - target: ../population.ont.yml
+    relationship: instance-of

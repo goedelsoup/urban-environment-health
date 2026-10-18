@@ -1,0 +1,31 @@
+class: dose-response
+label: Kelly et al. 2014 — walking and all-cause mortality
+description: |
+  The relative risk of all-cause mortality for 11.25 MET-hours a week of walking, from Kelly
+  et al.'s 2014 meta-analysis: RR 0.89 (95% CI 0.83–0.96). [inference] Recalled, not yet read.
+  WHO HEAT is understood to use this estimate, at a reference of 168 minutes of walking a
+  week. HEAT is understood to scale it linearly with dose and to cap the benefit at a 30% risk
+  reduction. [inference] [open] Both are to be verified against the HEAT methods document
+  before cataloguing, as the elector asked. Kelly et al. themselves reported that the
+  underlying relation is non-linear, with the steepest gains at low doses. So the linear form
+  recorded here is HEAT's simplification, not the shape of the evidence. [inference]
+properties:
+  functional_form: linear
+  relative_risk: 0.89
+  ci_lower: 0.83
+  ci_upper: 0.96
+  increment: 11.25
+  increment_unit: MET-h/week
+  exposure_range: "[open] adult walking volumes in the pooled cohorts, not yet read"
+  averaging_period: week
+  counterfactual: no walking
+  standing: inference
+links:
+  - target: ../exposure/walking-met-hours.yml
+    relationship: takes-dose-of
+    claim_tag: inference
+  - target: ../health-outcome/all-cause-mortality.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+  - target: ../dose-response.ont.yml
+    relationship: instance-of

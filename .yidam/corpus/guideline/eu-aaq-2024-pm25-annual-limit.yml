@@ -1,0 +1,25 @@
+class: guideline
+label: EU AAQ Directive 2024 — PM2.5 annual limit value
+description: |
+  The annual-mean limit value for PM2.5 set by the recast Ambient Air Quality Directive,
+  Directive (EU) 2024/2881: 10 µg/m³, to be attained by 2030. [inference] It replaces the
+  25 µg/m³ limit of Directive 2008/50/EC. It stays above the WHO 2021 guideline value of
+  5 µg/m³ and equals WHO's fourth interim target. [inference] Recalled, not yet read.
+  [open] Whether the recast sets the value by reference to the WHO interim target or to its
+  own impact assessment, and so whether a `derived-from` edge to a dose-response can be
+  defended, waits on reading the directive's recitals.
+properties:
+  issuer: European Parliament and Council of the European Union
+  guideline_type: limit-value
+  value: 10
+  value_unit: µg/m³
+  averaging_period: calendar year
+  issued: "2024"
+  binding: statutory
+  standing: inference
+links:
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: limits
+    claim_tag: inference
+  - target: ../guideline.ont.yml
+    relationship: instance-of

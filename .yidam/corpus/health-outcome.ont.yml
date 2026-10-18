@@ -1,0 +1,29 @@
+class: health-outcome
+label: Health Outcome
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A change in mortality, morbidity or wellbeing in a population — deaths from all natural causes,
+  new cases of childhood asthma, high sleep disturbance — named precisely enough to carry a
+  baseline rate.
+properties:
+  - name: outcome_type
+    type: string
+    required: true
+    values: [mortality, morbidity, wellbeing]
+    description: Which dimension of health changes.
+  - name: icd10
+    type: string
+    retrievable: true
+    description: The ICD-10 code range the outcome is defined by, where one applies.
+  - name: standing
+    type: claim
+    description: The evidence standing of the outcome's definition.
+edge_policy: characteristic
+edges:
+  - relationship: baseline-rate-in
+    target: population
+    direction: out
+    description: A population whose baseline incidence of the outcome a burden calculation multiplies.

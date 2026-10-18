@@ -1,0 +1,29 @@
+class: source-term
+label: CNOSSOS-EU rolling noise emission
+description: |
+  The sound power a vehicle emits from tyre–road contact, as a function of speed, by the
+  CNOSSOS-EU method. The EU made CNOSSOS-EU the common method for strategic noise mapping by
+  Directive (EU) 2015/996. [inference] Recalled, not yet read. For light vehicles, rolling noise
+  dominates propulsion noise above roughly 30–40 km/h. That is why speed limits and road
+  surfaces, not engines, are the main levers on urban road noise. [inference] The coefficients
+  are given per octave band and vehicle category in the directive's annex. [open] None are
+  held yet.
+properties:
+  emitted_quantity: sound power level (rolling)
+  source_kind: rolling-noise
+  activity_unit: vehicle pass
+  input_from: |
+    traffic-design:vehicle-type (CNOSSOS category) and traffic-design:flow-phenomenon (speed and
+    flow). Aligned by gather. [inference]
+  parameters:
+    - name: reference_speed
+      value: 70
+      unit: km/h
+      claim_tag: inference
+  standing: inference
+links:
+  - target: ../jurisdiction/european-union.yml
+    relationship: applies-in
+    claim_tag: inference
+  - target: ../source-term.ont.yml
+    relationship: instance-of

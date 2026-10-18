@@ -1,0 +1,36 @@
+class: exposure
+label: Exposure
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A dose people receive over an averaging period — environmental (a pollutant concentration, a
+  noise level, an ambient temperature, access to green space) or behavioural (physical activity,
+  in MET-hours per week) — together with who receives it.
+properties:
+  - name: exposure_kind
+    type: string
+    required: true
+    values: [environmental, behavioural]
+    description: Whether the dose is a condition of the surroundings or a behaviour of the person.
+  - name: agent
+    type: string
+    required: true
+    retrievable: true
+    description: The quantity received, by its conventional name or indicator (PM2.5, NO2, Lden, Lnight, daily mean temperature, MET-h/week).
+  - name: metric_unit
+    type: string
+    description: The unit the agent is measured in.
+  - name: averaging_period
+    type: string
+    description: The period the dose is averaged over (annual, 24-hour, 8-hour, night, week).
+  - name: standing
+    type: claim
+    description: The evidence standing of the exposure's definition and measurement.
+edge_policy: characteristic
+edges:
+  - relationship: received-by
+    target: population
+    direction: out
+    description: A group that receives the dose — the equity question.

@@ -1,0 +1,48 @@
+class: guideline
+label: Guideline
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A threshold an exposure is held against — a WHO guideline value or interim target, a statutory
+  limit value, a noise guideline level — held independently of the jurisdictions that adopt it.
+properties:
+  - name: issuer
+    type: string
+    required: true
+    description: The body that issued the guideline.
+  - name: guideline_type
+    type: string
+    required: true
+    values: [guideline-value, interim-target, limit-value, target-value, action-threshold]
+    description: What kind of threshold it is.
+  - name: value
+    type: number
+    description: The threshold.
+  - name: value_unit
+    type: string
+    description: The unit of the threshold.
+  - name: averaging_period
+    type: string
+    description: The averaging period the threshold applies to.
+  - name: issued
+    type: date
+    description: When the guideline was issued, at the precision known.
+  - name: binding
+    type: string
+    values: [advisory, statutory]
+    description: Whether the threshold binds anyone.
+  - name: standing
+    type: claim
+    description: The evidence standing of the recorded value.
+edge_policy: characteristic
+edges:
+  - relationship: limits
+    target: exposure
+    direction: out
+    description: The exposure the threshold applies to.
+  - relationship: derived-from
+    target: dose-response
+    direction: out
+    description: A dose-response the threshold was set from.

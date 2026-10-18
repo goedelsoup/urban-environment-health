@@ -1,0 +1,37 @@
+class: source-term
+label: Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear
+description: |
+  PM2.5 emitted per vehicle-kilometre by tyre wear, brake wear and road-surface abrasion, as
+  the EMEP/EEA guidebook's Tier 1 factors give it for passenger cars. [inference] Recalled, not
+  yet read. Brake wear contributes the largest fine fraction, because about 40% of brake-wear
+  particle mass is PM2.5 against under 10% for tyre wear. [inference] Non-exhaust emissions now
+  exceed exhaust PM emissions from Europe's road fleet, and electrification does not remove
+  them. [inference] The values below are recalled, and every one is to be checked against the
+  guidebook before an engine reads it.
+properties:
+  emitted_quantity: PM2.5 (non-exhaust)
+  source_kind: vehicle-non-exhaust
+  activity_unit: veh-km
+  input_from: |
+    traffic-design:vehicle-type (vehicle category and mass) and traffic-design:flow-phenomenon
+    (speed regime, since braking frequency drives brake wear). Aligned by gather. [inference]
+  parameters:
+    - name: brake_wear_pm25_passenger_car
+      value: 0.0029
+      unit: g/veh-km
+      claim_tag: inference
+    - name: tyre_wear_pm25_passenger_car
+      value: 0.0007
+      unit: g/veh-km
+      claim_tag: inference
+    - name: road_wear_pm25_passenger_car
+      value: 0.0041
+      unit: g/veh-km
+      claim_tag: inference
+  standing: inference
+links:
+  - target: ../jurisdiction/european-union.yml
+    relationship: applies-in
+    claim_tag: inference
+  - target: ../source-term.ont.yml
+    relationship: instance-of

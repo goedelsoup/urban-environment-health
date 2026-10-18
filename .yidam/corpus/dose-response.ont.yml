@@ -1,0 +1,58 @@
+class: dose-response
+label: Dose–Response
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An estimated relation between an exposure and the risk of a health outcome, held with the
+  population, exposure range, averaging period and functional form it was estimated on — a
+  relative risk per increment of exposure, valid only within that range.
+properties:
+  - name: functional_form
+    type: string
+    required: true
+    values: [log-linear, linear, log-log, threshold, piecewise, categorical, spline]
+    description: The shape of the relation between dose and risk.
+  - name: relative_risk
+    type: number
+    description: The relative risk per increment, at the central estimate.
+  - name: ci_lower
+    type: number
+    description: Lower bound of the 95% confidence interval on the relative risk.
+  - name: ci_upper
+    type: number
+    description: Upper bound of the 95% confidence interval on the relative risk.
+  - name: increment
+    type: number
+    description: The exposure increment the relative risk is expressed per.
+  - name: increment_unit
+    type: string
+    description: The unit of the increment.
+  - name: exposure_range
+    type: string
+    required: true
+    description: The exposure range the relation was estimated on; outside it the relation is an inference at best.
+  - name: averaging_period
+    type: string
+    description: The averaging period of the exposure in the estimating studies.
+  - name: counterfactual
+    type: string
+    description: The exposure level below which no excess risk is attributed, where the relation names one.
+  - name: standing
+    type: claim
+    description: The evidence standing of the estimate.
+edge_policy: characteristic
+edges:
+  - relationship: takes-dose-of
+    target: exposure
+    direction: out
+    description: The exposure the relation takes as its dose.
+  - relationship: predicts-risk-of
+    target: health-outcome
+    direction: out
+    description: The outcome whose risk the relation predicts.
+  - relationship: estimated-for
+    target: population
+    direction: out
+    description: The population the relation was estimated on.

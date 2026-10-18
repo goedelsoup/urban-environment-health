@@ -1,0 +1,29 @@
+class: context
+label: Context
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A meteorological or episodic condition that modifies a pathway or a dose-response without being
+  the dose itself — a temperature inversion, a wind regime, a declared heatwave episode. Ambient
+  temperature as the dose of a heat-health pathway is an exposure, not a context.
+properties:
+  - name: context_type
+    type: string
+    required: true
+    values: [meteorological-regime, episode, seasonal, diurnal]
+    description: What kind of condition it is.
+  - name: standing
+    type: claim
+    description: The evidence standing of the condition's definition.
+edge_policy: characteristic
+edges:
+  - relationship: conditions
+    target: exposure-pathway
+    direction: out
+    description: A pathway whose effect the condition modifies.
+  - relationship: conditions
+    target: dose-response
+    direction: out
+    description: A dose-response whose estimate the condition modifies — effect modification.

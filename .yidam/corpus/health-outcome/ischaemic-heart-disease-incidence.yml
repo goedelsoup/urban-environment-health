@@ -1,0 +1,16 @@
+class: health-outcome
+label: Ischaemic heart disease incidence
+description: |
+  New cases of ischaemic heart disease: angina, myocardial infarction and chronic IHD. This is
+  the cardiovascular outcome WHO's 2018 noise guidelines rated as having the strongest evidence
+  for road traffic noise. [inference] Recalled, not yet read.
+properties:
+  outcome_type: morbidity
+  icd10: I20–I25
+  standing: inference
+links:
+  - target: ../population/adults-30-plus-eu.yml
+    relationship: baseline-rate-in
+    claim_tag: inference
+  - target: ../health-outcome.ont.yml
+    relationship: instance-of

@@ -1,0 +1,21 @@
+class: exposure
+label: Daily mean ambient temperature
+description: |
+  The 24-hour mean air temperature, which is the dose of a heat-health pathway. Its relation
+  to mortality is non-linear and lagged. Risk is lowest at a minimum-mortality temperature that
+  differs by city, and rises on both sides of it. [inference] Recalled, not yet read. Within a
+  city, the urban heat island raises it above the rural reference that most time-series
+  studies use. [open] Whether those studies' estimates transfer to the higher intra-urban
+  temperatures this corpus would compute is not settled.
+properties:
+  exposure_kind: environmental
+  agent: daily mean temperature
+  metric_unit: °C
+  averaging_period: 24-hour
+  standing: inference
+links:
+  - target: ../population/adults-30-plus-eu.yml
+    relationship: received-by
+    claim_tag: inference
+  - target: ../exposure.ont.yml
+    relationship: instance-of
