@@ -12,15 +12,37 @@ description: |
   [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
   The relation is a curve per location, not a relative risk per degree, so the `quantified-by`
   edge sizes the pathway only once a location's curve is supplied. [inference]
-  [open] No estimate separates the heat-island increment from the city's background
-  temperature, so how much of this burden the surfaces cause is not held.
+  In 93 European cities in summer 2015, a health impact assessment put the modelled heat island
+  at 1.5 °C on a population-weighted city average (city range 0.5–3.0 °C), 1.9 °C at night
+  against 0.6 °C by day. Comparing modelled temperatures with and without it attributed 6,700
+  adult deaths (95% CI 5,254–8,162) to it: 4.3% of summer deaths (city range 0.0–14.8%) and
+  1.8% of the year's. Raising tree cover to 30% would remove 0.4 °C on average and 39.5% of
+  those deaths. [verified] Source:
+  [Iungman et al. 2023](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md), accepted
+  manuscript.
+  Those deaths are the difference between two simulated scenarios, not counted deaths, so the
+  `effect` below is held as inference, and no `finding` node is made from it: the finding class
+  excludes simulation outputs. [inference]
+  [open] Its exposure–response functions come from Masselot et al. 2023, whose record carries
+  an expression of concern and a correction for a coding error that lowered heat and cold
+  estimates. Whether the functions this assessment used carried that error is not held.
+  [open] The assessment sizes only tree cover. How much of the island, and of its deaths, is
+  due to surface albedo, as distinct from vegetation loss and street geometry, is not held.
 properties:
   chain: |
     Surface materials and cover (land-cover owner [open]) → low albedo and high heat storage →
-    raised urban air temperature, mostly at night → heat stress on hot days → raised
-    all-cause mortality. [inference]
+    raised urban air temperature, about three times more at night than by day → heat stress
+    on hot days → raised all-cause mortality. [inference]
   medium: heat
   direction_of_effect: harm
+  effect:
+    - measure: all-cause-mortality
+      sign: increases
+      magnitude: 4.3
+      unit: percent of June–August adult all-cause deaths attributed to the urban heat island (modelled; 93 European cities, 2015)
+      horizon: short-run
+      claim_tag: inference
+      source: iungman-2023-cooling-cities-uhi-mortality
   standing: inference
 links:
   - target: ../source-term/asphalt-pavement-albedo.yml
@@ -37,6 +59,8 @@ links:
     relationship: quantified-by
     claim_tag: inference
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
+  - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
