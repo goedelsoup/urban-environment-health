@@ -41,9 +41,9 @@ decision: |
   same phase. The `formulation` on a model, and the description on a source term, stay the prose
   of record.
 
-  Extracted: 40 nodes.
-    - cnossos-rolling-noise: 21. The 18 list entries, and 3 values stated in its description: the
-      0.05 m source height, the 20 °C reference temperature and the 20 km/h floor speed.
+  Extracted: 39 nodes.
+    - cnossos-rolling-noise: 20. The 18 list entries, and 2 values stated in its description: the
+      0.05 m source height and the 20 °C reference temperature.
     - road-vehicle-non-exhaust-pm25: 10, its list. The guidebook names two sets of values, used
       separately, so these carry `parameter_set` Tier 1 (2) or Tier 2 (8).
     - who-heat: 9. Its 5 list entries became 6, because the age band 20–74 is two values, a lower
@@ -60,9 +60,9 @@ decision: |
     - Values computed in this corpus's own prose: the CNOSSOS-EU 26 km/h crossover, and the Tier 2
       tyre/brake split and battery-electric totals on the non-exhaust node. They are inference
       over published values, not published values.
-    - The cycling reference volume, age band and cap in WHO HEAT's Table 1. They are in the
-      catalog entry but not stated on the model node, and moving them here would add knowledge,
-      not migrate it.
+    - The cycling reference volume, age band and cap in WHO HEAT's Table 1, and CNOSSOS-EU's
+      20 km/h floor speed. They are in the catalog entries but not stated on the nodes, and
+      moving them here would add knowledge, not migrate it.
 
   No `distribution` value fitted a confidence interval. Kelly/HEAT's RR 0.89 (CI 0.83–0.96) and the
   EMEP/EEA Tier 1 factors' 95% CIs are each held as `distribution: point`, with the interval in
