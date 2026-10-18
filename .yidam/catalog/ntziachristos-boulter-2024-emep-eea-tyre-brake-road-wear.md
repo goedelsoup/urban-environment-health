@@ -1,0 +1,94 @@
+---
+name: "Ntziachristos & Boulter 2024 — EMEP/EEA guidebook chapter 1.A.3.b.vi–vii, tyre, brake and road surface wear"
+description: "The EMEP/EEA air pollutant emission inventory guidebook 2023 (Update 2024) chapter on road-vehicle tyre, brake and road surface wear: Tier 1 passenger-car PM2.5 factors of 0.0093 g/km for tyre and brake wear combined and 0.0041 g/km for road surface wear; Tier 2 TSP factors with PM2.5 mass fractions of 0.42 for tyre, 0.39 for brake and 0.27 for road wear. It reports that estimates of the non-exhaust share of total PM disagree, and that electric vehicles' weight raises all three sources while regenerative braking appears to cut brake wear. Read from a Wayback snapshot of the EEA PDF."
+type: document
+obtained: true
+retrieved: 2026-10-18
+ttl_days: 3650
+location:
+  - kind: identifier
+    value: wayback:20250524040849/https://www.eea.europa.eu/en/analysis/publications/emep-eea-guidebook-2023/part-b-sectoral-guidance-chapters/1-energy/1-a-combustion/1-a-3-b-vi/@@download/file
+    description: the identifier this entry was added by; the snapshot is the EEA's PDF of the chapter, 36 pages, 24 May 2025 (read)
+---
+
+# Ntziachristos & Boulter 2024 — EMEP/EEA tyre, brake and road surface wear
+
+## What it is
+
+Leonidas Ntziachristos and Paul Boulter (lead authors), with Traianos Karageorgiou
+(contributing author), "1.A.3.b.vi Road transport: Automobile tyre and brake wear; 1.A.3.b.vii
+Road transport: Automobile road abrasion", in *EMEP/EEA air pollutant emission inventory
+guidebook 2023 – Update 2024*. European Environment Agency. The chapter is the guidance
+countries use for these sources in emission inventories under the Air Convention and EU law;
+its software counterpart is COPERT 5.8. It is a technical guidance chapter, not a
+peer-reviewed paper. The snapshot captured the PDF at the EEA's download address on 24 May
+2025.
+
+## What was read
+
+The whole chapter, as text extracted from the PDF: the process description (§2.1), the
+contribution to total emissions (§2.4), the Tier 1 tables (Tables 3-1 and 3-2) and the Tier 2
+tables and speed corrections (Tables 3-4 to 3-9). The speciation tables (3-10 onwards) were
+skimmed.
+
+## What it establishes
+
+- **Tier 1, tyre and brake wear combined** (Table 3-1). PM2.5, passenger cars: 0.0093 g/km per
+  vehicle (95% CI 0.0034–0.0150); PM10 0.0184; TSP 0.0229. Two-wheelers 0.0034, light-duty
+  trucks 0.0139, heavy-duty trucks 0.0316 g/km PM2.5. Tier 1 does not split tyre from brake.
+- **Tier 1, road surface wear** (Table 3-2). PM2.5, passenger cars: 0.0041 g/km (95% CI
+  0.0024–0.0055); PM10 0.0075; TSP 0.0150. Two-wheelers 0.0016 g/km PM2.5.
+- **Tier 2, tyre wear** (Tables 3-4, 3-5). TSP, medium ICE passenger car: 0.0107 g/km
+  (0.0067–0.0162, quality B); medium battery-electric car 0.0116. Mass fraction of TSP: PM10
+  0.600, PM2.5 0.420, PM1 0.060, PM0.1 0.048. The speed correction is 1.39 below 40 km/h,
+  −0.00974·V + 1.78 from 40 to 90 km/h, and 0.902 above 90 km/h.
+- **Tier 2, brake wear** (Tables 3-6, 3-7). TSP, medium ICE passenger car: 0.0122 g/km; medium
+  battery-electric car 0.0035. Mass fraction: PM10 0.980, PM2.5 0.390, PM1 0.100, PM0.1 0.080.
+  The speed correction is 1.67 below 40 km/h, −0.0270·V + 2.75 from 40 to 95 km/h, and 0.185
+  above 95 km/h.
+- **Tier 2, road surface wear** (Tables 3-8, 3-9). TSP, medium ICE passenger car: 0.0150 g/km;
+  medium battery-electric car 0.0169. Mass fraction: PM10 0.50, PM2.5 0.27. No speed
+  correction is given.
+- **The contribution to total emissions is unsettled** (§2.4). CEPMEIP (2003) put the three
+  sources at 24.7% of TSP in the EU-15 but only 3.1% of PM10 and 1.7% of PM2.5. Rauterberg-Wulff
+  (1999) put German tyre-wear PM10 at 56–98 kt a year against about 76 kt from diesel exhaust,
+  which "would suggest that non-exhaust sources may be as significant as exhaust sources". The
+  chapter attributes the spread to differing methods, emission factors and assumptions.
+- **Electric vehicles** (§2.1). Electric vehicles are 280 kg or 24% heavier than their
+  counterparts (Timmers & Achten 2016), which "leads to an increase in all non-exhaust emission
+  sources". Studies cited put the weight effect at 7–10% for tyre wear PM and 9–17% (or
+  10–15%) for brake wear. Electric vehicles typically brake regeneratively; the reduction this
+  gives "needs further research", but preliminary measurements "indicate a significant
+  reduction of brake emissions".
+
+## What it does not establish
+
+- **Ambient concentrations.** The factors are emissions per vehicle-kilometre. The chapter
+  does not give the share of roadside PM2.5 concentration due to non-exhaust sources.
+- **Resuspension.** Resuspended road dust contributes to measured PM, but the chapter gives no
+  method to estimate it (§2.4).
+- **Studded tyres.** No emission factors are given for studded tyres, for lack of experimental
+  data, although they make road wear much higher where they are used.
+- **Measurement of the Tier 1 values.** Tier 1 factors cite "EMEP-Corinair B770 v1.0", an
+  earlier edition of the guidance, not primary measurements.
+
+## What else it holds, unread
+
+The speciation of wear particles into elements and PAHs (Tables 3-10 onwards), the statement that no Tier 3
+method has yet been developed, the heavy-duty and light-duty Tier 2 rows, and the reference list.
+
+## Defects
+
+None found. The extracted text separates superscripts in units ("g km -1 vehicle -1"); the
+values are unaffected.
+
+## Access constraints
+
+The licence of the guidebook was not stated in the chapter as read. EEA content is generally
+reusable with acknowledgement, but that was not checked for this document. An archive holding
+a copy is not a licence to redistribute it.
+
+## Currency
+
+The snapshot never changes. The guidebook is revised periodically; this is the 2023 edition's
+2024 update, and later updates were not looked for.
