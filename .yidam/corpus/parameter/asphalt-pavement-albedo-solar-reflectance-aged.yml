@@ -1,0 +1,22 @@
+class: parameter
+label: Conventional asphalt solar reflectance, aged
+description: |
+  The solar reflectance conventional asphalt can increase to as it ages, behind the [asphalt
+  pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 15–20%. [verified] A summary
+  of cited US studies, not a measurement.
+  Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), Table 2, p. 15.
+properties:
+  symbol: solar reflectance (aged)
+  unit: "%"
+  distribution: observed-range
+  basis: standard
+  lower: 15
+  upper: 20
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

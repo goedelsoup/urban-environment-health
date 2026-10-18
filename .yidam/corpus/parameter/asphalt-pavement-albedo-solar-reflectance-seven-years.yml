@@ -1,0 +1,21 @@
+class: parameter
+label: Conventional asphalt solar reflectance after seven years
+description: |
+  The solar reflectance conventional asphalt may reach after seven years, behind the [asphalt
+  pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 20%. [verified] A summary of
+  a cited US study, not a measurement.
+  Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), Table 2, p. 15.
+properties:
+  symbol: solar reflectance (seven years)
+  value: 20
+  unit: "%"
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
