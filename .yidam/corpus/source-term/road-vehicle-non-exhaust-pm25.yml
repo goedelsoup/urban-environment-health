@@ -29,57 +29,6 @@ properties:
     traffic-design:vehicle-type (vehicle category, powertrain and mass) and
     traffic-design:flow-phenomenon (mean speed, which scales tyre and brake wear). Aligned by
     gather. [inference]
-  parameters:
-    - name: tyre_and_brake_wear_pm25_passenger_car_tier1
-      value: 0.0093
-      unit: g/veh-km
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: road_wear_pm25_passenger_car_tier1
-      value: 0.0041
-      unit: g/veh-km
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: tyre_wear_tsp_passenger_car_ice_medium_tier2
-      value: 0.0107
-      unit: g/veh-km
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: brake_wear_tsp_passenger_car_ice_medium_tier2
-      value: 0.0122
-      unit: g/veh-km
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: road_wear_tsp_passenger_car_ice_medium_tier2
-      value: 0.0150
-      unit: g/veh-km
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: tyre_wear_pm25_mass_fraction
-      value: 0.42
-      unit: fraction of TSP
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: brake_wear_pm25_mass_fraction
-      value: 0.39
-      unit: fraction of TSP
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: road_wear_pm25_mass_fraction
-      value: 0.27
-      unit: fraction of TSP
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: tyre_wear_speed_correction_below_40kmh
-      value: 1.39
-      unit: dimensionless
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
-    - name: brake_wear_speed_correction_below_40kmh
-      value: 1.67
-      unit: dimensionless
-      claim_tag: verified
-      source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
   standing: verified
 links:
   - target: ../jurisdiction/european-union.yml

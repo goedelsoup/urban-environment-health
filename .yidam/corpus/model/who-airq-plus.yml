@@ -11,12 +11,9 @@ properties:
   formulation: |
     RR_Δ = exp(β · ΔC) with β = ln(RR) / I; PAF = (RR_Δ − 1) / RR_Δ; attributable cases = PAF ×
     baseline incidence × population at risk. Uncertainty is carried by repeating this at the
-    confidence bounds of RR. [inference]
-  parameters:
-    - name: counterfactual_concentration
-      value: 5
-      unit: µg/m³ PM2.5 (user-set; WHO 2021 guideline value used here)
-      claim_tag: inference
+    confidence bounds of RR. [inference] The counterfactual concentration, below which no effect
+    is counted, is set by the user; this corpus takes 5 µg/m³ PM2.5, the WHO 2021 guideline
+    value. [inference]
   standing: inference
 links:
   - target: ../exposure-pathway/traffic-pm25-mortality.yml

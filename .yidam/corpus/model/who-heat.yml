@@ -23,32 +23,6 @@ properties:
     = risk reduction × baseline all-cause mortality × population of active travellers, for
     adults within the tool's age band. [verified] Kahlmeier et al. 2017 §3.9.2, whose formula
     is mangled in text extraction; its operands are clear from the surrounding text.
-  parameters:
-    - name: walking_relative_risk
-      value: 0.89
-      unit: RR of all-cause mortality at the reference volume
-      claim_tag: verified
-      source: kahlmeier-2017-who-heat-methods
-    - name: walking_reference_volume
-      value: 168
-      unit: min/week
-      claim_tag: verified
-      source: kahlmeier-2017-who-heat-methods
-    - name: walking_benefit_cap
-      value: 0.30
-      unit: maximum fractional risk reduction
-      claim_tag: verified
-      source: kahlmeier-2017-who-heat-methods
-    - name: walking_age_band
-      value: 20–74
-      unit: years
-      claim_tag: verified
-      source: kahlmeier-2017-who-heat-methods
-    - name: build_up_years
-      value: 5
-      unit: years to full effect, linear
-      claim_tag: verified
-      source: kahlmeier-2017-who-heat-methods
   standing: verified
 links:
   - target: ../exposure-pathway/walking-mortality-benefit.yml
