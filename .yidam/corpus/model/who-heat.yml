@@ -1,39 +1,69 @@
 class: model
 label: WHO HEAT — Health Economic Assessment Tool for walking and cycling
 description: |
-  WHO Europe's tool for the health effects of walking and cycling. It estimates the deaths
-  prevented by a volume of active travel from a relative-risk dose-response, and values them
-  with a value of statistical life. [inference] Recalled, not yet read. Later versions are
-  understood to net off added air-pollution dose and crash risk against the activity benefit.
-  [inference] [open] HEAT's use of a relative-risk dose-response, its reference volume and its
-  cap are to be verified against the HEAT methods document before cataloguing, as the elector
-  asked.
+  WHO Europe's tool for the health effects of walking and cycling. Its physical-activity module
+  scales a relative risk of all-cause mortality from the underlying studies (walking 0.89,
+  cycling 0.90) by the ratio of local to reference volume. It then estimates deaths prevented
+  with a population-attributable-fraction calculation on the mortality rate. [verified] The
+  relation is linear by choice: the authors accept it is most likely non-linear, and chose
+  linearity to avoid needing baseline activity levels. [verified] Walking applies to ages
+  20–74 at a reference of 168 minutes a week (at 4.8 km/h) and is capped at a 30% risk
+  reduction, which is reached at 460 minutes a week. Benefits build up to full effect over five
+  years, 20% a year. [verified] The 2017 edition also holds air-pollution, crash and carbon
+  modules and a valuation step. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md).
+  The cap is an advisory-group decision informed by inspecting the meta-analyses, not a fitted
+  estimate. [verified] The online tool has been revised since 2017, and whether the reference,
+  cap or RR have changed is not held. [open]
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
   formulation: |
-    Risk reduction = (1 − RR) × (observed volume / reference volume), capped. Deaths prevented
+    Risk reduction = (1 − RR) × (local volume / reference volume), capped. Deaths prevented
     = risk reduction × baseline all-cause mortality × population of active travellers, for
-    adults within the tool's age band. [inference]
+    adults within the tool's age band. [verified] Kahlmeier et al. 2017 §3.9.2, whose formula
+    is mangled in text extraction; its operands are clear from the surrounding text.
   parameters:
+    - name: walking_relative_risk
+      value: 0.89
+      unit: RR of all-cause mortality at the reference volume
+      claim_tag: verified
+      source: kahlmeier-2017-who-heat-methods
     - name: walking_reference_volume
       value: 168
       unit: min/week
-      claim_tag: inference
+      claim_tag: verified
+      source: kahlmeier-2017-who-heat-methods
     - name: walking_benefit_cap
       value: 0.30
       unit: maximum fractional risk reduction
-      claim_tag: inference
-  standing: inference
+      claim_tag: verified
+      source: kahlmeier-2017-who-heat-methods
+    - name: walking_age_band
+      value: 20–74
+      unit: years
+      claim_tag: verified
+      source: kahlmeier-2017-who-heat-methods
+    - name: build_up_years
+      value: 5
+      unit: years to full effect, linear
+      claim_tag: verified
+      source: kahlmeier-2017-who-heat-methods
+  standing: verified
 links:
   - target: ../exposure-pathway/walking-mortality-benefit.yml
     relationship: represents
     claim_tag: inference
+    source: kahlmeier-2017-who-heat-methods
   - target: ../dose-response/kelly-2014-walking-all-cause-mortality.yml
     relationship: applies
-    claim_tag: inference
+    claim_tag: verified
+    source: kahlmeier-2017-who-heat-methods
   - target: ../burden-measure/attributable-deaths.yml
     relationship: reports-in
-    claim_tag: inference
+    claim_tag: verified
+    source: kahlmeier-2017-who-heat-methods
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

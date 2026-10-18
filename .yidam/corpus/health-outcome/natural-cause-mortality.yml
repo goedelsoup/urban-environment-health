@@ -6,7 +6,9 @@ description: |
   temperature studies report, because external causes are not expected to respond to the
   exposure. [inference] Recalled, not yet read. It is part of all-cause mortality, so the two
   are never summed in one burden. It is subsumed by all-cause mortality because its ICD-10
-  range, A00–R99, lies inside all-cause's A00–Y98. [inference]
+  range, A00–R99, lies inside all-cause's A00–Y98. [inference] ELAPSE defines natural causes
+  as ICD-9 001–779 and ICD-10 A00–R99. [verified] Source:
+  [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md).
 properties:
   outcome_type: mortality
   icd10: A00–R99
@@ -18,5 +20,7 @@ links:
   - target: ../health-outcome/all-cause-mortality.yml
     relationship: subsumed-by
     claim_tag: inference
+  - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
   - target: ../health-outcome.ont.yml
     relationship: instance-of

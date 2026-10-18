@@ -2,7 +2,9 @@ class: health-outcome
 label: All-cause mortality
 description: |
   Death from any cause, external causes included. This is the outcome the walking and cycling
-  dose-responses behind WHO HEAT were estimated on. [inference] Recalled, not yet read.
+  dose-responses behind WHO HEAT were estimated on. [verified] Source:
+  [Kelly et al. 2014](../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md). Its
+  ICD-10 range is recalled, not yet read. [inference]
 properties:
   outcome_type: mortality
   icd10: A00–Y98
@@ -11,5 +13,7 @@ links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: baseline-rate-in
     claim_tag: inference
+  - target: ../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md
+    relationship: cites
   - target: ../health-outcome.ont.yml
     relationship: instance-of

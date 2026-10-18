@@ -2,12 +2,18 @@ class: dose-response
 label: Chen & Hoek 2020 — long-term PM2.5 and natural-cause mortality
 description: |
   The pooled relative risk of natural-cause mortality per 10 µg/m³ of long-term PM2.5 exposure,
-  from the systematic review and meta-analysis that WHO commissioned for its 2021 Air Quality
-  Guidelines: RR 1.08 (95% CI 1.06–1.09). [inference] Recalled, not yet read. The relation is
-  log-linear in the pooled form. The cohorts include some at very low exposure, which is why WHO
-  set its 2021 guideline value as low as 5 µg/m³. [inference] [open] The exposure range spanned
-  by the pooled cohorts, and so the range outside which this estimate is an extrapolation, is
-  not yet held.
+  from the systematic review and meta-analysis that supported WHO's update of its air quality
+  guidelines: RR 1.08 (95% CI 1.06–1.09). [verified] It pools 107 studies, 104 of them cohorts,
+  62 from North America and 25 from Europe, and the pooled RRs were almost identical across
+  North America, Europe and the Western Pacific. [verified] Meta-analyses restricted to studies
+  at low mean PM2.5 (below 25, 20, 15, 12 and 10 µg/m³) gave RRs similar to or higher than the
+  overall RR, and associations remained below 10 µg/m³. [verified]
+  Source: [Chen & Hoek 2020](../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md),
+  abstract only.
+  The functional form is held as log-linear, the usual form for a pooled RR per increment; the
+  abstract does not name it. [inference] That low-exposure evidence is part of why WHO set its
+  2021 guideline value at 5 µg/m³. [inference] [open] The exposure range spanned by the pooled
+  studies, outside which this estimate is an extrapolation, is in the body, which was not read.
 properties:
   functional_form: log-linear
   relative_risk: 1.08
@@ -15,16 +21,20 @@ properties:
   ci_upper: 1.09
   increment: 10
   increment_unit: µg/m³
-  exposure_range: "[open] not yet held — the span of the pooled cohorts"
+  exposure_range: "[open] the span of the pooled studies, in the unread body; the abstract shows associations persist below 10 µg/m³"
   averaging_period: annual
   counterfactual: none named by the estimate; set by the model that applies it
-  standing: inference
+  standing: verified
 links:
   - target: ../exposure/pm25-annual-mean.yml
     relationship: takes-dose-of
     claim_tag: inference
+    source: chen-hoek-2020-pm-mortality-meta-analysis
   - target: ../health-outcome/natural-cause-mortality.yml
     relationship: predicts-risk-of
     claim_tag: inference
+    source: chen-hoek-2020-pm-mortality-meta-analysis
+  - target: ../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md
+    relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
