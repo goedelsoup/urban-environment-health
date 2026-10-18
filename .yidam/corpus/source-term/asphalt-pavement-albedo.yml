@@ -1,11 +1,15 @@
 class: source-term
 label: Asphalt pavement albedo
 description: |
-  The share of incoming shortwave radiation an asphalt road surface reflects. Fresh asphalt
-  reflects about 0.05 and weathered asphalt about 0.10–0.15, so it absorbs most of the sunlight
-  that falls on it, stores it and re-emits it into the urban canopy layer. [inference] Recalled,
-  not yet read. This term converts a surface into a radiative forcing. The surface itself, as an
-  extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
+  The share of incoming shortwave radiation an asphalt road surface reflects. Conventional
+  asphalt's solar reflectance initially may be 5% and can increase to 15–20% as it ages, as the
+  binder oxidizes and aggregate is exposed; it may reach 20% after seven years. Conventional
+  asphalt and concrete pavements reflect 5 to 40 percent. [verified]
+  Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), §1.2 (p. 5) and Table 2 (p. 15).
+  These are the chapter's summaries of US studies it cites, which were not read. [verified]
+  So asphalt absorbs most of the sunlight that falls on it, stores it and re-emits it into the
+  urban canopy layer. [inference] This term converts a surface into a radiative forcing. The
+  surface itself, as an extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
   materials as extents) is held open across three corpora: this one, land-use-activity, and
   civic-infrastructure. Until that is settled, this term has no `input_from` corpus to align
   with. The `applies-in` edge says only where the term is held for use. The physical value is
@@ -15,10 +19,12 @@ properties:
   source_kind: surface-radiative
   activity_unit: m² of surface
   input_from: "[open] none until land-cover ownership is settled"
-  standing: inference
+  standing: verified
 links:
   - target: ../jurisdiction/european-union.yml
     relationship: applies-in
     claim_tag: inference
+  - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of

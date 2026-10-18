@@ -1,0 +1,21 @@
+class: parameter
+label: Conventional asphalt solar reflectance, initial
+description: |
+  The solar reflectance of new conventional asphalt, behind the [asphalt pavement
+  albedo](../source-term/asphalt-pavement-albedo.yml) term: initially 5%. [verified] A summary of
+  cited US studies, not a measurement.
+  Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), Table 2, p. 15.
+properties:
+  symbol: solar reflectance (initial)
+  value: 5
+  unit: "%"
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

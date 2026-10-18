@@ -1,0 +1,21 @@
+class: parameter
+label: WHO AirQ+ default PM2.5 cut-off value
+description: |
+  The default cut-off value in [WHO AirQ+](../model/who-airq-plus.yml)'s PM2.5 long-term
+  adult-mortality example, above which it counts the burden: 10 µg/m3, the value the 2005 WHO air
+  quality guidelines recommend. [verified] The user may enter another.
+  Source: [WHO Europe 2020](../../catalog/who-europe-2020-airq-plus-introductory-manual.md), p. 10.
+properties:
+  symbol: "cut-off value (PM2.5, long-term)"
+  value: 10
+  unit: µg/m3
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/who-airq-plus.yml
+    relationship: parameter-of
+  - target: ../../catalog/who-europe-2020-airq-plus-introductory-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
