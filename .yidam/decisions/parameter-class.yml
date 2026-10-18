@@ -1,0 +1,82 @@
+id: parameter-class
+summary: model and source-term values move out of the coined `parameter-table` property into a `parameter` class, one node per published value, in the shape shared across the city-engine family
+context: |
+  Since genesis, `model` and `source-term` have each declared a `parameters` property of the coined
+  type `parameter-table`: a list of maps with `name`, `value` or `distribution`, `unit`,
+  `claim_tag` and `source`. By phase anchor-the-source-terms the property held 36 entries: 18 on
+  cnossos-rolling-noise, 10 on road-vehicle-non-exhaust-pm25, 2 on asphalt-pavement-albedo, 5 on
+  who-heat and 1 on who-airq-plus.
+
+  traffic-design, a sibling corpus feeding city-engine, has moved its model parameters into a
+  `parameter` class and generates its engine pack from those nodes. It asked the family to take
+  the same core shape, so one pack generator can read every corpus.
+
+  The claim that the gate reads nothing inside a coined property type was tested here before it
+  was relied on, in a throwaway worktree of main at 1dab48f. One who-heat entry was replaced by
+  one with an undeclared key, a non-numeric `value`, the claim tag `bogus-tag` and a `source`
+  naming no catalog entry. `yidam lint` still passed (gate passed, 0 new violations). The only
+  findings on the node were `orphan-in`, which it already had, and the INFO-level
+  `claim-property-undeclared` on its nested `claim_tag`s. `mise run ci` failed in that worktree,
+  but on a stale REGEN block (PRACTICE.md, stale on main since the phase merge), not on the entry.
+  So the gate's verdict matched traffic-design's reasoning: every value here sat outside it.
+decision: |
+  Add `parameter` (BFO generically dependent continuant, BFO_0000031) with the family's core
+  properties unchanged: `symbol`, `parameter_set`, `value`, `lower`, `upper`, `spread`, `unit`,
+  `distribution` (point | normal | uniform | swept | observed-range), `basis` (fitted | chosen |
+  standard | derived), `standing`. Edges out: `parameter-of` → model, `estimated-by` → finding and
+  `expresses` → population, as in the shared shape.
+
+  Two local departures, both additions:
+    - A second `parameter-of` edge, to `source-term`. In this corpus most published values belong
+      to source terms (CNOSSOS-EU coefficients, EMEP/EEA emission factors), which are not models.
+      A family generator reading `parameter -parameter-of-> model` will not see them, and that is
+      the intended consequence: they are not model parameters. The alternative, inventing model
+      nodes for CNOSSOS-EU and EMEP/EEA just to hang them on, was declined.
+    - Two properties: `vehicle_class` (string), the vehicle class a value is published for
+      (CNOSSOS-EU category 1; EMEP/EEA passenger cars, ICE medium), and `octave_band_hz` (number),
+      the octave band a CNOSSOS-EU coefficient is given for. Without them, the 16 per-band
+      coefficients would differ only in filename.
+
+  Remove `parameters` from model.ont.yml and source-term.ont.yml and from all five nodes in the
+  same phase. The `formulation` on a model, and the description on a source term, stay the prose
+  of record.
+
+  Extracted: 40 nodes.
+    - cnossos-rolling-noise: 21. The 18 list entries, and 3 values stated in its description: the
+      0.05 m source height, the 20 °C reference temperature and the 20 km/h floor speed.
+    - road-vehicle-non-exhaust-pm25: 10, its list. The guidebook names two sets of values, used
+      separately, so these carry `parameter_set` Tier 1 (2) or Tier 2 (8).
+    - who-heat: 9. Its 5 list entries became 6, because the age band 20–74 is two values, a lower
+      and an upper age of applicability, not a distribution. 3 more are stated in its
+      description: the cycling RR 0.90, the walking speed 4.8 km/h and the 460 min/week at which
+      the walking cap is reached.
+
+  Not extracted:
+    - asphalt-pavement-albedo's two entries (0.05; 0.10–0.15) and who-airq-plus's
+      counterfactual_concentration (5 µg/m³). Each was recalled with no source, and the AirQ+ one is
+      a user-set input, not a value the model publishes. The rule is not to extract values no
+      source states. The albedo values stay in that node's description, and the AirQ+ value moves
+      into its formulation, both tagged [inference].
+    - Values computed in this corpus's own prose: the CNOSSOS-EU 26 km/h crossover, and the Tier 2
+      tyre/brake split and battery-electric totals on the non-exhaust node. They are inference
+      over published values, not published values.
+    - The cycling reference volume, age band and cap in WHO HEAT's Table 1. They are in the
+      catalog entry but not stated on the model node, and moving them here would add knowledge,
+      not migrate it.
+
+  No `distribution` value fitted a confidence interval. Kelly/HEAT's RR 0.89 (CI 0.83–0.96) and the
+  EMEP/EEA Tier 1 factors' 95% CIs are each held as `distribution: point`, with the interval in
+  the description and not in `lower`/`upper`. Those fields are reserved for a range that is the
+  distribution, and the family's closed set has no confidence-interval value. Widening that set
+  is a family decision, not a local one.
+
+  No `estimated-by` or `expresses` edge is drawn. No finding here fitted any of these values, and
+  the only population node (adults 30+, EU) is not the group any of them is published for.
+rationale: |
+  A list of maps under a coined type is invisible to the gate. Its tags are counted by nothing
+  and its sources are checked by nothing, so 36 values that an engine would read had no standing
+  the corpus could vouch for. As nodes, each value's `standing` is a declared claim, each `cites`
+  link is a checked edge to a catalog entry, `distribution` and `basis` are closed sets the gate
+  enforces, and `value`, `lower`, `upper` and `spread` must be numbers. The shared shape is kept
+  exactly so one generator reads the whole family. Where this corpus departs, it adds and does
+  not rename, so the shared reading still holds.
