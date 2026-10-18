@@ -1,0 +1,34 @@
+class: guideline
+label: WHO ENG 2018 — road traffic noise guideline level, Lden
+description: |
+  WHO Europe's 2018 guideline level for average road traffic noise: 53 dB Lden. The guideline
+  development group "strongly recommends reducing noise levels produced by road traffic below
+  53 dB Lden"; a companion recommendation sets 45 dB Lnight for night noise, from the 3% of
+  people highly sleep-disturbed at 45.4 dB. [verified] The 53 dB level was set from annoyance:
+  10% of people are highly annoyed at 53.3 dB Lden, rounded to 53. For ischaemic heart disease
+  the relevant risk increase of 5% is reached only at 59.3 dB Lden; 53 dB on that side is the
+  weighted average of the lowest noise levels the studies measured. [verified] The
+  recommendation is strong although the evidence was rated moderate quality. [verified]
+  Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md).
+  So the guideline is not derived from the IHD dose-response held here, and holds no
+  `derived-from` edge. [verified] The annoyance exposure–response it does rest on is from
+  the separate WHO annoyance review (Guski et al. 2017), which this corpus neither catalogs nor
+  holds as a dose-response. [open]
+properties:
+  issuer: World Health Organization Regional Office for Europe
+  guideline_type: guideline-value
+  value: 53
+  value_unit: dB Lden
+  averaging_period: annual
+  issued: "2018"
+  binding: advisory
+  standing: verified
+links:
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: limits
+    claim_tag: inference
+    source: who-2018-environmental-noise-guidelines
+  - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
+  - target: ../guideline.ont.yml
+    relationship: instance-of

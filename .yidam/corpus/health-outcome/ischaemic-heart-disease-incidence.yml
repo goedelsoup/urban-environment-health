@@ -1,9 +1,10 @@
 class: health-outcome
 label: Ischaemic heart disease incidence
 description: |
-  New cases of ischaemic heart disease: angina, myocardial infarction and chronic IHD. This is
-  the cardiovascular outcome WHO's 2018 noise guidelines rated as having the strongest evidence
-  for road traffic noise. [inference] The review behind those guidelines found the most
+  New cases of ischaemic heart disease: angina, myocardial infarction and chronic IHD.
+  [inference] Of the cardiovascular outcomes WHO's 2018 noise guidelines prioritized for road
+  traffic noise, IHD incidence had high-quality evidence and hypertension low. [verified]
+  Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md). The review behind those guidelines found the most
   comprehensive evidence for road traffic noise and IHD, and rated the evidence for IHD
   incidence high. [verified] Source:
   [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md).
@@ -21,6 +22,8 @@ links:
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/who-2018-environmental-noise-guidelines.md
     relationship: cites
   - target: ../health-outcome.ont.yml
     relationship: instance-of

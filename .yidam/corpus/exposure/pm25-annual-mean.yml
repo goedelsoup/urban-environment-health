@@ -2,8 +2,11 @@ class: exposure
 label: PM2.5 annual mean concentration
 description: |
   The annual mean mass concentration of particles of 2.5 µm aerodynamic diameter or less, at
-  the residential address. This is the long-term exposure metric of the cohort studies and of
-  both the WHO guideline and the EU limit value. [inference] Recalled, not yet read. Mass is
+  the residential address. This is the long-term exposure metric of the cohort studies.
+  [inference] Recalled, not yet read. It is the metric of WHO's 2021 annual guideline level and
+  of the EU's calendar-year limit value. [verified] Sources:
+  [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md),
+  [Directive (EU) 2024/2881](../../catalog/eu-2024-2881-ambient-air-quality-directive.md). Mass is
   summed regardless of composition, so traffic-derived particles are assumed as harmful per
   microgram as any other. [open] Whether non-exhaust and exhaust particles are equally toxic
   per unit mass is not settled in this corpus.
@@ -17,5 +20,9 @@ links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: received-by
     claim_tag: inference
+  - target: ../../catalog/who-2021-global-air-quality-guidelines.md
+    relationship: cites
+  - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
+    relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of

@@ -2,8 +2,11 @@ class: jurisdiction
 label: European Union
 description: |
   The European Union, whose air-quality directives set binding limit values for its member
-  states, and whose Environmental Noise Directive (2002/49/EC) requires strategic noise maps
-  in the Lden and Lnight indicators. [inference] Recalled, not yet read. Most of the source
+  states: the recast Directive (EU) 2024/2881 sets a PM2.5 calendar-year limit of 10 µg/m³ from
+  1 January 2030 and repeals Directive 2008/50/EC from 12 December 2026. [verified] Source:
+  [Directive (EU) 2024/2881](../../catalog/eu-2024-2881-ambient-air-quality-directive.md).
+  Its Environmental Noise Directive (2002/49/EC) requires strategic noise maps in the Lden and
+  Lnight indicators. [inference] Recalled, not yet read. Most of the source
   terms seeded here are European: the EMEP/EEA guidebook's emission factors and the CNOSSOS-EU
   noise method. So are the pooled cohorts of the ELAPSE finding. [inference]
 properties:
@@ -12,6 +15,9 @@ properties:
 links:
   - target: ../guideline/eu-aaq-2024-pm25-annual-limit.yml
     relationship: adopts
-    claim_tag: inference
+    claim_tag: verified
+    source: eu-2024-2881-ambient-air-quality-directive
+  - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

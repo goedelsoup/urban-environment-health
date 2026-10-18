@@ -1,0 +1,36 @@
+class: guideline
+label: WHO AQG 2021 — PM2.5 annual guideline level
+description: |
+  WHO's 2021 annual air quality guideline level for PM2.5: 5 µg/m³, with interim targets of
+  35, 25, 15 and 10 µg/m³. [verified] It was set from Chen & Hoek's 2020 review: the pooled RR
+  for all non-accidental mortality, 1.08 per 10 µg/m³, rated high certainty, and the lowest
+  5th-percentile exposures of the studies in that meta-analysis, which average 4.2 µg/m³
+  (4.9 in the sensitivity analysis). Any increase in risk was treated as relevant, and the
+  4.2–4.9 starting point was taken to "support a long-term AQG level of no more than
+  5 µg/m³". [verified] The fourth interim target keeps the 2005 guideline value. [verified]
+  Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md).
+  It is therefore the lowest level at which the evidence was measured, not a level below which
+  risk is known to stop. [inference] The 24-hour guideline level is 15 µg/m³ and is not held as
+  a node here. [verified]
+properties:
+  issuer: World Health Organization
+  guideline_type: guideline-value
+  value: 5
+  value_unit: µg/m³
+  averaging_period: annual
+  issued: "2021"
+  binding: advisory
+  standing: verified
+links:
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: limits
+    claim_tag: inference
+    source: who-2021-global-air-quality-guidelines
+  - target: ../dose-response/chen-hoek-2020-pm25-natural-mortality.yml
+    relationship: derived-from
+    claim_tag: verified
+    source: who-2021-global-air-quality-guidelines
+  - target: ../../catalog/who-2021-global-air-quality-guidelines.md
+    relationship: cites
+  - target: ../guideline.ont.yml
+    relationship: instance-of

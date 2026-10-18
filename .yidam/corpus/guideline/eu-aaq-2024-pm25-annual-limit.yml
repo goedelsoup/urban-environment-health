@@ -1,25 +1,37 @@
 class: guideline
 label: EU AAQ Directive 2024 — PM2.5 annual limit value
 description: |
-  The annual-mean limit value for PM2.5 set by the recast Ambient Air Quality Directive,
-  Directive (EU) 2024/2881: 10 µg/m³, to be attained by 2030. [inference] It replaces the
-  25 µg/m³ limit of Directive 2008/50/EC. It stays above the WHO 2021 guideline value of
-  5 µg/m³ and equals WHO's fourth interim target. [inference] Recalled, not yet read.
-  [open] Whether the recast sets the value by reference to the WHO interim target or to its
-  own impact assessment, and so whether a `derived-from` edge to a dose-response can be
-  defended, waits on reading the directive's recitals.
+  The calendar-year limit value for PM2.5 set by the recast Ambient Air Quality Directive,
+  Directive (EU) 2024/2881 of 23 October 2024: 10 µg/m³, to be attained by 1 January 2030.
+  Until then the limit is 25 µg/m³, to be attained by 11 December 2026, and the directive
+  repeals Directive 2008/50/EC with effect from 12 December 2026. [verified] The directive
+  says it "takes into account" the WHO 2021 guidelines, seeks alignment with them "at the
+  latest by 2050", and has the Commission review its standards by 31 December 2030 and every
+  5 years after. [verified]
+  Source: [Directive (EU) 2024/2881](../../catalog/eu-2024-2881-ambient-air-quality-directive.md).
+  The value stays above the WHO 2021 guideline value of 5 µg/m³ and equals WHO's interim
+  target 4, which is the 2005 guideline value. [verified]
+  Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md).
+  The directive names neither a dose-response nor the interim target as the basis of the value,
+  so no `derived-from` edge is defensible from its text. [verified] Whether the Commission's
+  impact assessment derives it from one is a separate document, not read. [open]
 properties:
   issuer: European Parliament and Council of the European Union
   guideline_type: limit-value
   value: 10
   value_unit: µg/m³
   averaging_period: calendar year
-  issued: "2024"
+  issued: "2024-10-23"
   binding: statutory
-  standing: inference
+  standing: verified
 links:
   - target: ../exposure/pm25-annual-mean.yml
     relationship: limits
     claim_tag: inference
+    source: eu-2024-2881-ambient-air-quality-directive
+  - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
+    relationship: cites
+  - target: ../../catalog/who-2021-global-air-quality-guidelines.md
+    relationship: cites
   - target: ../guideline.ont.yml
     relationship: instance-of
