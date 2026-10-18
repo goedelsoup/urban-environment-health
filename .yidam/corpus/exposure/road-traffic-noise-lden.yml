@@ -2,10 +2,12 @@ class: exposure
 label: Road traffic noise, Lden
 description: |
   The day–evening–night level of road traffic noise at the most exposed façade of the
-  dwelling. It is an annual-average A-weighted level, with 5 dB added to evening hours and
-  10 dB to night hours. [inference] It is the indicator of the EU Environmental Noise
-  Directive's strategic maps and of WHO's 2018 guideline levels. [inference] Recalled, not yet
-  read. It co-occurs with annual PM2.5 because both are emitted by the same road traffic, so
+  dwelling, outdoors. It is an A-weighted level averaged over 24 hours, with a 5 dB penalty
+  added to the evening and 10 dB to the night, held as a long-term, typically annual, average.
+  It is the indicator of WHO's 2018 guideline level for average road traffic noise. [verified]
+  Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md), §2.2.2.
+  It is also the indicator of the EU Environmental Noise Directive's strategic maps.
+  [inference] Recalled, not yet read. It co-occurs with annual PM2.5 because both are emitted by the same road traffic, so
   the dwellings near busy roads that are loud also tend to be polluted. The correlations
   reported at the address are moderate, not high. [inference] A burden that sums the two
   pathways must allow for the overlap, or the confounding of each by the other.
@@ -22,5 +24,7 @@ links:
   - target: ../exposure/pm25-annual-mean.yml
     relationship: co-occurs-with
     claim_tag: inference
+  - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of

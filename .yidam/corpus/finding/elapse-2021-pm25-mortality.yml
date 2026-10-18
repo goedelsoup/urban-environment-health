@@ -10,8 +10,10 @@ description: |
   Associations stayed positive and significant when all observations above 12 µg/m³ were
   removed, and were steeper at low concentrations, levelling off at high ones. [verified]
   Source: [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md).
-  That low-exposure evidence is part of what moved WHO's 2021 guideline value down.
-  [inference] Restated per 10 µg/m³ the estimate is about 1.28, steeper than Chen & Hoek's
+  WHO's 2021 PM2.5 recommendation does not cite ELAPSE; its guideline level was set from the
+  studies in Chen & Hoek's 2020 review. [verified]
+  Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md), §3.2.2.
+  Restated per 10 µg/m³ the estimate is about 1.28, steeper than Chen & Hoek's
   pooled 1.08. [inference] The authors suggest one reason: baseline-year exposure gave clearly
   smaller estimates, so the 2010 exposure may overstate the effect. [verified] [open] Whether
   the remaining difference reflects the low-exposure range, the European setting or the
@@ -49,6 +51,8 @@ links:
     claim_tag: inference
     source: strak-2021-elapse-pm25-mortality
   - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/who-2021-global-air-quality-guidelines.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

@@ -10,10 +10,13 @@ description: |
   overall RR, and associations remained below 10 µg/m³. [verified]
   Source: [Chen & Hoek 2020](../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md),
   abstract only.
-  The functional form is held as log-linear, the usual form for a pooled RR per increment; the
-  abstract does not name it. [inference] That low-exposure evidence is part of why WHO set its
-  2021 guideline value at 5 µg/m³. [inference] [open] The exposure range spanned by the pooled
-  studies, outside which this estimate is an extrapolation, is in the body, which was not read.
+  The 25 studies in the natural-cause meta-analysis had median or mean exposures from 5.9 to
+  59.2 µg/m³, and 5th percentiles as low as 3.0 µg/m³. WHO's 2021 guidelines report the RR as
+  "assuming a linear relationship", and set their 5 µg/m³ guideline level from it and from the
+  lowest 5th percentiles of these studies. [verified]
+  Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md), Table 3.2.
+  The functional form is held as log-linear, reading "linear" as linear in log RR, the usual
+  form for a pooled RR per increment. [inference]
 properties:
   functional_form: log-linear
   relative_risk: 1.08
@@ -21,7 +24,7 @@ properties:
   ci_upper: 1.09
   increment: 10
   increment_unit: µg/m³
-  exposure_range: "[open] the span of the pooled studies, in the unread body; the abstract shows associations persist below 10 µg/m³"
+  exposure_range: study medians 5.9–59.2 µg/m³; 5th percentiles from 3.0 µg/m³
   averaging_period: annual
   counterfactual: none named by the estimate; set by the model that applies it
   standing: verified
@@ -35,6 +38,8 @@ links:
     claim_tag: inference
     source: chen-hoek-2020-pm-mortality-meta-analysis
   - target: ../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/who-2021-global-air-quality-guidelines.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
