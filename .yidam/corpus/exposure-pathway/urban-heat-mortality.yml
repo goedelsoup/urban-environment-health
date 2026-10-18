@@ -1,18 +1,24 @@
 class: exposure-pathway
-label: Urban heat and natural-cause mortality
+label: Urban heat and all-cause mortality
 description: |
   Dark, impervious surfaces absorb sunlight, store it and release it at night, which raises
   urban air temperatures above the rural surroundings: the urban heat island. On hot days the
-  raised temperature raises natural-cause mortality, most of all among older people.
-  [inference] Recalled, not yet read. [open] No dose-response is held. The temperature–mortality
-  relation is non-linear, lagged and specific to each city, and no single estimate is
-  transferable. So the `leads-to` outcome stands here without a `quantified-by` edge, which is
-  what the ontology's consistency rule allows.
+  raised temperature raises mortality, most of all among older people. [inference] Recalled,
+  not yet read.
+  Above a minimum-mortality temperature specific to each location, daily all-cause mortality
+  rises quickly and non-linearly with daily mean temperature, cumulated over up to three weeks.
+  Heat accounted for 0.42% of deaths across 384 locations, and for 1.62% in Italy and 0.30% in
+  the UK. [verified] Source:
+  [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
+  The relation is a curve per location, not a relative risk per degree, so the `quantified-by`
+  edge sizes the pathway only once a location's curve is supplied. [inference]
+  [open] No estimate separates the heat-island increment from the city's background
+  temperature, so how much of this burden the surfaces cause is not held.
 properties:
   chain: |
     Surface materials and cover (land-cover owner [open]) → low albedo and high heat storage →
     raised urban air temperature, mostly at night → heat stress on hot days → raised
-    natural-cause mortality. [inference]
+    all-cause mortality. [inference]
   medium: heat
   direction_of_effect: harm
   standing: inference
@@ -23,8 +29,14 @@ links:
   - target: ../exposure/daily-mean-temperature.yml
     relationship: produces
     claim_tag: inference
-  - target: ../health-outcome/natural-cause-mortality.yml
+  - target: ../health-outcome/all-cause-mortality.yml
     relationship: leads-to
     claim_tag: inference
+    source: gasparrini-2015-temperature-attributable-mortality
+  - target: ../dose-response/gasparrini-2015-temperature-mortality.yml
+    relationship: quantified-by
+    claim_tag: inference
+  - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of

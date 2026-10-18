@@ -1,0 +1,42 @@
+class: dose-response
+label: Gasparrini 2015 — daily mean temperature and all-cause mortality
+description: |
+  The relation between daily mean temperature and daily deaths in 384 locations in 13
+  countries, estimated location by location and then pooled. It is not one curve: each
+  location has its own, a best linear unbiased prediction from a meta-regression on country,
+  average temperature and temperature range. Each curve is a quadratic B-spline with knots at
+  the 10th, 75th and 90th percentiles of the location's temperatures, cumulated over 21 days of
+  lag. Risk is lowest at a minimum-mortality temperature, which is the reference, and rises
+  slowly and linearly below it and quickly and non-linearly above it. [verified]
+  The minimum-mortality temperature is set as a percentile of each location's own
+  temperatures: a country median of the 78th in Spain, 79th in Italy, 90th in the UK, 93rd in
+  Sweden and 81st overall. Heat above it accounts for 0.42% of deaths (95% eCI 0.39–0.44) in all
+  locations, 1.62% in Italy, 1.06% in Spain and 0.30% in the UK. [verified]
+  Mortality is from all causes, or from non-external causes (ICD-10 A00–R99) where all causes
+  were not available. Temperature is from central monitor stations. [verified]
+  Source: [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md),
+  Methods, Results and Tables 1–2.
+  No relative risk per degree is held, because the paper reports none; its curves are in
+  Figure 1 and the appendix, which were not read. [verified] An engine cannot apply this
+  relation without a location's curve and its minimum-mortality temperature. [inference]
+  [open] Whether a curve fitted to a city's central-station temperature holds for the hotter
+  intra-urban temperatures a heat-island model computes is not settled.
+properties:
+  functional_form: spline
+  exposure_range: location mean daily temperatures 2.6–29.3 °C (country means 6.5–27.6 °C); each curve is estimated on its own location's range
+  averaging_period: daily mean, cumulated over a 21-day lag
+  counterfactual: the location's minimum-mortality temperature, a percentile of its own temperature distribution
+  standing: verified
+links:
+  - target: ../exposure/daily-mean-temperature.yml
+    relationship: takes-dose-of
+    claim_tag: verified
+    source: gasparrini-2015-temperature-attributable-mortality
+  - target: ../health-outcome/all-cause-mortality.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+    source: gasparrini-2015-temperature-attributable-mortality
+  - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
+  - target: ../dose-response.ont.yml
+    relationship: instance-of
