@@ -3,7 +3,12 @@ label: Daily mean ambient temperature
 description: |
   The 24-hour mean air temperature, which is the dose of a heat-health pathway. Its relation
   to mortality is non-linear and lagged. Risk is lowest at a minimum-mortality temperature that
-  differs by city, and rises on both sides of it. [inference] Recalled, not yet read. Within a
+  differs by location, and rises on both sides of it; in 384 locations it lay near the 60th
+  percentile of local temperatures in tropical countries and the 78th–93rd in the others.
+  [verified] Source:
+  [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
+  It is computed as the mean of the daily maximum and minimum, or as the 24-hour average, at a
+  central monitor station. [verified] Same source. Within a
   city, the urban heat island raises it above the rural reference that most time-series
   studies use. [open] Whether those studies' estimates transfer to the higher intra-urban
   temperatures this corpus would compute is not settled.
@@ -17,5 +22,7 @@ links:
   - target: ../population/adults-30-plus-eu.yml
     relationship: received-by
     claim_tag: inference
+  - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
