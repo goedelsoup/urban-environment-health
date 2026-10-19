@@ -20,14 +20,15 @@ context: |
   which a parameter here is written in, and an `observed-range` distribution kind: a range the
   source reports as observed, with no distribution stated, held as bounds and never sampled.
 
-  Scenario concepts the engine lacks. city-engine's harness runs five scenario kinds, all
-  traffic (idm-ring, speed-density-curve, speed-density-point, level-bottleneck,
-  level-bottleneck-widths). None of this corpus's is among them. Written in the pack, named plainly:
-    - active-travel-volume (who-heat-walking-460-min-per-week): a population walking a given
-      volume a week. It carries the volume in its id and no parameters; min/week now exists,
-      but the engine has no scenario kind to bind a parameter to.
-  Not written, because no fixture or effect here needs them yet, but needed by any burden the
-  engine would run from this corpus:
+  Scenario kinds. city-engine's harness first ran five, all traffic (idm-ring,
+  speed-density-curve, speed-density-point, level-bottleneck, level-bottleneck-widths), and none
+  of this corpus's. It now runs active-travel-volume on WHO HEAT for walking: walking_volume in
+  min/week, with rr_walking, reference_volume_walking and benefit_cap_walking from the parameter
+  set. The pack's scenario who-heat-walking-460-min-per-week carries walking_volume = 460
+  min/week, verified, on the model node's own span; before, it carried its volume in its id
+  and no parameters, so its fixture could not run.
+  Still not in the engine. Not written, because no fixture or effect here needs them yet, but
+  needed by any burden the engine would run from this corpus:
     - a concentration increment or annual mean (µg/m³) against a cut-off, for AirQ+;
     - a façade noise level (dB Lden), for the noise pathway;
     - a daily mean temperature series (°C) against a location's minimum-mortality temperature,

@@ -121,11 +121,15 @@ FORMULATIONS = {
 }
 
 
-# The engine has no scenario kind for any of these, and no unit for the walking volume
-# (minutes/week) that defines it, so the scenario carries its volume in its id and no
-# parameters. Written so the concept is named; listed in the decision's context.
+# active-travel-volume runs on WHO HEAT for walking (city-engine docs/scenario-kinds.md): it reads
+# walking_volume in min/week, and rr_walking, reference_volume_walking and benefit_cap_walking
+# from the parameter set. The volume is the one the model node states the cap is reached at.
 SCENARIOS = [
-    {"id": "who-heat-walking-460-min-per-week", "kind": "active-travel-volume", "parameters": []},
+    {"id": "who-heat-walking-460-min-per-week", "kind": "active-travel-volume",
+     "parameters": [
+         {"name": "walking_volume", "value": 460, "unit": "min/week", "tier": "verified",
+          "source": src(HEAT, "reduction, which is reached at 460 minutes a week.",
+                        "years, 20% a year. [verified]")}]},
 ]
 
 HEAT_CAP = src(
