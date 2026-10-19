@@ -12,9 +12,9 @@ description: |
   [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
   The relation is a curve per location, not a relative risk per degree, so the `quantified-by`
   edges size the pathway only once a location's curve is supplied. [inference] Two are held:
-  the 2015 curves above, and the 854-city European curves by age group that the heat-island
-  assessment below actually applied. Neither supersedes the other; they cover different places.
-  [inference]
+  the 2015 curves above, and the 854-city European curves by age group, an earlier version of
+  which the heat-island assessment below applied. Neither supersedes the other; they cover
+  different places. [inference]
   In 93 European cities in summer 2015, a health impact assessment put the modelled heat island
   at 1.5 °C on a population-weighted city average (city range 0.5–3.0 °C), 1.9 °C at night
   against 0.6 °C by day. Comparing modelled temperatures with and without it attributed 6,700
@@ -41,8 +41,20 @@ description: |
   error does not reach their 4.3%. In Masselot's own results the change in the curves moved
   heat attributable fractions by about 1% in the median, so a shift of that order is all the
   correction could bring here. [inference]
-  [open] Iungman et al. took the functions before publication; that they are the v1.0.0 curves
-  is not shown, though the authors' repository presents the paper as an application of them.
+  But the curves the assessment applied are not the published ones. Its supplement takes them
+  from an unpublished "801 cities" version, and the hottest temperature each covers is within
+  0.5 °C of the published curve's range in only 11 of 88 cities matched, a median 1.7 °C
+  lower, and 10 °C lower in Sevilla (25.2 against 35.2 °C). [verified] Sources: the
+  [Iungman supplement](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md), Table S3,
+  against the [ERF dataset](../../catalog/masselot-2023-erf-dataset.md)'s temperature
+  percentiles.
+  Above that maximum the assessment held risk flat rather than extrapolate, and the hottest
+  250 m temperature exceeds it in 86 of 93 cities, by a median 3.4 °C. [verified] Same
+  supplement. Where the cap binds, removing the heat island changes no risk, so the 4.3% leaves
+  out heat-island deaths on the hottest days in the hottest cells, and is a floor more than a
+  central estimate. [inference]
+  [open] How much the cap lowers the 6,700, and how the 801-city curves differ from the
+  published ones in shape, are not held.
   [open] The assessment sizes only tree cover. How much of the island, and of its deaths, is
   due to surface albedo, as distinct from vegetation loss and street geometry, is not held.
 properties:
