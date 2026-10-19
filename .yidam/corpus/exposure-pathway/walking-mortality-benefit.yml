@@ -7,9 +7,17 @@ description: |
   through the dose-response the pathway is quantified by. The last step, weekly walking to
   mortality, is the cohorts' association, adjusted for other activity; the first, trips to
   MET-hours, is a conversion at an assumed intensity, which an active-travel model sets, 4.0
-  METs for walking in the model below. [verified] [open] Whether walking trips add activity
-  or replace activity the walker would have done anyway is not held, and the conversion
-  assumes they add it.
+  METs for walking in the model below. [verified] The conversion assumes walking trips add
+  activity rather than replace activity the walker would have done anyway. In a one-year UK
+  cohort of 1628 adults, those whose walking for transport rose did 127.0 min/week more
+  activity in total than those whose walking held steady (adjusted; 95% CI 85.8–168.2), and
+  their recreational activity did not change with it (−0.7 min/week, −39.0 to 37.7); no
+  compensation was seen. [verified] Source:
+  [Sahlqvist et al. 2013](../../catalog/sahlqvist-2013-active-travel-total-physical-activity.md).
+  So the assumption is supported for recreation on that evidence. [inference] [open] Whether
+  the extra walking causes the extra activity, rather than following from it, is not settled:
+  the cohort was self-reported, older and more educated than the population, and the authors
+  leave the direction unknown.
   This is a benefit pathway with a behavioural exposure, so it originates in no source term.
   The dose comes from travel-demand's mode shares. [inference]
   The same walker also inhales more traffic pollution, and runs a crash risk, held in
@@ -55,6 +63,8 @@ links:
   - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
     relationship: cites
   - target: ../../catalog/tainio-2016-air-pollution-active-travel-break-even.md
+    relationship: cites
+  - target: ../../catalog/sahlqvist-2013-active-travel-total-physical-activity.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
