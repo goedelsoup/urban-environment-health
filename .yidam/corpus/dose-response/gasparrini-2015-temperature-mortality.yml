@@ -20,7 +20,10 @@ description: |
   Figure 1 and the appendix, which were not read. [verified] An engine cannot apply this
   relation without a location's curve and its minimum-mortality temperature. [inference]
   [open] Whether a curve fitted to a city's central-station temperature holds for the hotter
-  intra-urban temperatures a heat-island model computes is not settled.
+  intra-urban temperatures a heat-island model computes is not settled. In London it did not:
+  heat risk followed the city-wide series, not the cell's temperature. [verified] Source:
+  [Milojevic et al. 2016](../../catalog/milojevic-2016-uhi-acclimatization-london.md).
+  That is one city with few hot days. [inference]
 properties:
   functional_form: spline
   exposure_range: location mean daily temperatures 2.6–29.3 °C (country means 6.5–27.6 °C); each curve is estimated on its own location's range
@@ -37,6 +40,8 @@ links:
     claim_tag: inference
     source: gasparrini-2015-temperature-attributable-mortality
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
+    relationship: cites
+  - target: ../../catalog/milojevic-2016-uhi-acclimatization-london.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

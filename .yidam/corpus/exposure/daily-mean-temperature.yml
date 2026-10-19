@@ -21,8 +21,18 @@ description: |
   The correction is fitted on city means, so it keeps each cell's departure from the city mean,
   which is the heat island itself, to within the factor 1/β, and moves the city's level onto
   the reanalysis scale. [inference]
-  [open] Whether a curve fitted on station or reanalysis temperature holds for the hotter
-  intra-urban temperatures this corpus would compute is not settled.
+  One study tested that transfer within a city. London deaths in 1993–2006 were grouped by
+  each 1 km cell's modelled heat-island anomaly, −0.93 to +0.63 °C. Against one city-wide
+  station series, the hot-day risk barely differed between hot and cool areas. Per 1 °C of
+  anomaly it was multiplied by 1.004 (95% CI 0.950–1.061), against 1.070 if risk followed the
+  local temperature. A fixed-shape curve did not shift with the anomaly, which rejects "follows
+  the local temperature" (p = 0.02). [verified] Source:
+  [Milojevic et al. 2016](../../catalog/milojevic-2016-uhi-acclimatization-london.md).
+  So in London, reading the city curve off a cell's hotter temperature would overstate the
+  heat-island's toll, and with it the benefit of cooling that cell. [inference]
+  [open] Whether that holds in cities with more hot days, for anomalies larger than London's
+  1.6 °C, or for a cooling that changes a cell's temperature over time rather than between
+  neighbourhoods, is not settled.
 properties:
   exposure_kind: environmental
   agent: daily mean temperature
@@ -36,6 +46,8 @@ links:
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
     relationship: cites
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
+    relationship: cites
+  - target: ../../catalog/milojevic-2016-uhi-acclimatization-london.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
