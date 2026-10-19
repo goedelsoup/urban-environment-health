@@ -4,6 +4,13 @@ description: |
   The walking speed [WHO HEAT](../model/who-heat.yml)'s reference volume assumes: 4.8 km/hour.
   [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9.3, p. 30.
+  The 2024 update gives 5.3 km/hour instead, the minimum pace it says is needed for a
+  health benefit, and keeps the reference at 168 minutes a week. [verified]
+  Source: [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md), §3.10.2, p. 45,
+  and Table 7, p. 62.
+  The value here is the 2017 edition's. Since the reference is set in minutes, the speed only
+  matters where a volume is entered as distance, and there the 2024 speed gives about 9% fewer
+  minutes for the same kilometres. [inference]
 properties:
   symbol: walking_speed
   value: 4.8
@@ -15,6 +22,8 @@ links:
   - target: ../model/who-heat.yml
     relationship: parameter-of
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-europe-2024-heat-methods.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
