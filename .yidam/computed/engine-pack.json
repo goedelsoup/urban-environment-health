@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "663e505a593e2d1a93f4b4dd8acd4b410bd8ff7a",
+  "corpus_commit": "cd5c338018730eb819b8b4848569fe34c79ac336",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -524,7 +524,19 @@
     {
       "id": "who-heat-walking-460-min-per-week",
       "kind": "active-travel-volume",
-      "parameters": []
+      "parameters": [
+        {
+          "name": "walking_volume",
+          "value": 460,
+          "unit": "min/week",
+          "tier": "verified",
+          "source": {
+            "node": "model/who-heat.yml",
+            "span": "reduction, which is reached at 460 minutes a week.",
+            "tier_span": "years, 20% a year. [verified]"
+          }
+        }
+      ]
     }
   ],
   "fixtures": [
