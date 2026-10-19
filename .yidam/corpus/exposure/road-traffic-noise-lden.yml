@@ -7,10 +7,18 @@ description: |
   It is the indicator of WHO's 2018 guideline level for average road traffic noise. [verified]
   Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md), §2.2.2.
   It is also the indicator of the EU Environmental Noise Directive's strategic maps.
-  [inference] Recalled, not yet read. It co-occurs with annual PM2.5 because both are emitted by the same road traffic, so
-  the dwellings near busy roads that are loud also tend to be polluted. The correlations
-  reported at the address are moderate, not high. [inference] A burden that sums the two
-  pathways must allow for the overlap, or the confounding of each by the other.
+  [inference]
+  It co-occurs with traffic air pollution because both are emitted by the same road traffic,
+  so the dwellings near busy roads that are loud also tend to be polluted. [inference] In nine
+  Danish and Swedish cohorts road-noise Lden correlated 0.62 with NO2 at the address, and its
+  other correlations with air pollution were "low to moderate"; adjusting for PM2.5 lowered
+  its hazard ratio for IHD from 1.03 to 1.02 per 10 dB, and from 1.06 to 1.04 excluding angina.
+  [verified] Source:
+  [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md).
+  The correlation with PM2.5 itself is in the paper's supplement, not read. [open]
+  So the overlap with PM2.5 is real but small for the noise estimate, and larger with NO2, the
+  more local traffic marker. [inference] A burden that sums the two pathways must still allow
+  for the overlap, or the confounding of each by the other. [inference]
 properties:
   exposure_kind: environmental
   agent: Lden
@@ -25,6 +33,8 @@ links:
     relationship: co-occurs-with
     claim_tag: inference
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of

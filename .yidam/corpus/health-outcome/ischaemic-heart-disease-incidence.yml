@@ -9,8 +9,11 @@ description: |
   incidence high. [verified] Source:
   [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md).
   ELAPSE uses ICD-10 I20–I25 for IHD. [verified] Source:
-  [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md). The list of conditions
-  is recalled, not yet read.
+  [Strak et al. 2021](../../catalog/strak-2021-elapse-pm25-mortality.md). Within it, a noise
+  cohort separates angina pectoris (I20), myocardial infarction (I21–I23) and mostly chronic
+  IHD (I25), and notes that angina is the least well captured in national registers.
+  [verified] Source:
+  [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md).
 properties:
   outcome_type: morbidity
   icd10: I20–I25
@@ -24,6 +27,8 @@ links:
   - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
     relationship: cites
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../health-outcome.ont.yml
     relationship: instance-of

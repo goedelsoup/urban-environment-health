@@ -16,6 +16,13 @@ description: |
   The 59.3 is what a log-linear RR of 1.08 per 10 dB gives for a 5% increase above 53 dB:
   10 × ln 1.05 / ln 1.08 ≈ 6.3 dB. [inference] The form is held as log-linear, the usual form
   for an RR per 10 dB; neither the review nor the guidelines name it. [inference]
+  A later pooled analysis of nine Scandinavian cohorts, 22,459 cases, found 1.03 (1.00–1.05)
+  per 10 dB over the whole range, a better fit for a curve than a line, and a threshold at
+  54 dB with 1.05 (1.02–1.08) above it; its authors set that beside this 1.08 as comparable.
+  [verified] Source:
+  [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md).
+  So on that evidence the log-linear form holds above about 55 dB and overstates below it.
+  [inference]
 properties:
   functional_form: log-linear
   relative_risk: 1.08
@@ -39,6 +46,8 @@ links:
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

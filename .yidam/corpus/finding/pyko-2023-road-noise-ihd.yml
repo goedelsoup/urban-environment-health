@@ -1,0 +1,52 @@
+class: finding
+label: NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts
+description: |
+  A pooled analysis of nine Danish and Swedish cohorts (Pyko et al. 2023): 132,801 adults free
+  of IHD at baseline, 22,459 incident cases over a mean 19.7 years. Road, railway and aircraft
+  noise were modelled as Lden at the most exposed façade over each residential history, with
+  PM2.5 and NO2 at the same addresses. [verified]
+  Per 10 dB Lden of road noise over the prior 5 years, the hazard ratio for IHD was 1.03
+  (95% CI 1.00–1.05); for IHD excluding angina 1.06 (1.03–1.08); for myocardial infarction
+  1.02 (0.99–1.05). With PM2.5 added these fell to 1.02 (1.00–1.04), 1.04 (1.01–1.07) and 1.00
+  (0.96–1.04). [verified] The curve for IHD departs from linearity, with a threshold suggested
+  at 54 dB and 1.05 (1.02–1.08) per 10 dB above it. [verified] Road noise correlated 0.62 with
+  NO2 at the address. [verified]
+  Source: [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md),
+  Tables 2 and 3 and Results.
+  So noise is associated with IHD after adjustment for the fine particles from the same
+  traffic, and the association is smaller than WHO's 8% per 10 dB unless it is read above
+  about 55 dB, where it comes close. [inference] Angina, the least well registered subtype,
+  showed no association; the clearer subtypes did, which argues against the overall HR being
+  an artefact of case mix. [inference]
+  It measures road traffic noise Lden and observes IHD incidence, ICD-10 I20–I25. [verified]
+properties:
+  method: cohort
+  effect_value: 1.03
+  effect_unit: hazard ratio for incident IHD per 10 dB Lden of road noise, 5-year mean
+  conditions: |
+    Cohorts from Copenhagen and Aarhus, nationwide Denmark (nurses), Malmö, Gothenburg and
+    Stockholm County, followed between 1975 and 2017. Median road noise 54.5 dB Lden
+    (5th–95th percentile 40.0–68.1); median PM2.5 18.7 µg/m³ overall. Main model adjusted for
+    age, cohort, sex, calendar year, education, marital status, area income and other noise
+    sources; the PM2.5 model lost most of one Gothenburg cohort. [verified]
+  standing: verified
+links:
+  - target: ../exposure-pathway/road-noise-ischaemic-heart-disease.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/european-union.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: pyko-2023-transport-noise-ihd-scandinavian-cohorts
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: measures
+    claim_tag: inference
+    source: pyko-2023-transport-noise-ihd-scandinavian-cohorts
+  - target: ../health-outcome/ischaemic-heart-disease-incidence.yml
+    relationship: observes
+    claim_tag: inference
+    source: pyko-2023-transport-noise-ihd-scandinavian-cohorts
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

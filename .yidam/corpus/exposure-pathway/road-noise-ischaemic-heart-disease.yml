@@ -5,10 +5,19 @@ description: |
   dwelling's façade. Chronic exposure, through stress responses and disturbed sleep, raises
   the incidence of ischaemic heart disease. [inference] The size of the effect is 8% per 10 dB
   Lden over about 40–80 dB. [verified] Source: [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md),
-  through the dose-response the pathway is quantified by. The chain is recalled, not yet
-  read. [open] The
-  biological mechanism, through stress hormones, blood pressure and sleep fragmentation, is
-  held only in prose.
+  through the dose-response the pathway is quantified by.
+  The last link, façade Lden to IHD incidence, is observed in nine Danish and Swedish cohorts:
+  HR 1.03 (1.00–1.05) per 10 dB for IHD, 1.06 (1.03–1.08) excluding angina, and 1.02 and 1.04
+  after adjustment for PM2.5 from the same addresses. The curve suggests a threshold at 54 dB,
+  with 1.05 (1.02–1.08) per 10 dB above it. [verified] Source:
+  [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md).
+  So the noise link survives adjustment for traffic's fine particles, and the 8% is near what
+  these cohorts show above about 55 dB, not over the whole 40–80 dB range. [inference] A
+  burden that applies 8% per 10 dB from 40 dB would count risk below 55 dB that these cohorts
+  do not see. [inference]
+  [open] The steps between the façade level and the heart, through stress hormones, blood
+  pressure and sleep fragmentation, are held only in prose; the pooled cohorts measured none
+  of them.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -39,6 +48,8 @@ links:
     relationship: quantified-by
     claim_tag: inference
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
