@@ -49,6 +49,13 @@ skimmed.
 - **Tier 2, road surface wear** (Tables 3-8, 3-9). TSP, medium ICE passenger car: 0.0150 g/km;
   medium battery-electric car 0.0169. Mass fraction: PM10 0.50, PM2.5 0.27. No speed
   correction is given.
+- **The road-wear basis, Tier 1 against Tier 2** (§3.2.1, Table 3-2; §3.3.3, Tables 3-8 and
+  3-9; re-read 2026-10-19). Equation (9) multiplies EF_R by Nj, the "number of vehicles", and
+  Mj, "mileage driven by vehicles in category j", and gives EF_R in [g/km]. Table 3-8's header
+  is "(g/km)", as Table 3-4's for tyre wear is, whose equation (2) says "by each vehicle". Tier
+  1's road surface wear factors are in "g km-1 vehicle-1", with Mj "average mileage driven per
+  vehicle". The passenger-car Tier 1 TSP factor is 0.0150, the Tier 2 medium ICE car's value;
+  times Table 3-9's fractions, 0.0150 gives 0.0075 PM10 and 0.0041 PM2.5, Tier 1's own values.
 - **The contribution to total emissions is unsettled** (§2.4). CEPMEIP (2003) put the three
   sources at 24.7% of TSP in the EU-15 but only 3.1% of PM10 and 1.7% of PM2.5. Rauterberg-Wulff
   (1999) put German tyre-wear PM10 at 56–98 kt a year against about 76 kt from diesel exhaust,
@@ -79,7 +86,8 @@ method has yet been developed, the heavy-duty and light-duty Tier 2 rows, and th
 
 ## Defects
 
-None found. The extracted text separates superscripts in units ("g km -1 vehicle -1"); the
+Equation (9) words Mj as "mileage driven by vehicles in category j", where equations (1) and (2)
+say per vehicle; read with Nj, the per-vehicle reading is the one that keeps the units. The extracted text separates superscripts in units ("g km -1 vehicle -1"); the
 values are unaffected.
 
 ## Access constraints

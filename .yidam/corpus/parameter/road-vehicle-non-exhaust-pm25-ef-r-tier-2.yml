@@ -7,8 +7,12 @@ description: |
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-8.
   Equation (9), §3.3.3, multiplies it by the number of vehicles and the "mileage driven by
   vehicles in category j", where the tyre and brake equation says "by each vehicle".
-  [verified] [open] Whether the road-wear factor is per vehicle-kilometre, as the tyre and
-  brake ones are, is not stated in the chapter as read.
+  [verified] Tier 1 gives road surface wear in "g km-1 vehicle-1", passenger-car TSP 0.0150, and
+  this factor times the Tier 2 PM10 and PM2.5 fractions (0.50, 0.27) gives Tier 1's 0.0075 and
+  0.0041. Table 3-8's "(g/km)" is the label Table 3-4 uses for tyre wear too. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Tables 3-2, 3-8 and 3-9.
+  It is per vehicle-kilometre: the Tier 2 value is the Tier 1 per-vehicle factor, and only that
+  reading keeps equation (9)'s units with Nj counting vehicles. [inference]
 properties:
   symbol: EF_R
   parameter_set: Tier 2
