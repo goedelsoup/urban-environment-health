@@ -28,8 +28,16 @@ description: |
   air-conditioning use shows in a larger temperature effect, which the curves carry, rather
   than in an episode term. [inference] The size of any European added effect is in a figure not
   read, and Moldova's, under the strictest definition, is the exception. [verified]
-  [open] Whether a warning system's declared episodes, rather than percentile-defined waves,
-  carry an added effect is not held.
+  Declared episodes have been tested in one national system. Across 2,817 US counties,
+  2006–2016, people 65 and over died at the same rate on days under a National Weather Service
+  heat alert as on matched days without one at the same heat index (±2 °F): RR 1.005
+  (0.997–1.013). On those same days, 12 °F more heat did raise mortality, 1.011 (1.005–1.016).
+  Only 54.6% of alert days could be matched, the hottest least often. [verified] Source:
+  [Weinberger et al. 2021](../../catalog/weinberger-2021-heat-alerts-medicare-mortality.md).
+  So, at a given temperature, being declared adds no measurable mortality there, net of
+  whatever protection the alert gives; the day's temperature carries the risk. [inference]
+  [open] Whether that holds in European warning systems, on the hottest days, or for the
+  episode and the alert's protection taken apart, is not held.
 properties:
   context_type: episode
   standing: inference
@@ -40,6 +48,8 @@ links:
   - target: ../../catalog/gasparrini-armstrong-2011-heat-wave-added-effect.md
     relationship: cites
   - target: ../../catalog/guo-2017-heat-wave-mortality-multicountry.md
+    relationship: cites
+  - target: ../../catalog/weinberger-2021-heat-alerts-medicare-mortality.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
