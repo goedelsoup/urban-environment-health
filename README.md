@@ -46,7 +46,7 @@ Fields: corpus node count, open questions, catalog entries, claim counts, genesi
         a built index are both facts about one machine. Ask `yidam phases`,
         `yidam index-status`, or `yidam status --format json`, for those.
 -->
-**73 nodes** · 17 open · 17 sources · claims 186v / 65i / 21o · edges 8v / 49i / 0o · genesis 2026-10-18
+**73 nodes** · 17 open · 18 sources · claims 188v / 67i / 21o · edges 8v / 49i / 0o · genesis 2026-10-18
 <!-- /REGEN -->
 
 ## Artifacts

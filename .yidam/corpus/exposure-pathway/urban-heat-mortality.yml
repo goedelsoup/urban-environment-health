@@ -55,13 +55,24 @@ description: |
   central estimate. [inference]
   [open] How much the cap lowers the 6,700, and how the 801-city curves differ from the
   published ones in shape, are not held.
-  [open] The assessment sizes only tree cover. How much of the island, and of its deaths, is
-  due to surface albedo, as distinct from vegetation loss and street geometry, is not held.
+  In a land-model study of 60 North American cities, the summer daytime surface heat island
+  comes mostly from the urban–rural contrast in surface resistance: less soil moisture and
+  vegetation to evaporate water. The cities' greater reflection and heat storage contribute
+  cooling by day, though the albedo term depends on the effective albedos the model assumes,
+  and the stored heat is released at night, adding to the night-time island. [verified]
+  Source: [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md),
+  simulation, surface temperature.
+  So the route from surface materials to the heat island runs less through low reflectance
+  than through lost evaporation by day and stored heat released at night; and the night-time
+  island is the larger part of the one the European assessment sized. [inference]
+  [open] The size of each contribution (in figures not read), whether it holds for the air
+  heat island in European cities, and how much pavement albedo in particular adds once
+  canyon geometry is counted, are not held.
 properties:
   chain: |
-    Surface materials and cover (land-cover owner [open]) → low albedo and high heat storage →
-    raised urban air temperature, about three times more at night than by day → heat stress
-    on hot days → raised all-cause mortality. [inference]
+    Surface materials and cover (land-cover owner [open]) → less evaporation by day, and heat
+    stored by day and released at night → raised urban air temperature, about three times more
+    at night than by day → heat stress on hot days → raised all-cause mortality. [inference]
   medium: heat
   direction_of_effect: harm
   effect:
@@ -98,6 +109,8 @@ links:
   - target: ../../catalog/masselot-2023-european-cities-temperature-mortality.md
     relationship: cites
   - target: ../../catalog/masselot-2023-erf-dataset.md
+    relationship: cites
+  - target: ../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
