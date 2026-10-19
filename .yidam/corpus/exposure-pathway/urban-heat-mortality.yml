@@ -23,9 +23,16 @@ description: |
   Those deaths are the difference between two simulated scenarios, not counted deaths, so the
   `effect` below is held as inference, and no `finding` node is made from it: the finding class
   excludes simulation outputs. [inference]
-  [open] Its exposure–response functions come from Masselot et al. 2023, whose record carries
-  an expression of concern and a correction for a coding error that lowered heat and cold
-  estimates. Whether the functions this assessment used carried that error is not held.
+  Its exposure–response functions come from Masselot et al. 2023, corrected in July 2024 for a
+  coding error. Across the correction the age-specific relative risks move by 0.01 at most and
+  the heat attributable fraction stays 0.69%, while the heat excess deaths fall from 20,173 to
+  13,589; only the corrected counts equal that fraction of the deaths in Table 1. [verified]
+  Source: [Masselot et al. 2023](../../catalog/masselot-2023-european-cities-temperature-mortality.md),
+  both versions compared.
+  So the error lay in turning risks into death counts, not in the curves, and Iungman et al.,
+  who applied the curves to their own Eurostat mortality, are unlikely to carry it. [inference]
+  [open] Iungman et al. took the functions before publication; that those match either
+  published version is not held.
   [open] The assessment sizes only tree cover. How much of the island, and of its deaths, is
   due to surface albedo, as distinct from vegetation loss and street geometry, is not held.
 properties:
@@ -61,6 +68,8 @@ links:
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
     relationship: cites
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
+    relationship: cites
+  - target: ../../catalog/masselot-2023-european-cities-temperature-mortality.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
