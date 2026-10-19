@@ -5,6 +5,10 @@ description: |
   the [road vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term:
   0.015 g/km, quality code C–D. [verified]
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-8.
+  Equation (9), §3.3.3, multiplies it by the number of vehicles and the "mileage driven by
+  vehicles in category j", where the tyre and brake equation says "by each vehicle".
+  [verified] [open] Whether the road-wear factor is per vehicle-kilometre, as the tyre and
+  brake ones are, is not stated in the chapter as read.
 properties:
   symbol: EF_R
   parameter_set: Tier 2
