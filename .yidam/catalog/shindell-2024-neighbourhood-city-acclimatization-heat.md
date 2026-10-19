@@ -70,10 +70,8 @@ city maps (S1–S5).
 
 ## Defects
 
-The abstract gives "1.0–1.5 excess heat deaths per year per 100,000 persons" for a 10 °C
-hotter neighbourhood, where Table 2's average slope with fine OT is 0.13 per 10,000 (1.3 per
-100,000); consistent, but the abstract does not say this is a slope from one year's run. A
-Crossref query on 2026-10-19 for works updating its DOI returned none.
+None found in the text read. A Crossref query on 2026-10-19 for works updating its DOI
+returned none.
 
 ## Access constraints
 
