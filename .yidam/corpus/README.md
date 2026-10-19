@@ -30,7 +30,7 @@ Sorted by: kind, then alphabetically.
 | [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 7 | 7v / 3i / 1o | 1v / 1i / 0o | 69 |
 | [who-eng-2018-road-noise-ihd.yml](dose-response/who-eng-2018-road-noise-ihd.yml) | dose-response | WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence | 6 | 5v / 3i / 0o | 0v / 2i / 0o | 53 |
 | [daily-mean-temperature.yml](exposure/daily-mean-temperature.yml) | exposure | Daily mean ambient temperature | 5 | 4v / 2i / 1o | 0v / 1i / 0o | 53 |
-| [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 6 | 3v / 3i / 1o | 0v / 1i / 0o | 46 |
+| [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 7 | 4v / 4i / 1o | 0v / 1i / 0o | 56 |
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 10 | 6v / 7i / 1o | 0v / 4i / 0o | 86 |
