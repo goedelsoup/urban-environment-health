@@ -1,0 +1,9 @@
+format_version: 1
+phase: source-the-noise-guideline
+type: Investigation
+input:
+  commit: 3ad57139956e30b747255bfa498499b32550073c
+  manifest_sha256: d92f7dab75f3dd748867a76e02ebe77a70138566b8682ff874679f73482c9145
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
