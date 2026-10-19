@@ -14,7 +14,16 @@ description: |
   [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md). So for
   traffic as a whole, mass is a fair dose on that evidence. [inference] [open] Whether wear
   particles alone are as harmful per microgram as exhaust particles is not settled: that
-  traffic source mixes the two.
+  traffic source mixes the two. A 2022 review finds no study that gives the comparison.
+  Epidemiology follows wear through tracers shared with other sources (Cu, Zn, Fe), per
+  interquartile range rather than per µg/m³ of wear PM. In eight pooled European cohorts,
+  PM2.5 Cu, Fe and Zn were associated with all-cause mortality after adjustment for PM2.5
+  mass. In mice, some brake wear was more inflammatory than diesel exhaust at equal dose and
+  some was not, at doses far above ambient. The authors find "no consensus on the relative
+  toxicity of the major components or sources of PM". [verified] Source:
+  [Fussell et al. 2022](../../catalog/fussell-2022-non-exhaust-particles-health-review.md).
+  So the mass assumption is neither supported nor refuted for wear alone, and the evidence
+  that would settle it does not yet exist. [inference]
 properties:
   exposure_kind: environmental
   agent: PM2.5
@@ -30,6 +39,8 @@ links:
   - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
     relationship: cites
   - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/fussell-2022-non-exhaust-particles-health-review.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
