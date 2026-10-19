@@ -17,10 +17,15 @@ description: |
   [Harrison et al. 2021](../../catalog/harrison-2021-non-exhaust-emissions-review.md).
   So most of the wear mass a vehicle sheds is coarse and falls outside the PM2.5 this pathway
   carries; at the sub-microgram PM2.5 increments measured, the 8% per 10 µg/m³ gives a
-  relative risk raised by well under 1%. [inference] The link from inhaled dose to death is read only through the
-  dose-response. [open] How much of an urban resident's annual PM2.5 is traffic wear is not
-  held for any European city. The dose-response is estimated for PM2.5 mass from all
-  sources. Applying it to the traffic increment assumes traffic particles are as harmful per
+  relative risk raised by well under 1%. [inference] The link from inhaled dose to death is
+  read only through the dose-response. Receptor modelling at five southern European sites in
+  2013 put exhaust and non-exhaust together, traffic nitrate excluded, at 2.3–9.4 µg/m³
+  (14–37%) of annual PM2.5. In PM2.5 non-exhaust was below exhaust at four sites and similar
+  at Milan, and it was 1–8% of PM2.5 on high-pollution days. [verified] Source:
+  [Amato et al. 2016](../../catalog/amato-2016-airuse-pm-source-apportionment.md).
+  [open] Non-exhaust's own annual PM2.5 per European city is not held: AIRUSE gives it only
+  in a figure not read, at single sites rather than where residents live.
+  The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic increment assumes traffic particles are as harmful per
   microgram as the mix. In the ELAPSE cohorts traffic-source PM2.5, exhaust and brake-wear
   tracers together, carried the same hazard per µg/m³ as PM2.5 mass. [verified] Source:
   [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md), through
@@ -60,6 +65,8 @@ links:
   - target: ../../catalog/harrison-2021-non-exhaust-emissions-review.md
     relationship: cites
   - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/amato-2016-airuse-pm-source-apportionment.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
