@@ -1,51 +1,80 @@
 ---
-name: pmc-pmc8043724
+name: "Bloemsma et al. 2021 — Green space, air pollution, traffic noise and saliva cortisol in children: the PIAMA study"
+description: "A cross-sectional analysis in the Dutch PIAMA birth cohort: 1,027 twelve-year-olds gave saliva on one day (30 minutes after waking and at 8 pm), and the diurnal cortisol slope was regressed on modelled residential road and rail noise (Lden, 2011), air pollution and green space. Road traffic noise per IQR (6.9 dB): −0.08 nmol/L/hr (−0.16 to 0.01), fully adjusted; no association, and its sign is opposite to the flattening that chronic stress predicts. Green space in 3 km was associated with a steeper slope. Full text read from Europe PMC; supplement not read."
 type: paper
-obtained: false
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 365
 location:
   - kind: identifier
     value: pmc:PMC8043724
-    description: the identifier this entry was added by
+    description: the identifier this entry was added by; Europe PMC's open-access full text (read)
+  - kind: identifier
+    value: doi:10.1097/EE9.0000000000000141
+    description: the published article; Crossref metadata only
 ---
 
-# pmc:PMC8043724
+# Bloemsma et al. 2021
 
 ## What it is
 
-<!-- Authors, journal or venue, volume and pages. Peer-reviewed article, preprint, or
-proceedings paper — and, for a preprint, whether a published version exists. -->
+Bloemsma LD, Wijga AH, Klompmaker JO, Hoek G, Janssen NAH, Oldenwening M, Koppelman GH, Lebret
+E, Brunekreef B, Gehring U. Green space, air pollution, traffic noise and saliva cortisol in
+children: the PIAMA study. *Environmental Epidemiology* 2021; 5(2): e141. A peer-reviewed
+cross-sectional analysis within a birth cohort; no conflicts declared.
 
 ## What was read
 
-<!-- Which parts — abstract, methods, results, supplementary material — of which version.
-The `pmc:` location is Europe PMC's open-access full text when there is one; the
-`doi:` and `arxiv:` locations are metadata only. Nothing is read until someone reads it. -->
+The full text: abstract, Introduction, Methods, Results with Tables 1–3, Discussion and
+Conclusions. The supplement (Tables S1–S8, Figures S1–S4: correlations, attrition, effect
+modification, sensitivity analyses) was not read.
 
 ## What it establishes
 
-<!-- The findings, with the sample, design and effect sizes the paper itself reports. -->
+- **Design** (Methods). 1,027 children aged about 12.6, examined 2008–2010; the slope is
+  (cortisol at 8 pm − cortisol 30 minutes after waking) / hours between, from one school day.
+  A flatter slope is read as chronic stress.
+- **Exposure** (Methods; Table 1). Road traffic and rail Lden at the home address for 2011 from
+  the Dutch STAMINA model; road median 52.2 dB (IQR 49.2–56.1). Lnight was not analysed
+  separately (r = 0.99 with Lden).
+- **Road traffic noise** (Table 2). Per IQR (6.90 dB), the slope differed by −0.08 nmol/L/hr
+  (−0.16 to 0.00) unadjusted and −0.08 (−0.16 to 0.01) adjusted for sex, age, parental
+  education, smoking, puberty, height, season and urbanization. Rail noise: 0.00 (−0.08 to
+  0.08). Median slope −1.8 nmol/L/hr, so a flattening would show as a positive difference.
+- **Other exposures** (Tables 2–3). No association with NO2 or any particulate metric. Green
+  space within 3 km: −0.11 to −0.13 per IQR, robust to adjustment for air pollution and road
+  noise.
+- **Prior studies** (Discussion). Three small cross-sectional studies (43–115 children) found
+  higher urinary or saliva cortisol with high road noise; a Stockholm study of 1,751
+  adolescents found none for noise level, but higher morning cortisol with noise annoyance.
 
 ## What it does not establish
 
-<!-- What the abstract or a citing paper suggests, and the results do not support:
-populations not sampled, outcomes not measured, causal claims from observational data. -->
+- **Adults, or an effect on the heart.** The sample is children; no cardiovascular outcome.
+- **Chronic cortisol output.** One day of samples; the authors cite work that 3–7 days are
+  needed to minimise within-person variance in the slope.
+- **Exposure where the child sleeps.** Façade levels at home only; no window, bedroom
+  orientation, insulation or school exposure. No noise-annoyance data.
+- **Causation.** Cross-sectional, with exposure modelled for a year after the samples.
 
 ## What else it holds, unread
 
-<!-- Supplementary tables, data availability statements, appendices. -->
+The supplement: exposure correlations (S3), attrition against the baseline cohort (S2),
+effect modification by education and urbanization (S4–S5), non-movers and storage-protocol
+sensitivity analyses (S7–S8).
 
 ## Defects
 
-<!-- Errata, corrections, expressions of concern, retractions. Crossref's `update-to` and
-Retraction Watch are where these show up first. -->
+Saliva was stored at −20 °C for 8–10 years before assay; 106 samples departed from the storage
+protocol (the green-space result held without them; the noise result is not reported for
+that subset in the main text). A Crossref query on 2026-10-19 for works updating its DOI
+returned none.
 
 ## Access constraints
 
-<!-- Licence (CC BY, CC BY-NC, all rights reserved), embargo, paywall. Crossref's `license`
-field names it; the full text says it again. -->
+CC BY 4.0, as the article and Crossref state. The cohort data are available on request only.
 
 ## Currency
 
-<!-- A paper does not change, but its standing does: a later replication, correction or
-retraction makes this entry stale. -->
+The paper does not change. A cohort with repeated cortisol or catecholamine measures in adults,
+followed to heart disease, would move the question it bears on.
