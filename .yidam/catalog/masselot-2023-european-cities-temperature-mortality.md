@@ -81,13 +81,16 @@ against the corrected one. Neither version's appendix, figures or the correction
   and the denominators also shift. In the corrected version the attributable fractions times
   Table 1's annual deaths give the reported counts (0.69% × 1 978 587 ≈ 13 650 against 13 589;
   6.63% ≈ 131 180 against 130 228); in the 2023 version they do not (0.69% × 1 988 278 ≈ 13 720
-  against 20 173). Where in the code the error lay, neither version says.
+  against 20 173). Neither version says where the error lay; the data release does: the
+  baseline death rate for ages 85 and over
+  ([Masselot ERF dataset](masselot-2023-erf-dataset.md)).
 
 ## What it does not establish
 
 - **The nature of the coding error.** The article carries only the correction line; the
   expression of concern says the error reduces the estimates "consistently for heat and cold
-  and across locations" but not what it was. The correction notice was not read.
+  and across locations" but not what it was. The correction notice was not read. The data
+  release names it.
 - **The ERFs Iungman et al. used.** Those were taken before publication; they may match
   neither published version.
 - **Intra-urban exposure.** One temperature series per city.
