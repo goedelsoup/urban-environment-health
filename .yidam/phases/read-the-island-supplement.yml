@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-the-island-supplement
+type: Investigation
+input:
+  commit: ef6911dc9ef373f9a3697f3a01fff40fd8730be6
+  manifest_sha256: b3a7d89522e30a07153f88f4b5bf87df6390980ed02eec0ccc135e9adc909011
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
