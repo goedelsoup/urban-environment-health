@@ -27,22 +27,23 @@ Sorted by: kind, then alphabetically.
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 4 | 4v / 1i / 1o | 1v / 1i / 0o | 42 |
 | [kelly-2014-walking-all-cause-mortality.yml](dose-response/kelly-2014-walking-all-cause-mortality.yml) | dose-response | Kelly et al. 2014 — walking and all-cause mortality | 5 | 4v / 0i / 0o | 0v / 2i / 0o | 41 |
 | [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 6 | 6v / 2i / 1o | 1v / 1i / 0o | 58 |
-| [who-eng-2018-road-noise-ihd.yml](dose-response/who-eng-2018-road-noise-ihd.yml) | dose-response | WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence | 5 | 4v / 2i / 0o | 0v / 2i / 0o | 44 |
+| [who-eng-2018-road-noise-ihd.yml](dose-response/who-eng-2018-road-noise-ihd.yml) | dose-response | WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence | 6 | 5v / 3i / 0o | 0v / 2i / 0o | 53 |
 | [daily-mean-temperature.yml](exposure/daily-mean-temperature.yml) | exposure | Daily mean ambient temperature | 4 | 3v / 1i / 1o | 0v / 1i / 0o | 41 |
 | [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 5 | 2v / 2i / 1o | 0v / 1i / 0o | 35 |
-| [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 4 | 1v / 2i / 0o | 0v / 2i / 0o | 30 |
+| [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
-| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 6 | 1v / 2i / 1o | 0v / 4i / 0o | 44 |
+| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 7 | 2v / 4i / 1o | 0v / 4i / 0o | 55 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 8 | 3v / 4i / 1o | 0v / 4i / 0o | 65 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 5 | 1v / 3i / 0o | 0v / 3i / 0o | 41 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 7 | 9v / 2i / 2o | 1v / 3i / 0o | 58 |
+| [pyko-2023-road-noise-ihd.yml](finding/pyko-2023-road-noise-ihd.yml) | finding | NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts | 6 | 6v / 2i / 0o | 1v / 3i / 0o | 52 |
 | [eu-aaq-2024-pm25-annual-limit.yml](guideline/eu-aaq-2024-pm25-annual-limit.yml) | guideline | EU AAQ Directive 2024 — PM2.5 annual limit value | 4 | 4v / 0i / 1o | 0v / 1i / 0o | 37 |
 | [who-aqg-2021-pm25-annual.yml](guideline/who-aqg-2021-pm25-annual.yml) | guideline | WHO AQG 2021 — PM2.5 annual guideline level | 4 | 4v / 1i / 0o | 1v / 1i / 0o | 36 |
 | [who-eng-2018-road-noise-lden.yml](guideline/who-eng-2018-road-noise-lden.yml) | guideline | WHO ENG 2018 — road traffic noise guideline level, Lden | 3 | 4v / 0i / 1o | 0v / 1i / 0o | 34 |
 | [all-cause-mortality.yml](health-outcome/all-cause-mortality.yml) | health-outcome | All-cause mortality | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
-| [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 29 |
+| [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 6 | 4v / 1i / 0o | 0v / 1i / 0o | 34 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 5 | 2v / 3i / 1o | 0v / 3i / 0o | 42 |
