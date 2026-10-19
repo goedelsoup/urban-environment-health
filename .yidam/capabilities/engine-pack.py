@@ -70,10 +70,9 @@ UNIT_REASONS = {
     "g/km": "unit 'g/km' with no per-vehicle statement on the node",
 }
 
-# Distributions that are omitted for a reason more specific than missing values.
-DISTRIBUTION_REASONS = {
-    "observed-range": "observed range, no distribution stated",
-}
+# Distributions that are omitted for a reason more specific than missing values. An observed
+# range is exported as `observed-range` (city-engine 1dcd837): bounds only, never sampled.
+DISTRIBUTION_REASONS = {}
 
 # model_family → the levels the model serves. A health impact assessment multiplies a relative
 # risk, a baseline rate and a population over a city and a year: an analytical calculation on
@@ -409,6 +408,10 @@ def parameter(path, node):
         span = value_span(text, ["value", "spread"])
     elif dist == "uniform" and "lower" in props and "upper" in props:
         entry["distribution"] = {"kind": "uniform", "min": props["lower"], "max": props["upper"]}
+        span = value_span(text, ["lower", "upper"])
+    elif dist == "observed-range" and "lower" in props and "upper" in props:
+        entry["distribution"] = {"kind": "observed-range", "min": props["lower"],
+                                 "max": props["upper"]}
         span = value_span(text, ["lower", "upper"])
     elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
         entry["value"] = props["value"]
