@@ -1,0 +1,53 @@
+class: dose-response
+label: Masselot 2023 — daily mean temperature and mortality by age, 854 European cities
+description: |
+  The relation between daily mean temperature and daily deaths in adults in 854 European
+  cities, held as one curve per city and age group (20–44, 45–64, 65–74, 75–84, 85 and over).
+  Curves were fitted with distributed lag non-linear models in 232 cities with observed daily
+  mortality, then predicted for all 854 from a meta-regression on age and five composite
+  indices of 22 city characteristics, plus a kriged spatial residual. [verified]
+  Each curve is a quadratic B-spline with knots at the 10th, 75th and 90th percentiles of the
+  city's ERA5-Land daily mean temperature, about 9 km grid, averaged over the city. [verified]
+  At the 99th percentile against the minimum-mortality temperature the pooled heat relative
+  risk is 1.21 (1.16–1.26) at age 65 and 1.27 (1.22–1.32) at age 85; minimum-mortality
+  temperatures run from 14.5 °C (Aberdeen) to 27.2 °C (Nicosia). [verified] Source:
+  [Masselot et al. 2023](../../catalog/masselot-2023-european-cities-temperature-mortality.md),
+  corrected version.
+  The coefficients and covariances are published per city and age group, in a release whose
+  corrected version changed the curves by about 1% at most. [verified] Source:
+  [the ERF dataset](../../catalog/masselot-2023-erf-dataset.md), v2.0.0, to be read in
+  preference to v1.0.0.
+  These are the curves the 93-city heat-island assessment applied, so they, not the 2015
+  multi-country curves, are what its 4.3% rests on. [verified] Source:
+  [Iungman et al. 2023](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md).
+  The lag is set by "a parameterisation previously applied", citing Gasparrini et al. 2015,
+  which used 21 days; the lag here is in the appendix, which was not read. [inference]
+  622 of the 854 curves are predictions for cities with no mortality series, which the authors
+  say may be biased, "especially in less covered areas such as eastern Europe". [verified]
+  Same source as the curves.
+  [open] As with the 2015 curves, whether a curve fitted on 9 km reanalysis temperature holds
+  for 100 m intra-urban temperatures is not settled; the assessment that used these curves
+  corrected its temperatures city by city in a supplement not read here.
+properties:
+  functional_form: spline
+  exposure_range: city ERA5-Land daily mean temperatures 2000–19; country means from 5.1 °C (Finland) to 20.3 °C (Cyprus); each curve is estimated on its own city's range
+  averaging_period: daily mean, with distributed lags (lag length in the unread appendix)
+  counterfactual: the city- and age-specific minimum-mortality temperature
+  standing: verified
+links:
+  - target: ../exposure/daily-mean-temperature.yml
+    relationship: takes-dose-of
+    claim_tag: verified
+    source: masselot-2023-european-cities-temperature-mortality
+  - target: ../health-outcome/all-cause-mortality.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+    source: masselot-2023-european-cities-temperature-mortality
+  - target: ../../catalog/masselot-2023-european-cities-temperature-mortality.md
+    relationship: cites
+  - target: ../../catalog/masselot-2023-erf-dataset.md
+    relationship: cites
+  - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
+    relationship: cites
+  - target: ../dose-response.ont.yml
+    relationship: instance-of
