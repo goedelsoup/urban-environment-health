@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 6 | 3v / 3i / 1o | 0v / 1i / 0o | 46 |
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
-| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 7 | 2v / 4i / 1o | 0v / 4i / 0o | 55 |
+| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 8 | 3v / 5i / 1o | 0v / 4i / 0o | 64 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 9 | 4v / 4i / 1o | 0v / 4i / 0o | 72 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 8 | 6v / 6i / 1o | 0v / 3i / 0o | 70 |
