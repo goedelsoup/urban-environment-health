@@ -13,8 +13,14 @@ description: |
   modules and a valuation step. [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md).
   The cap is an advisory-group decision informed by inspecting the meta-analyses, not a fitted
-  estimate. [verified] The online tool has been revised since 2017, and whether the reference,
-  cap or RR have changed is not held. [open]
+  estimate. [verified]
+  The 2024 update keeps all of it for walking: RR 0.89 at 168 minutes a week, ages 20–74, the
+  30% cap at 460 minutes a week, and the five-year build-up. It changes the walking reference
+  speed, now 5.3 km/hour. It prints the formula as 1 – RR × (local / reference volume), but its
+  worked example scales the reduction, as below: twice the reference volume gives twice the
+  benefit. [verified] Source:
+  [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md).
+  [open] Whether the online tool has changed again after the 2024 update is not held.
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -38,6 +44,8 @@ links:
     claim_tag: verified
     source: kahlmeier-2017-who-heat-methods
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-europe-2024-heat-methods.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

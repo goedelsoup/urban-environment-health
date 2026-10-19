@@ -49,7 +49,7 @@ Sorted by: kind, then alphabetically.
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 3v / 3i / 0o | 0v / 3i / 0o | 45 |
-| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 5 | 6v / 0i / 1o | 2v / 1i / 0o | 43 |
+| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 6 | 7v / 0i / 1o | 2v / 1i / 0o | 51 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
 | [asphalt-pavement-albedo-solar-reflectance-seven-years.yml](parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml) | parameter | Conventional asphalt solar reflectance after seven years | 3 | 1v / 0i / 0o | — | 21 |
@@ -93,7 +93,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-reference-volume-walking.yml](parameter/who-heat-reference-volume-walking.yml) | parameter | WHO HEAT walking reference volume | 3 | 1v / 0i / 0o | — | 21 |
 | [who-heat-rr-cycling.yml](parameter/who-heat-rr-cycling.yml) | parameter | WHO HEAT cycling relative risk | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-rr-walking.yml](parameter/who-heat-rr-walking.yml) | parameter | WHO HEAT walking relative risk | 3 | 1v / 0i / 0o | — | 20 |
-| [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 2v / 1i / 0o | — | 29 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 38 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 3v / 3i / 1o | 1v / 0i / 0o | 42 |
