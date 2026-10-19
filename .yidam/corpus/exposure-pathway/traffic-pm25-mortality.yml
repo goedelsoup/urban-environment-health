@@ -6,7 +6,20 @@ description: |
   exposure raises natural-cause mortality, mainly cardiovascular and respiratory.
   [inference] The size of the effect is 8% per 10 µg/m³ of PM2.5 mass. [verified] Source:
   [Chen & Hoek 2020](../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md), through the
-  dose-response the pathway is quantified by. The chain is recalled, not yet read. The dose-response is estimated for PM2.5 mass from all
+  dose-response the pathway is quantified by.
+  The first links are read. Non-exhaust wear is about half of road-transport PM2.5 emissions in
+  the EU28 inventories (49% in 2018), resuspension aside. Measured non-exhaust contributions,
+  resuspension included, are 4–5 µg/m³ of PM10 at busy roadsides, mostly in the coarse
+  fraction, and 1–2 µg/m³ in central London's urban background; the PM2.5 contributions
+  measured are below 1 µg/m³ (brake wear 0.2–0.6, resuspension 0.2–0.3 in Toronto; tyre wear
+  at most 0.29 in three cities). Concentration models spread wear emissions along roads as
+  they spread exhaust. [verified] Source:
+  [Harrison et al. 2021](../../catalog/harrison-2021-non-exhaust-emissions-review.md).
+  So most of the wear mass a vehicle sheds is coarse and falls outside the PM2.5 this pathway
+  carries; at the sub-microgram PM2.5 increments measured, the 8% per 10 µg/m³ gives a
+  relative risk raised by well under 1%. [inference] The link from inhaled dose to death is read only through the
+  dose-response. [open] How much of an urban resident's annual PM2.5 is traffic wear is not
+  held for any European city. The dose-response is estimated for PM2.5 mass from all
   sources. Applying it to the traffic increment assumes traffic particles are as harmful per
   microgram as the mix. [open] That assumption is held open on the exposure.
 properties:
@@ -38,6 +51,8 @@ links:
     relationship: quantified-by
     claim_tag: inference
   - target: ../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/harrison-2021-non-exhaust-emissions-review.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of

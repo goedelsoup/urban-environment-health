@@ -15,7 +15,17 @@ description: |
   The guidebook does not settle whether non-exhaust emissions match exhaust. One inventory it
   cites puts the three sources at 1.7% of the EU-15's PM2.5 emissions; another finds German tyre-wear PM10 alone
   comparable to diesel exhaust PM10. It attributes the spread to differing methods. [verified]
-  [open] Their share of today's fleet emissions is not held here.
+  In the EU28 inventories reported under the LRTAP Convention, tyre, brake and road wear rose
+  from 18% of road-transport PM2.5 emissions in 2000 to 49% in 2018, and from 2.9% to 5.2% of
+  all primary PM2.5. Member states ranged from 11% to 87% of road-transport PM2.5 in 2018, the
+  five largest from 42% to 67%; those reporting projections average 50% in 2018 and 71% by
+  2030. Resuspension is excluded: European inventories do not report it. [verified] Source:
+  [Harrison et al. 2021](../../catalog/harrison-2021-non-exhaust-emissions-review.md), from
+  EEA 2021.
+  The rise is mostly exhaust falling: the wear factors behind it date from literature about
+  twenty years old and are held constant, so the inventoried wear emissions grow only with
+  vehicle-kilometres. [inference] Wear is now about half of road-transport PM2.5 as
+  inventoried, and a lower bound once resuspension is counted. [inference]
   Electric vehicles are about 24% heavier, which raises all three sources, while regenerative
   braking appears from preliminary measurements to cut brake emissions substantially.
   [verified] For a medium battery-electric car the Tier 2 defaults give about 0.0108 g/km of
@@ -36,6 +46,8 @@ links:
     claim_tag: inference
     source: ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear
   - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../../catalog/harrison-2021-non-exhaust-emissions-review.md
     relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of
