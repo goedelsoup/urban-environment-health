@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 6 | 4v / 1i / 0o | 0v / 1i / 0o | 34 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
-| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 5 | 2v / 3i / 1o | 0v / 3i / 0o | 42 |
+| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 3v / 3i / 0o | 0v / 3i / 0o | 45 |
 | [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 5 | 6v / 0i / 1o | 2v / 1i / 0o | 43 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
@@ -82,7 +82,7 @@ Sorted by: kind, then alphabetically.
 | [road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
 | [road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
 | [who-airq-plus-cut-off-pm25-default.yml](parameter/who-airq-plus-cut-off-pm25-default.yml) | parameter | WHO AirQ+ default PM2.5 cut-off value | 3 | 1v / 0i / 0o | — | 21 |
-| [who-airq-plus-rr-all-cause-pm25-default.yml](parameter/who-airq-plus-rr-all-cause-pm25-default.yml) | parameter | WHO AirQ+ default all-cause mortality relative risk for PM2.5 | 3 | 1v / 0i / 1o | — | 22 |
+| [who-airq-plus-rr-all-cause-pm25-default.yml](parameter/who-airq-plus-rr-all-cause-pm25-default.yml) | parameter | WHO AirQ+ default all-cause mortality relative risk for PM2.5 | 4 | 3v / 1i / 0o | — | 29 |
 | [who-heat-age-lower-walking.yml](parameter/who-heat-age-lower-walking.yml) | parameter | WHO HEAT walking age band, lower bound | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-age-upper-walking.yml](parameter/who-heat-age-upper-walking.yml) | parameter | WHO HEAT walking age band, upper bound | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-benefit-cap-walking.yml](parameter/who-heat-benefit-cap-walking.yml) | parameter | WHO HEAT walking benefit cap | 3 | 2v / 0i / 0o | — | 21 |
