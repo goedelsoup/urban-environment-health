@@ -78,7 +78,10 @@ against the corrected one. Neither version's appendix, figures or the correction
   | Table 1 annual deaths | 1 988 278 | 1 978 587 |
 
   The curves move in the second decimal at most, while the death counts fall by about a third
-  and the denominators also shift. Where in the code the error lay, neither version says.
+  and the denominators also shift. In the corrected version the attributable fractions times
+  Table 1's annual deaths give the reported counts (0.69% × 1 978 587 ≈ 13 650 against 13 589;
+  6.63% ≈ 131 180 against 130 228); in the 2023 version they do not (0.69% × 1 988 278 ≈ 13 720
+  against 20 173). Where in the code the error lay, neither version says.
 
 ## What it does not establish
 
