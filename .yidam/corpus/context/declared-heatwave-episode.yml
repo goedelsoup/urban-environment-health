@@ -3,11 +3,25 @@ label: Declared heatwave episode
 description: |
   A run of consecutive hot days that a heat-health warning system declares an episode, usually
   defined as several days above a local temperature percentile or threshold. [inference]
-  Recalled, not yet read. It is context, not exposure. The day's temperature is the dose, and
-  the episode is the condition that modifies it. Studies that separate the two have found a
-  small added effect of the episode beyond the daily temperatures, which grows with the
-  episode's length. [inference] [open] How large that added effect is, and whether it holds
-  outside the cities studied, is not held.
+  It is context, not exposure. The day's temperature is the dose, and the episode is the
+  condition that modifies it. [inference]
+  In 108 US cities, summers 1987–2000, with the day's temperature and its lags modelled
+  flexibly, the added effect of being in a wave (2 or 4 days above the city's 97th–99th
+  percentile) was 0.2–2.8% excess mortality, against 4.9–8.0% from the temperatures
+  themselves. Only the strictest definition, 4 days above the 99th percentile, excluded zero:
+  2.8% (0.4–5.3). The added effect appeared after more than 4 consecutive hot days and peaked
+  near 7. [verified] The added effect rose to 3.6–7.0% when temperature or lag was modelled
+  inflexibly, and the authors attribute earlier estimates of 4–8%, from London, Milan, Budapest
+  and the US, to that. [verified]
+  Source:
+  [Gasparrini and Armstrong 2011](../../catalog/gasparrini-armstrong-2011-heat-wave-added-effect.md).
+  So a burden computed from daily temperatures with distributed lag non-linear curves, as the
+  curves held here are, already carries most of a wave's excess; an episode term would add a
+  few percent at most, and only in waves longer than four days. [inference]
+  [open] Whether the added effect is as small in European cities is not held: air
+  conditioning, which the authors name as a modifier, differs from the US cities studied.
+  Nor is whether a warning system's declared episodes, rather than percentile-defined waves,
+  carry it.
 properties:
   context_type: episode
   standing: inference
@@ -15,5 +29,7 @@ links:
   - target: ../exposure-pathway/urban-heat-mortality.yml
     relationship: conditions
     claim_tag: inference
+  - target: ../../catalog/gasparrini-armstrong-2011-heat-wave-added-effect.md
+    relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

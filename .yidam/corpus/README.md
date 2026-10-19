@@ -22,7 +22,7 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [attributable-deaths.yml](burden-measure/attributable-deaths.yml) | burden-measure | Attributable deaths | 3 | 0v / 2i / 0o | 0v / 2i / 0o | 23 |
-| [declared-heatwave-episode.yml](context/declared-heatwave-episode.yml) | context | Declared heatwave episode | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 19 |
+| [declared-heatwave-episode.yml](context/declared-heatwave-episode.yml) | context | Declared heatwave episode | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 35 |
 | [chen-hoek-2020-pm25-natural-mortality.yml](dose-response/chen-hoek-2020-pm25-natural-mortality.yml) | dose-response | Chen & Hoek 2020 — long-term PM2.5 and natural-cause mortality | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 45 |
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 4 | 4v / 1i / 1o | 1v / 1i / 0o | 42 |
 | [kelly-2014-walking-all-cause-mortality.yml](dose-response/kelly-2014-walking-all-cause-mortality.yml) | dose-response | Kelly et al. 2014 — walking and all-cause mortality | 5 | 4v / 0i / 0o | 0v / 2i / 0o | 41 |
