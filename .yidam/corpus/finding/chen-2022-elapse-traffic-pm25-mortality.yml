@@ -1,0 +1,54 @@
+class: finding
+label: ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram
+description: |
+  A source apportionment of PM2.5 in the ELAPSE pooled cohort (Chen et al. 2022): 323,782
+  adults in 14 subcohorts from six European countries, 46,640 natural-cause deaths over a mean
+  19.5 years. Five sources were separated at 397 monitoring sites; the traffic source loads on
+  NO2, black carbon, copper and iron, tracers of both exhaust and brake wear. [verified]
+  Per 1 µg/m³ of annual residential PM2.5, the hazard ratio for natural-cause mortality was
+  1.03 (95% CI 1.02–1.03) for traffic-source PM2.5 and 1.03 (1.02–1.03) for PM2.5 mass;
+  1.02 (1.01–1.03) for traffic with all five sources in one model. Residual-oil PM2.5 was about
+  five times steeper per microgram than mass, and soil and industry fell to unity with all
+  sources together. [verified]
+  Source: [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md),
+  Tables D3, D5 and D6.
+  Traffic-source PM2.5 averaged 4.0 µg/m³ of 15.0 µg/m³ total at participants' addresses, about
+  a quarter. [inference]
+  So in this cohort a microgram of traffic PM2.5 is as deadly as the average microgram, and
+  applying the mass dose-response to the traffic increment neither over- nor understates it on
+  this evidence. [inference] The traffic source is exhaust and wear together, and NO2 loads
+  on it as heavily as any particle tracer; so it does not show what a microgram of wear alone
+  does, nor that the association is the particles' rather than the gases'. [inference]
+  It measures the annual PM2.5 exposure, assigned at every participant's address, and observes
+  natural-cause mortality (ICD-10 A00–R99). [verified]
+properties:
+  method: cohort
+  effect_value: 1.03
+  effect_unit: hazard ratio for natural-cause mortality per µg/m³ of traffic PM2.5, single-source
+  conditions: |
+    The same pooled cohort as ELAPSE 2021, with full covariates: subcohorts in Sweden, Denmark,
+    the Netherlands, Germany, France and Austria, recruited mostly in the 1990s, followed to
+    2011–15. Exposure from 2010 land-use regression at the baseline address; sources
+    apportioned from 2008–11 measurements. [verified] Results held with follow-up starting in
+    2000, 2005, 2008 or 2010. [verified]
+  standing: verified
+links:
+  - target: ../exposure-pathway/traffic-pm25-mortality.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/european-union.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: chen-2022-elapse-source-specific-pm25-mortality
+  - target: ../exposure/pm25-annual-mean.yml
+    relationship: measures
+    claim_tag: inference
+    source: chen-2022-elapse-source-specific-pm25-mortality
+  - target: ../health-outcome/natural-cause-mortality.yml
+    relationship: observes
+    claim_tag: inference
+    source: chen-2022-elapse-source-specific-pm25-mortality
+  - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

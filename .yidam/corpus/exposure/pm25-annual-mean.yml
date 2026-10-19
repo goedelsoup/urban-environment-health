@@ -8,8 +8,13 @@ description: |
   [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md),
   [Directive (EU) 2024/2881](../../catalog/eu-2024-2881-ambient-air-quality-directive.md). Mass is
   summed regardless of composition, so traffic-derived particles are assumed as harmful per
-  microgram as any other. [open] Whether non-exhaust and exhaust particles are equally toxic
-  per unit mass is not settled in this corpus.
+  microgram as any other. In one European cohort with source-apportioned exposure, traffic
+  PM2.5 and PM2.5 mass carried the same natural-mortality hazard per µg/m³, 1.03, while
+  residual-oil PM2.5 was about five times steeper. [verified] Source:
+  [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md). So for
+  traffic as a whole, mass is a fair dose on that evidence. [inference] [open] Whether wear
+  particles alone are as harmful per microgram as exhaust particles is not settled: that
+  traffic source mixes the two.
 properties:
   exposure_kind: environmental
   agent: PM2.5
@@ -23,6 +28,8 @@ links:
   - target: ../../catalog/who-2021-global-air-quality-guidelines.md
     relationship: cites
   - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
+    relationship: cites
+  - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of

@@ -21,7 +21,12 @@ description: |
   dose-response. [open] How much of an urban resident's annual PM2.5 is traffic wear is not
   held for any European city. The dose-response is estimated for PM2.5 mass from all
   sources. Applying it to the traffic increment assumes traffic particles are as harmful per
-  microgram as the mix. [open] That assumption is held open on the exposure.
+  microgram as the mix. In the ELAPSE cohorts traffic-source PM2.5, exhaust and brake-wear
+  tracers together, carried the same hazard per µg/m³ as PM2.5 mass. [verified] Source:
+  [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md), through
+  the finding that supports this pathway. So the assumption holds for traffic as a whole on
+  that evidence; whether it holds for wear particles alone is held open on the exposure.
+  [inference]
 properties:
   chain: |
     Vehicle activity (traffic-design) → non-exhaust and exhaust PM2.5 per veh-km → dispersion
@@ -53,6 +58,8 @@ links:
   - target: ../../catalog/chen-hoek-2020-pm-mortality-meta-analysis.md
     relationship: cites
   - target: ../../catalog/harrison-2021-non-exhaust-emissions-review.md
+    relationship: cites
+  - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
