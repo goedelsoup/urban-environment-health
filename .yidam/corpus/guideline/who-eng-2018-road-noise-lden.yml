@@ -10,10 +10,13 @@ description: |
   weighted average of the lowest noise levels the studies measured. [verified] The
   recommendation is strong although the evidence was rated moderate quality. [verified]
   Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md).
-  So the guideline is not derived from the IHD dose-response held here, and holds no
-  `derived-from` edge. [verified] The annoyance exposure–response it does rest on is from
-  the separate WHO annoyance review (Guski et al. 2017), which this corpus neither catalogs nor
-  holds as a dose-response. [open]
+  So the guideline is not derived from the IHD dose-response held here. [verified] It is
+  derived from the annoyance review's road traffic curve: that curve, fitted over 25 studies,
+  gives 10% highly annoyed at 53.3 dB Lden, the guideline's figure. [inference]
+  Source: [Guski et al. 2017](../../catalog/guski-2017-who-noise-annoyance-review.md), §3.2.1.
+  The review graded that curve low quality, below the moderate the guidelines give their
+  evidence, so the 53 dB level rests on the weakest of the review's road traffic results.
+  [inference]
 properties:
   issuer: World Health Organization Regional Office for Europe
   guideline_type: guideline-value
@@ -28,7 +31,13 @@ links:
     relationship: limits
     claim_tag: inference
     source: who-2018-environmental-noise-guidelines
+  - target: ../dose-response/guski-2017-road-noise-annoyance.yml
+    relationship: derived-from
+    claim_tag: inference
+    source: guski-2017-who-noise-annoyance-review
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
+    relationship: cites
+  - target: ../../catalog/guski-2017-who-noise-annoyance-review.md
     relationship: cites
   - target: ../guideline.ont.yml
     relationship: instance-of

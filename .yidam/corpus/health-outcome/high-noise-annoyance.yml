@@ -1,0 +1,21 @@
+class: health-outcome
+label: High annoyance from road traffic noise
+description: |
+  The share of residents who report being highly annoyed by a noise source at home over about
+  the past twelve months, on a standardized ICBEN/ISO annoyance question. "Highly annoyed" are
+  those choosing a high position on the scale: by the de facto standard the upper 28%, by the
+  ICBEN recommendation the upper two steps of a five-point verbal scale. Studies differ in the
+  cut-off; of 26 road traffic studies, 16 cut at 73% of the scale, 7 at 75% and 3 at 60%.
+  [verified] The review treats annoyance as a stress reaction with disturbance, emotional and
+  cognitive parts. [verified]
+  Source: [Guski et al. 2017](../../catalog/guski-2017-who-noise-annoyance-review.md), §2.1, §3.2.
+  It is a change in wellbeing reported by the person, not a diagnosis, so it has no ICD code and
+  its prevalence depends on the scale and cut-off as well as the noise. [inference]
+properties:
+  outcome_type: wellbeing
+  standing: verified
+links:
+  - target: ../../catalog/guski-2017-who-noise-annoyance-review.md
+    relationship: cites
+  - target: ../health-outcome.ont.yml
+    relationship: instance-of
