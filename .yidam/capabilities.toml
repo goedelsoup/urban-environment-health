@@ -74,8 +74,9 @@ verb   = "compute"
 # ── built ─────────────────────────────────────────────────────────────────────
 
 # The parameter class's model values, the pathways' effects and the fixtures the corpus states,
-# in city-engine's engine-pack format → engine-pack.json, and every parameter node or model
-# left out, with the reason. Every span is checked against the corpus before it is written.
+# in city-engine's engine-pack format → engine-pack.json, and every parameter node, model or
+# source term left out, with the reason. Every span is checked against the corpus before it is
+# written.
 # The method is in .yidam/decisions/engine-pack.yml.
 [capability.engine-pack]
 kind   = "calculator"
@@ -84,6 +85,7 @@ reads  = [
   ".yidam/capabilities/engine-pack.py",
   ".yidam/corpus/parameter/**",
   ".yidam/corpus/model/**",
+  ".yidam/corpus/source-term/**",
   ".yidam/corpus/exposure-pathway/walking-mortality-benefit.yml",
   ".yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml",
   ".yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml",

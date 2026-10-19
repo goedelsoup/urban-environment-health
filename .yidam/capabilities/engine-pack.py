@@ -1,16 +1,20 @@
-"""engine-pack: the corpus's models, parameters, effects and fixtures, as city-engine reads them.
+"""engine-pack: the corpus's models, source terms, parameters, effects and fixtures, as
+city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
 schema/engine-pack.schema.json (pack_format 1), and
-$YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
-out, with the reason. Standard library only; deterministic for a given input tree.
+$YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node, model and
+source term left out, with the reason. Standard library only; deterministic for a given input tree.
 
 Two parts, held to one rule:
-- Models and parameter sets are generated from the `parameter` class: every parameter node at
-  `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
-  model it is a parameter-of and by its `parameter_set`. The generator is traffic-design's,
-  carried over; only the unit table, the fidelity table and the source-term reason are local.
-- Effects, scenarios and fixtures are curated below. The corpus holds them as prose, not as
+- Models, source terms and their parameter sets are generated from the `parameter` class: every
+  parameter node at `verified` or `inference` whose unit and distribution the schema can carry,
+  grouped by the model or source term it is a parameter-of and by its `parameter_set`. The
+  generator is traffic-design's, carried over; the unit table, the fidelity table and the
+  source-term section are local.
+- A source term's formulation span is curated below, because a source-term node holds its
+  formulation in prose, not in a `formulation` property. Effects, scenarios and fixtures are
+  curated too. The corpus holds them as prose, not as
   typed properties, so each entry quotes the text it rests on.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
 checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
@@ -27,9 +31,9 @@ import re
 CORPUS = ".yidam/corpus/"
 REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 
-# Corpus unit → schema unit. Each pair is one unit spelt two ways; none is a conversion. A unit
-# not here (µg/m3, %, years, minutes/week, dB, °C) has no engine unit, and its parameter is
-# omitted rather than converted or passed through.
+# Corpus unit → schema unit (city-engine 097b804). Each pair is one unit spelt two ways; none is
+# a conversion, and `%` is not read as a fraction. A unit not here has no engine unit, and its
+# parameter is omitted rather than converted or passed through.
 UNITS = {
     "m": "m",
     "s": "s",
@@ -38,6 +42,37 @@ UNITS = {
     "km/hour": "km/h",
     "m/s²": "m/s^2",
     "dimensionless": "1",
+    "%": "%",
+    "percent": "%",
+    "ft": "ft",
+    "mi": "mi",
+    "mile": "mi",
+    "d": "d",
+    "days": "d",
+    "yr": "yr",
+    "years": "yr",
+    "°C": "degC",
+    "µg/m3": "ug/m^3",
+    "µg/m³": "ug/m^3",
+    "dB": "dB",
+    "dB/°C": "dB/degC",
+    "g km-1 vehicle-1": "g/(veh*km)",
+    "minutes/week": "min/week",
+}
+
+# `g/km` is g/(veh*km) only where the node says the figure is per vehicle; the node must hold
+# this text, governed by a [verified] or [inference] tag, or the parameter is omitted.
+PER_VEHICLE = ("g/km", "g/(veh*km)", "It is per vehicle-kilometre")
+
+# Units that are omitted for a reason more specific than having no engine unit.
+UNIT_REASONS = {
+    "unstated": "unit 'unstated': the cited source states no unit for it",
+    "g/km": "unit 'g/km' with no per-vehicle statement on the node",
+}
+
+# Distributions that are omitted for a reason more specific than missing values.
+DISTRIBUTION_REASONS = {
+    "observed-range": "observed range, no distribution stated",
 }
 
 # model_family → the levels the model serves. A health impact assessment multiplies a relative
@@ -67,6 +102,24 @@ def src(node, span, tier_span=None, note=None):
     if note is not None:
         s["note"] = note
     return s
+
+
+# A source term's formulation: the sentence that states what it computes, and the tag that
+# governs it. Keyed by node; a source term not here is omitted with that reason.
+FORMULATIONS = {
+    "source-term/cnossos-rolling-noise.yml": src(
+        "source-term/cnossos-rolling-noise.yml",
+        "Rolling noise is L_WR = A_R + B_R·lg(v_m/70 km/h) + ΔL_WR, where the corrections are",
+        "falls as air temperature rises, by 0.08 dB/°C for light vehicles. [verified]"),
+    "source-term/road-vehicle-non-exhaust-pm25.yml": src(
+        "source-term/road-vehicle-non-exhaust-pm25.yml",
+        "PM2.5 emitted per vehicle-kilometre by tyre wear, brake wear and road-surface abrasion, as",
+        "tyres are not covered. [verified]"),
+    "source-term/asphalt-pavement-albedo.yml": src(
+        "source-term/asphalt-pavement-albedo.yml",
+        "The share of incoming shortwave radiation an asphalt road surface reflects.",
+        "asphalt and concrete pavements reflect 5 to 40 percent. [verified]"),
+}
 
 
 # The engine has no scenario kind for any of these, and no unit for the walking volume
@@ -222,6 +275,11 @@ def cited(pack):
         for s in m["parameter_sets"]:
             for p in s["parameters"]:
                 yield from cited_param(f"{m['node']}#{s['id']}/{p['name']}", p)
+    for t in pack["source_terms"]:
+        yield f"{t['node']} formulation", t["formulation"], None
+        for s in t["parameter_sets"]:
+            for p in s["parameters"]:
+                yield from cited_param(f"{t['node']}#{s['id']}/{p['name']}", p)
     for s in pack["scenarios"]:
         for p in s["parameters"]:
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
@@ -274,6 +332,16 @@ def tag_span(text, tier, span):
     return None
 
 
+def following_tag(text, tier, span):
+    """The span through the first [tier] after it: the tag that governs the sentence the span
+    opens. The span itself if there is none."""
+    at = text.find(span.encode())
+    tag = text.find(f"[{tier}]".encode(), at) if at >= 0 else -1
+    if tag < 0:
+        return span
+    return text[at:tag + len(tier) + 2].decode()
+
+
 def catalog_stem(links):
     for rel, raw, _, _ in links:
         if rel == "cites" and "/catalog/" in raw:
@@ -294,36 +362,45 @@ def slug(text):
 
 
 def parameter(path, node):
-    """(model, set key, set label, entry) or (None, reason)."""
+    """(owner, set key, set label, entry) or (None, reason). The owner is the model, or under
+    this corpus's local edge (decisions/parameter-class.yml) the source term, it is a
+    parameter-of."""
     props, links = node["props"], node["links"]
     targets = [short(resolved) for rel, _, resolved, ok in links if rel == "parameter-of" and ok]
-    models = [t for t in targets if t.startswith("model/")]
-    if not models and targets and all(t.startswith("source-term/") for t in targets):
-        # This corpus's local edge (decisions/parameter-class.yml): the value belongs to a
-        # source term, which is not a model, so it has no model to be exported under.
-        return None, "parameter-of a source-term, not a model"
-    if len(models) != 1:
-        return None, f"parameter-of resolves to {len(models)} models"
-    model = models[0]
+    owners = [t for t in targets if t.startswith(("model/", "source-term/"))]
+    if len(owners) != 1:
+        return None, f"parameter-of resolves to {len(owners)} models or source terms"
+    model = owners[0]
     tier = props.get("standing")
     if tier not in ("verified", "inference"):
         return None, f"standing is {tier or 'unstated'}"
-    unit = UNITS.get(props.get("unit"))
+    text = body(path)
+    raw_unit = props.get("unit")
+    unit = UNITS.get(raw_unit)
+    per_vehicle = None
+    if raw_unit == PER_VEHICLE[0]:
+        statement = src(path, PER_VEHICLE[2], following_tag(text, tier, PER_VEHICLE[2]))
+        if span_problem(statement, tier) is None:
+            unit, per_vehicle = PER_VEHICLE[1], statement
     if unit is None:
-        return None, f"unit {props.get('unit')!r} has no engine unit"
+        return None, UNIT_REASONS.get(raw_unit, f"unit {raw_unit!r} has no engine unit")
     stem = os.path.splitext(os.path.basename(path))[0]
     model_stem = os.path.splitext(os.path.basename(model))[0]
     name = stem[len(model_stem) + 1:] if stem.startswith(model_stem + "-") else stem
     year = re.search(r"-((?:19|20)\d\d)$", name)
     if year and year.group(1) in str(props.get("parameter_set", "")):
         name = name[:year.start()]
+    named_set = slug(str(props.get("parameter_set", "")))
+    if named_set and name.endswith("-" + named_set):
+        name = name[:-len(named_set) - 1]
     name = NAMES.get(path) or name.replace("-", "_")
     if not re.fullmatch(r"[a-z][a-z0-9_]*", name):
         return None, f"name {name!r} does not fit the schema's pattern"
 
     dist = props.get("distribution")
     entry = {"name": name, "symbol": props["symbol"]} if "symbol" in props else {"name": name}
-    text = body(path)
+    if dist in DISTRIBUTION_REASONS:
+        return None, DISTRIBUTION_REASONS[dist]
     if dist == "point" and "value" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
@@ -343,7 +420,11 @@ def parameter(path, node):
     governing = tag_span(text, tier, span)
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
-    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing)})
+    note = None
+    if per_vehicle is not None:
+        note = (f"The node writes {raw_unit}; it is {unit} because the node states "
+                f"\"{per_vehicle['span']}\".")
+    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing, note)})
     if dist == "swept":
         range_span = value_span(text, ["lower", "upper"])
         entry["valid_range"] = {"min": props["lower"], "max": props["upper"], "tier": tier,
@@ -388,8 +469,8 @@ def formulation(model, node):
     return None, "no formulation line carries [verified] or [inference]"
 
 
-def models(graph, omitted):
-    sets = {}  # model → key → {"label", "named", "params": {name: (path, entry)}}
+def parameter_sets(graph, omitted):
+    sets = {}  # owner → key → {"label", "named", "params": {name: (path, entry)}}
     loose = {}  # model → [(path, entry)] from parameters with no parameter_set
     for path in sorted(p for p, n in graph.items() if n["class"] == "parameter"):
         result, reason = parameter(path, graph[path])
@@ -419,9 +500,14 @@ def models(graph, omitted):
                     sets[model][k]["params"][entry["name"]] = (path, entry)
         for key in [k for k, s in sets[model].items() if not s["params"]]:
             del sets[model][key]
+    return {owner: [{"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
+                    for key, s in owner_sets.items()]
+            for owner, owner_sets in sets.items()}
 
+
+def models(graph, sets, omitted):
     out = []
-    exported = set(sets)
+    exported = {o for o in sets if o.startswith("model/")}
     for model in sorted(p for p, n in graph.items() if n["class"] == "model"):
         if model not in exported:
             omitted["models"].append({"node": model, "reason": "no parameter of it is exported"})
@@ -438,12 +524,36 @@ def models(graph, omitted):
         if form is None:
             omitted["models"].append({"node": model, "reason": reason})
             continue
-        parameter_sets = [
-            {"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
-            for key, s in sets.get(model, {}).items()
-        ]
         out.append({"node": model, "label": node["label"], "fidelity": fidelity, "formulation": form,
-                    "parameter_sets": parameter_sets})
+                    "parameter_sets": sets[model]})
+    return out
+
+
+def source_terms(graph, sets, omitted):
+    """Every source-term node with an exported parameter, its quantities in the node's words.
+    `input_from` is left out where the node holds it [open]."""
+    out = []
+    for term in sorted(p for p, n in graph.items() if n["class"] == "source-term"):
+        node = graph[term]
+        props = node["props"]
+        if term not in sets:
+            omitted["source_terms"].append({"node": term, "reason": "no parameter of it is exported"})
+            continue
+        if term not in FORMULATIONS:
+            omitted["source_terms"].append({"node": term, "reason": "no curated formulation span"})
+            continue
+        missing = [k for k in ("emitted_quantity", "activity_unit") if not props.get(k)]
+        if missing:
+            omitted["source_terms"].append({"node": term, "reason": f"no {', '.join(missing)}"})
+            continue
+        entry = {"node": term, "label": node["label"], "emitted_quantity": props["emitted_quantity"],
+                 "activity_unit": props["activity_unit"]}
+        held = " ".join(str(props.get("input_from", "")).split())
+        if held and "[open]" not in held:
+            entry["input_from"] = held
+        entry["formulation"] = FORMULATIONS[term]
+        entry["parameter_sets"] = sets[term]
+        out.append(entry)
     return out
 
 
@@ -456,7 +566,7 @@ def check(pack, graph):
         problem = span_problem(source, tier)
         if problem:
             problems.append(f"{location} ({source['node']}): {problem}")
-    named = {m["node"] for m in pack["models"]}
+    named = {m["node"] for m in pack["models"]} | {t["node"] for t in pack["source_terms"]}
     for e in pack["effects"]:
         named |= {e["cause"], e["mechanism"], e["measure"], e["source"]["node"]}
     for f in pack["fixtures"]:
@@ -474,7 +584,9 @@ def check(pack, graph):
             problems.append(f"fixture {f['id']}: scenario {f['scenario']} is not in the pack")
     ids = [f["id"] for f in pack["fixtures"]]
     problems += [f"fixture id {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
-    for m in pack["models"]:
+    for m in pack["models"] + pack["source_terms"]:
+        if "input_from" in m and "[open]" in m["input_from"]:
+            problems.append(f"{m['node']}: input_from carries [open]")
         for s in m["parameter_sets"]:
             if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", s["id"]):
                 problems.append(f"{m['node']}: set id {s['id']!r} does not fit the schema's pattern")
@@ -498,7 +610,8 @@ def main():
     commit = os.environ.get("YIDAM_INPUT_COMMIT", "")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise SystemExit("engine-pack: $YIDAM_INPUT_COMMIT is not a commit; run this step with `yidam run`")
-    omitted = {"parameters": [], "models": []}
+    omitted = {"parameters": [], "models": [], "source_terms": []}
+    sets = parameter_sets(graph, omitted)
     pack = {
         "pack_format": 1,
         "corpus": "urban-environment-health",
@@ -513,7 +626,8 @@ def main():
                 "listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },
-        "models": models(graph, omitted),
+        "models": models(graph, sets, omitted),
+        "source_terms": source_terms(graph, sets, omitted),
         "effects": EFFECTS,
         "scenarios": SCENARIOS,
         "fixtures": FIXTURES,
@@ -528,7 +642,8 @@ def main():
         json.dump(pack, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
 
-    n_params = sum(len(s["parameters"]) for m in pack["models"] for s in m["parameter_sets"])
+    owners = pack["models"] + pack["source_terms"]
+    n_params = sum(len(s["parameters"]) for m in owners for s in m["parameter_sets"])
     reasons = {}
     for o in omitted["parameters"]:
         reasons[o["reason"]] = reasons.get(o["reason"], 0) + 1
@@ -538,7 +653,8 @@ def main():
         f"input_commit: {commit}",
         "exported:",
         f"  models: {len(pack['models'])}",
-        f"  parameter_sets: {sum(len(m['parameter_sets']) for m in pack['models'])}",
+        f"  source_terms: {len(pack['source_terms'])}",
+        f"  parameter_sets: {sum(len(m['parameter_sets']) for m in owners)}",
         f"  parameters: {n_params}",
         f"  scenarios: {len(pack['scenarios'])}",
         f"  fixtures: {len(pack['fixtures'])}",
@@ -547,9 +663,12 @@ def main():
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
               for m in pack["models"]]
+    lines.append("source_terms:" + ("" if pack["source_terms"] else " []"))
+    lines += [f"  - source_term: {t['node']}\n    sets: [{', '.join(s['id'] for s in t['parameter_sets'])}]"
+              for t in pack["source_terms"]]
     lines.append(f"omitted_parameter_reasons:" + ("" if reasons else " {}"))
     lines += [f"  {yaml_str(r)}: {n}" for r, n in sorted(reasons.items(), key=lambda x: (-x[1], x[0]))]
-    for kind in ("models", "parameters"):
+    for kind in ("models", "source_terms", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:

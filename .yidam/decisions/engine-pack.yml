@@ -1,5 +1,5 @@
 id: engine-pack
-summary: urban-environment-health publishes an engine pack — WHO HEAT and AirQ+ with the four parameters the pack format can carry, the four pathways as effects, and one derivation fixture; every span held to the corpus before it is written
+summary: urban-environment-health publishes an engine pack — WHO HEAT and AirQ+, and the CNOSSOS-EU rolling noise, EMEP/EEA non-exhaust PM2.5 and asphalt albedo source terms, with every parameter whose unit the pack format names, the four pathways as effects, and one derivation fixture; every span held to the corpus before it is written
 context: |
   city-engine reads a corpus through an engine pack (city-engine schema/engine-pack.schema.json,
   pack_format 1; docs/corpus-contract.md). traffic-design writes its own with an `engine-pack`
@@ -11,15 +11,18 @@ context: |
   local `parameter-of` edge, and 11 to the two models, WHO HEAT (9) and WHO AirQ+ (2). Both models
   are `model_family: health-impact-assessment`.
 
-  The pack's unit enum is traffic's: 1, m, s, m/s, km/h, m/s^2, 1/m^2, 1/(m*s), 1/s, veh,
-  persons. Most of what a health model takes has no unit there.
+  The pack's unit enum was traffic's: 1, m, s, m/s, km/h, m/s^2, 1/m^2, 1/(m*s), 1/s, veh,
+  persons. At city-engine 097b804 it adds %, ft, mi, d, yr, degC, ug/m^3, dB, dB/degC,
+  g/(veh*km) and min/week, and an optional `source_terms` section: node, label,
+  emitted_quantity and activity_unit in the corpus's words, input_from left out where the corpus
+  holds it [open], a formulation span, and parameter sets under the models' parameter rules.
 
   Scenario concepts the engine lacks. city-engine's harness runs five scenario kinds, all
   traffic (idm-ring, speed-density-curve, speed-density-point, level-bottleneck,
   level-bottleneck-widths). None of this corpus's is among them. Written in the pack, named plainly:
     - active-travel-volume (who-heat-walking-460-min-per-week): a population walking a given
-      volume a week. Its one input, minutes/week, has no engine unit, so the scenario carries
-      the volume in its id and no parameters.
+      volume a week. It carries the volume in its id and no parameters; min/week now exists,
+      but the engine has no scenario kind to bind a parameter to.
   Not written, because no fixture or effect here needs them yet, but needed by any burden the
   engine would run from this corpus:
     - a concentration increment or annual mean (µg/m³) against a cut-off, for AirQ+;
@@ -27,28 +30,42 @@ context: |
     - a daily mean temperature series (°C) against a location's minimum-mortality temperature,
       for the heat pathway;
     - a population by age band (years), a baseline rate, and a horizon in years, for every
-      attributable-deaths calculation;
-    - percentages, which the corpus uses for caps and risk changes and the enum cannot carry.
+      attributable-deaths calculation.
 decision: |
   Add `engine-pack`, a calculator: python3 .yidam/capabilities/engine-pack.py. It writes
   .yidam/computed/engine-pack.json (corpus urban-environment-health, corpus_commit the run's input
   commit, produced_by.kind capability) and .yidam/computed/engine-pack-omissions.yml. Standard
   library only, deterministic for a given input tree.
 
-  Generated part, traffic-design's generator carried over unchanged except in three tables:
+  Generated part, traffic-design's generator carried over unchanged except in its tables and
+  the source-term section:
     - Export a parameter node when its standing is verified or inference, its unit is one the
       enum holds, and its distribution has what the schema needs (point → value; normal → mean
       and sd; uniform → min and max; swept with a value → that value, the sweep as valid_range).
     - Units: an exact match, or one unit spelt two ways: `dimensionless` → 1, `km/hour` → km/h,
-      `m/s²` → m/s^2. No conversion and no new unit; `%` is not read as a fraction.
+      `m/s²` → m/s^2, `percent` → %, `mile` → mi, `days` → d, `years` → yr, `°C` → degC,
+      `µg/m3` and `µg/m³` → ug/m^3, `dB/°C` → dB/degC, `g km-1 vehicle-1` → g/(veh*km),
+      `minutes/week` → min/week. No conversion; `%` is not read as a fraction. The cited span
+      stays the node's own value line; only the pack's `unit` field changes.
+    - `g/km` is g/(veh*km) only where the node states "It is per vehicle-kilometre" under a
+      [verified] or [inference] tag, and the parameter's source note quotes it. Elsewhere it is
+      omitted as having no per-vehicle statement.
+    - Omitted with a named reason: unit `unstated` (the cited source states no unit), and the
+      `observed-range` distribution (an observed range with no distribution stated, not read as
+      uniform).
     - Source span: the parameter's own `value:` line, governed by the first description line
       carrying its tag within 600 bytes, cut through the tag.
     - Set: `parameter_set`, slugged; with none, the cited catalog stem cut after the year
       (kahlmeier-2017, who-europe-2020).
     - Names: the file stem after the model's stem, hyphens to underscores (rr_walking).
-    - A parameter whose `parameter-of` points only at source terms is omitted with that reason:
-      decisions/parameter-class.yml chose not to invent models for CNOSSOS-EU and EMEP/EEA, and
-      the pack carries models only.
+    - A parameter is grouped under the one model or source term it is a parameter-of; this
+      corpus's local edge (decisions/parameter-class.yml) puts source-term values on source-term
+      nodes, not invented models. A set named `Tier N` drops `-tier-n` from its names
+      (ef_tsp_t), as a year in the set's name is dropped.
+    - A source term is exported when one of its parameters is, with its formulation span
+      curated in the script (the node holds its formulation in prose), its emitted_quantity
+      and activity_unit as the node writes them, and input_from as the node writes it, with
+      the whitespace collapsed, unless the node holds it [open] (asphalt-pavement-albedo).
     - Fidelity by model_family: health-impact-assessment → macro. Both models multiply a
       relative risk, a baseline rate and a population over a city and a year: an analytical
       citywide calculation, with no network loading (meso) and no agents (micro).
@@ -74,21 +91,21 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  The first run exports 2 models, 2 parameter sets, 4 parameters, 4 effects,
-  1 scenario and 1 fixture. Omitted: 40 parameters and 0 models.
-    - parameter-of a source-term, not a model: 33
-    - unit 'years' has no engine unit: 3
-    - unit 'minutes/week' has no engine unit: 2
-    - unit '%' has no engine unit: 1
-    - unit 'µg/m3' has no engine unit: 1
-  Exported: who-heat rr_walking 0.89, rr_cycling 0.9, walking_speed 4.8 km/h; who-airq-plus
-  rr_all_cause_pm25_default 1.062.
+  Against 097b804 the run exports 2 models, 3 source terms, 6 parameter sets, 26 parameters,
+  4 effects, 1 scenario and 1 fixture. Omitted: 18 parameters, 0 models, 0 source terms.
+    - unit 'unstated': the cited source states no unit for it: 16 (CNOSSOS-EU A_R and B_R,
+      eight octave bands each; Table F-1 gives none, and dB is only read from eq. 2.2.4)
+    - observed range, no distribution stated: 1 (aged asphalt reflectance, 15–20%)
+    - unit 'g/km' with no per-vehicle statement on the node: 1 (EMEP/EEA road-wear EF_R,
+      whose basis the node holds [open])
+  The first run, against the traffic enum, exported 2 models, 2 sets and 4 parameters, and
+  omitted 33 source-term parameters and 7 for want of years, minutes/week, % and µg/m3.
 
   Candidate open questions the pack exposes, not opened here:
     - rr_all_cause_pm25_default is exported because its value is verified, but the node held
       the increment it is per as [open]. Settled since, from Hoek et al. 2013: per 10 µg/m³.
-    - WHO HEAT's age band, build-up time, cap and volumes are verified but cannot travel, for
-      want of units; the engine runs HEAT without them, or with gameplay defaults it labels.
+    - WHO HEAT's age band, build-up time, cap and volumes were verified but could not travel,
+      for want of units. Settled since by city-engine 097b804's yr, %, and min/week.
 rationale: |
   One generator for the family keeps one reading of `parameter`, so the generated part is
   traffic-design's with its tables changed and nothing else. Omitting rather than converting
