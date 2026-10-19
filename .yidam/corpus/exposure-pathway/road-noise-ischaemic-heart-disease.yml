@@ -32,8 +32,17 @@ description: |
   [verified] Source:
   [Basner & McGuire 2018](../../catalog/basner-mcguire-2018-noise-sleep-review.md).
   So road noise is shown to fragment sleep, not shown to harm the heart by doing so. [inference]
+  The stress step has been tested in children only: in 1,027 Dutch 12-year-olds, the diurnal
+  saliva cortisol slope differed by −0.08 nmol/L/hr (−0.16 to 0.01) per 6.9 dB road Lden, a
+  null whose sign runs against the flattening chronic stress predicts; one day of samples.
+  [verified] Source:
+  [Bloemsma et al. 2021](../../catalog/bloemsma-2021-piama-traffic-noise-saliva-cortisol.md).
+  Three small studies the authors cite (43–115 children) found higher cortisol with high road
+  noise, and a Stockholm study of 1,751 adolescents found none with level but some with
+  annoyance. [verified] So a cortisol response to road noise level is not established: the
+  larger studies do not see it. [inference]
   [open] Whether disturbed sleep or stress hormones carry the IHD effect is held only in prose:
-  no study has measured either and followed people to heart disease.
+  no study has measured either in adults and followed them to heart disease.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -70,6 +79,8 @@ links:
   - target: ../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md
     relationship: cites
   - target: ../../catalog/basner-mcguire-2018-noise-sleep-review.md
+    relationship: cites
+  - target: ../../catalog/bloemsma-2021-piama-traffic-noise-saliva-cortisol.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
