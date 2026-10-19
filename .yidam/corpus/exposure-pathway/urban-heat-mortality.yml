@@ -29,10 +29,17 @@ description: |
   13,589; only the corrected counts equal that fraction of the deaths in Table 1. [verified]
   Source: [Masselot et al. 2023](../../catalog/masselot-2023-european-cities-temperature-mortality.md),
   both versions compared.
-  So the error lay in turning risks into death counts, not in the curves, and Iungman et al.,
-  who applied the curves to their own Eurostat mortality, are unlikely to carry it. [inference]
-  [open] Iungman et al. took the functions before publication; that those match either
-  published version is not held.
+  The authors' data release names the error: the baseline death rate for ages 85 and over,
+  overstated about 2.2-fold (corrected/original median 0.447) and unchanged in every younger
+  group. Across all 4,270 city and age-group curves the corrected heat relative risk is 0.982–
+  1.013 times the original (10th–90th percentile). [verified] Source:
+  [the ERF dataset](../../catalog/masselot-2023-erf-dataset.md), v1.0.0 against v2.0.0.
+  Iungman et al. took only the curves and applied them to their own Eurostat mortality, so the
+  error does not reach their 4.3%. In Masselot's own results the change in the curves moved
+  heat attributable fractions by about 1% in the median, so a shift of that order is all the
+  correction could bring here. [inference]
+  [open] Iungman et al. took the functions before publication; that they are the v1.0.0 curves
+  is not shown, though the authors' repository presents the paper as an application of them.
   [open] The assessment sizes only tree cover. How much of the island, and of its deaths, is
   due to surface albedo, as distinct from vegetation loss and street geometry, is not held.
 properties:
@@ -70,6 +77,8 @@ links:
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
     relationship: cites
   - target: ../../catalog/masselot-2023-european-cities-temperature-mortality.md
+    relationship: cites
+  - target: ../../catalog/masselot-2023-erf-dataset.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of

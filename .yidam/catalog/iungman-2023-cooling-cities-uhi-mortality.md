@@ -95,14 +95,12 @@ city-level results, and Figures 1–2.
   "does not invalidate the paper's major findings" but changes many numbers, and "the overall
   effect is to reduce the magnitude of the estimates, consistently for heat and cold and across
   locations". A correction followed; the corrected article first appeared on 2 July 2024.
-  Neither notice says at which stage the error lay. Comparing the article before and after the
-  correction ([Masselot et al. 2023](masselot-2023-european-cities-temperature-mortality.md))
-  shows relative risks moving by 0.01 at most and the heat attributable fraction unchanged at
-  0.69%, while heat excess deaths fall by a third; so the error lay downstream of the curves,
-  in the death counts, and this paper, which computes its own deaths from its own mortality
-  data, is unlikely to inherit it. That is an inference, and the functions Iungman et al. used
-  were pre-publication ones, which may match neither version. Iungman is a co-author of
-  Masselot et al.
+  The data release ([Masselot ERF dataset](masselot-2023-erf-dataset.md)) names the error: the
+  baseline death rate for ages 85 and over, overstated about 2.2-fold. Comparing its two
+  versions, the heat relative risks change by about 1–2% and the minimum-mortality
+  temperatures hardly at all. This paper takes only the curves and its own Eurostat mortality,
+  so it does not inherit the error; that is an inference, and the functions it used were
+  pre-publication ones, not shown to be v1.0.0. Iungman is a co-author of Masselot et al.
 - **No notice on this paper.** A Crossref query on 2026-10-18 for works updating its DOI
   returned none.
 - **Version.** This is the accepted manuscript, not the published text.
@@ -113,5 +111,5 @@ The repository copy is available under CC BY-NC-ND 4.0, as the LSHTM record stat
 
 ## Currency
 
-The paper does not change. The Masselot correction appears not to reach its curves; a
-re-analysis with the published functions would still supersede its numbers.
+The paper does not change. The Masselot correction does not materially reach its curves; a
+re-analysis with the v2.0.0 functions would still supersede its numbers.
