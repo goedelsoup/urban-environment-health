@@ -5,6 +5,9 @@ description: |
   vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.0107 g/km,
   uncertainty range 0.0067–0.0162 g/km, quality code B. [verified]
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-4.
+  It is per vehicle-kilometre: equation (2) multiplies it by the number of vehicles and the
+  "mileage [km] driven by each vehicle" to give a total emission in grams. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), §3.3.1.
 properties:
   symbol: "EF_TSP,T"
   parameter_set: Tier 2
