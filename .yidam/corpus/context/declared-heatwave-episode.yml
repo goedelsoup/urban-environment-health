@@ -18,10 +18,18 @@ description: |
   So a burden computed from daily temperatures with distributed lag non-linear curves, as the
   curves held here are, already carries most of a wave's excess; an episode term would add a
   few percent at most, and only in waves longer than four days. [inference]
-  [open] Whether the added effect is as small in European cities is not held: air
-  conditioning, which the authors name as a modifier, differs from the US cities studied.
-  Nor is whether a warning system's declared episodes, rather than percentile-defined waves,
-  carry it.
+  The same decomposition across 400 communities in 18 countries, among them Ireland, Italy,
+  Spain, the UK and Moldova, found no added heat-wave effect in any country except Brazil,
+  Moldova and Taiwan, and there only for waves above the 97.5th percentile. The overall effect
+  rose with the temperature threshold, not with duration, and was highest in Italy and Moldova,
+  where the authors point to low air-conditioning use. [verified]
+  Source: [Guo et al. 2017](../../catalog/guo-2017-heat-wave-mortality-multicountry.md).
+  So the added effect is absent or small in western European cities too, and Europe's lower
+  air-conditioning use shows in a larger temperature effect, which the curves carry, rather
+  than in an episode term. [inference] The size of any European added effect is in a figure not
+  read, and Moldova's, under the strictest definition, is the exception. [verified]
+  [open] Whether a warning system's declared episodes, rather than percentile-defined waves,
+  carry an added effect is not held.
 properties:
   context_type: episode
   standing: inference
@@ -30,6 +38,8 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/gasparrini-armstrong-2011-heat-wave-added-effect.md
+    relationship: cites
+  - target: ../../catalog/guo-2017-heat-wave-mortality-multicountry.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
