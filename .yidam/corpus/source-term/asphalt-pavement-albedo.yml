@@ -8,7 +8,13 @@ description: |
   Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), §1.2 (p. 5) and Table 2 (p. 15).
   These are the chapter's summaries of US studies it cites, which were not read. [verified]
   So asphalt absorbs most of the sunlight that falls on it, stores it and re-emits it into the
-  urban canopy layer. [inference] This term converts a surface into a radiative forcing. The
+  urban canopy layer. [inference] A surface's albedo is not a city's: in a land model of 60
+  North American cities, the cities' effective albedo, facets and geometry combined, made them
+  reflect more than their rural surroundings and contributed cooling to the daytime surface
+  heat island, a result the authors say depends on the albedos assumed. [verified] Source:
+  [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md). So the term's
+  effect on urban temperature cannot be read from its value alone. [inference]
+  This term converts a surface into a radiative forcing. The
   surface itself, as an extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
   materials as extents) is held open across three corpora: this one, land-use-activity, and
   civic-infrastructure. Until that is settled, this term has no `input_from` corpus to align
@@ -25,6 +31,8 @@ links:
     relationship: applies-in
     claim_tag: inference
   - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md
     relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of
