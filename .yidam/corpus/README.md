@@ -25,6 +25,7 @@ Sorted by: kind, then alphabetically.
 | [declared-heatwave-episode.yml](context/declared-heatwave-episode.yml) | context | Declared heatwave episode | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 35 |
 | [chen-hoek-2020-pm25-natural-mortality.yml](dose-response/chen-hoek-2020-pm25-natural-mortality.yml) | dose-response | Chen & Hoek 2020 — long-term PM2.5 and natural-cause mortality | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 45 |
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 4 | 4v / 1i / 1o | 1v / 1i / 0o | 42 |
+| [guski-2017-road-noise-annoyance.yml](dose-response/guski-2017-road-noise-annoyance.yml) | dose-response | Guski 2017 — road traffic noise and high annoyance | 4 | 4v / 2i / 0o | 0v / 2i / 0o | 44 |
 | [kelly-2014-walking-all-cause-mortality.yml](dose-response/kelly-2014-walking-all-cause-mortality.yml) | dose-response | Kelly et al. 2014 — walking and all-cause mortality | 5 | 4v / 0i / 0o | 0v / 2i / 0o | 41 |
 | [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 6 | 6v / 2i / 1o | 1v / 1i / 0o | 58 |
 | [who-eng-2018-road-noise-ihd.yml](dose-response/who-eng-2018-road-noise-ihd.yml) | dose-response | WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence | 6 | 5v / 3i / 0o | 0v / 2i / 0o | 53 |
@@ -41,8 +42,9 @@ Sorted by: kind, then alphabetically.
 | [pyko-2023-road-noise-ihd.yml](finding/pyko-2023-road-noise-ihd.yml) | finding | NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts | 6 | 6v / 2i / 0o | 1v / 3i / 0o | 52 |
 | [eu-aaq-2024-pm25-annual-limit.yml](guideline/eu-aaq-2024-pm25-annual-limit.yml) | guideline | EU AAQ Directive 2024 — PM2.5 annual limit value | 4 | 4v / 0i / 1o | 0v / 1i / 0o | 37 |
 | [who-aqg-2021-pm25-annual.yml](guideline/who-aqg-2021-pm25-annual.yml) | guideline | WHO AQG 2021 — PM2.5 annual guideline level | 4 | 4v / 1i / 0o | 1v / 1i / 0o | 36 |
-| [who-eng-2018-road-noise-lden.yml](guideline/who-eng-2018-road-noise-lden.yml) | guideline | WHO ENG 2018 — road traffic noise guideline level, Lden | 3 | 4v / 0i / 1o | 0v / 1i / 0o | 34 |
+| [who-eng-2018-road-noise-lden.yml](guideline/who-eng-2018-road-noise-lden.yml) | guideline | WHO ENG 2018 — road traffic noise guideline level, Lden | 5 | 4v / 2i / 0o | 0v / 2i / 0o | 43 |
 | [all-cause-mortality.yml](health-outcome/all-cause-mortality.yml) | health-outcome | All-cause mortality | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
+| [high-noise-annoyance.yml](health-outcome/high-noise-annoyance.yml) | health-outcome | High annoyance from road traffic noise | 2 | 2v / 1i / 0o | — | 21 |
 | [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 6 | 4v / 1i / 0o | 0v / 1i / 0o | 34 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
