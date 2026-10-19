@@ -23,8 +23,17 @@ description: |
   [Sivakumaran et al. 2022](../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md).
   So a route through raised resting blood pressure is not shown for road noise; the evidence
   neither confirms it nor rules it out. [inference]
-  [open] Whether the effect passes through stress hormones or sleep fragmentation is held only
-  in prose: that review left both out of scope, and the pooled cohorts measured neither.
+  The sleep step's first half is observed: in polysomnography of 94 healthy adults, the odds
+  of an awakening or shift to stage 1 rose 1.36 (1.19–1.55) per 10 dBA of indoor maximum
+  road-noise level, at moderate certainty, and during road-noise events at night systolic
+  pressure rose 0.81 mmHg (0.46–1.16) per 5 dB in one study. Self-reported sleep disturbance
+  rose with outdoor Lnight only when the question named the noise: OR 2.13 (1.82–2.48) against
+  1.09 (0.94–1.27) per 10 dB. No study links noise-disturbed sleep to later heart disease.
+  [verified] Source:
+  [Basner & McGuire 2018](../../catalog/basner-mcguire-2018-noise-sleep-review.md).
+  So road noise is shown to fragment sleep, not shown to harm the heart by doing so. [inference]
+  [open] Whether disturbed sleep or stress hormones carry the IHD effect is held only in prose:
+  no study has measured either and followed people to heart disease.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -59,6 +68,8 @@ links:
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md
+    relationship: cites
+  - target: ../../catalog/basner-mcguire-2018-noise-sleep-review.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
