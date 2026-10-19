@@ -23,10 +23,10 @@ the EUR-Lex HTML on 24 November 2023.
 
 ## What was read
 
-The recitals and articles, the amendments to §2.2.1, the A-weighting corrections, and the
-replacement of Table F-1 (the road-vehicle coefficients) for categories 1 to 4, as text
-extracted from the HTML. The propagation, railway, industrial and aircraft amendments were not
-read.
+The recitals and articles, the amendment to §2.1.1, the amendments to §2.2.1, the A-weighting
+corrections, and the replacement of Table F-1 (the road-vehicle coefficients) for categories 1
+to 4, as text extracted from the HTML. The propagation, railway, industrial and aircraft
+amendments were not read.
 
 ## What it establishes
 
@@ -45,14 +45,21 @@ read.
 - **The other categories** (Table F-1). Category 2 (medium heavy vehicles) A_R at 1 kHz is
   101.7; category 3 (heavy vehicles) 105.1. Categories 4a and 4b (two-wheelers) have A_R and
   B_R of 0: no rolling noise.
+- **The band range is not amended** (Annex, items (1) and (2); re-read 2026-10-19). Item (1)
+  replaces only the second paragraph of §2.1.1, on how octave-band results are summed; the
+  first, "from 63 Hz to 8 kHz" in the 2015 text, stands. Item (2) replaces three sub-paragraphs
+  of §2.2.1: the point source, the last one under 'Traffic Flow' (the speed v_m) and the first
+  under 'Individual vehicle'. None is the 2015 sentence after equation (2.2.1), "These sound
+  power levels are calculated for each octave band i from 125 Hz to 4 kHz", and "125 Hz"
+  appears in the act only as a table heading.
 - **The A-weighting corrections** (§2.5.5, as amended), for the same eight bands: −26.2, −16.1,
   −8.6, −3.2, 0, 1.2, 1.0, −1.1 dB.
 
 ## What it does not establish
 
-- **The band range of the computation.** The table holds coefficients from 63 Hz to 8 kHz.
-  Whether the amendment also widened the computation from the 2015 text's 125 Hz–4 kHz was not
-  confirmed in what was read.
+- **Which band range an implementation should use.** As amended, the Annex defines
+  calculations from 63 Hz to 8 kHz, gives road coefficients for the same range, and still says
+  road sound power is calculated from 125 Hz to 4 kHz. The act does not reconcile them.
 - **Why the values changed.** The recitals name the cooperation with member-state experts from
   2016 to 2020 but give no measurement basis for any coefficient.
 - **A consolidated text.** This is the amending act, not the Annex as it now stands.
