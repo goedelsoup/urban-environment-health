@@ -31,7 +31,7 @@ description: |
   Declared episodes have been tested in one national system. Across 2,817 US counties,
   2006–2016, people 65 and over died at the same rate on days under a National Weather Service
   heat alert as on matched days without one at the same heat index (±2 °F): RR 1.005
-  (0.997–1.013). On those same days, 12 °F more heat did raise mortality, 1.011 (1.005–1.016).
+  (0.997–1.013). On those days, 12.5 °F more heat did raise mortality, 1.011 (1.005–1.016).
   Only 54.6% of alert days could be matched, the hottest least often. [verified] Source:
   [Weinberger et al. 2021](../../catalog/weinberger-2021-heat-alerts-medicare-mortality.md).
   So, at a given temperature, being declared adds no measurable mortality there, net of
