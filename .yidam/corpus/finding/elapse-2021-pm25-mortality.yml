@@ -15,9 +15,16 @@ description: |
   Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md), §3.2.2.
   Restated per 10 µg/m³ the estimate is about 1.28, steeper than Chen & Hoek's
   pooled 1.08. [inference] The authors suggest one reason: baseline-year exposure gave clearly
-  smaller estimates, so the 2010 exposure may overstate the effect. [verified] [open] Whether
-  the remaining difference reflects the low-exposure range, the European setting or the
-  exposure model is not settled here.
+  smaller estimates, so the 2010 exposure may overstate the effect. [verified] Harmonized at
+  ages 65+ and all-cause mortality, six European administrative cohorts gave 1.042 per 5 µg/m³,
+  against 1.039 in Canada and 1.025 in US Medicare, and a satellite-based exposure surface in
+  place of the ELAPSE one left their pooled estimate about the same. [verified] Those are not
+  the eight cohorts here, and the ELAPSE reports found smaller estimates in administrative
+  cohorts than in cohorts with lifestyle data. [verified] So the European setting alone does
+  not produce this slope, and in those cohorts the exposure model did not either. [inference]
+  Source: [Chen et al. 2023](../../catalog/chen-2023-harmonized-pm25-mortality-maple-medicare-elapse.md).
+  [open] Whether the remaining difference reflects the make-up of these eight cohorts, the
+  low-exposure range or the exposure year is not settled here.
   It supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
   attributed to traffic, since it measured mass from all sources. [inference] It measures the
   annual PM2.5 exposure, because its exposure assessment assigned that dose to every
@@ -53,6 +60,8 @@ links:
   - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
     relationship: cites
   - target: ../../catalog/who-2021-global-air-quality-guidelines.md
+    relationship: cites
+  - target: ../../catalog/chen-2023-harmonized-pm25-mortality-maple-medicare-elapse.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
