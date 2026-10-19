@@ -5,15 +5,16 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 658a093a6160ee6ff62be7a6a2b2ce5d136c9bea21b6834dc86ca75ac7836e4f
+input_state: f470ca4e6eaa023666761966967fdd7c12f00e3bd660132fe0a3ccd1c94641a3
 input:
-  commit: 2fcd5970d8116e05b0cf6de8fa8be3d58c1e8d69
-  manifest_sha256: d92f7dab75f3dd748867a76e02ebe77a70138566b8682ff874679f73482c9145
+  commit: 139faca962a6b464c7632ce68b27f293f1cbcee2
+  manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
   - .yidam/corpus/parameter/**
   - .yidam/corpus/model/**
+  - .yidam/corpus/source-term/**
   - .yidam/corpus/exposure-pathway/walking-mortality-benefit.yml
   - .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
   - .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
@@ -27,7 +28,7 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 608d55158a4055381fcfbc71316b0152de06c014d32c408b4dbf9fe378bcc44e
+    sha256: 42efc939620fa48ec535ceb0e56e44f2a5107e956791d5fcc3ad27d64c1ed19a
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
     sha256: 3eddacf81180a76d8fb0f8e60f63c697470cbe9c9aa176ed3ecdb789672888c6
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
@@ -113,11 +114,11 @@ input:
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml
     sha256: b495d017c6b6dd338815254261cf6f9c8c6a6c23c763a874f8955bf5329b7864
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml
-    sha256: d2a188c99c2b5bb74f5592583032a2dcf924000660b9f5257cf68e18b0b29841
+    sha256: 27102af2116c858ab36f434d1f06bbb4b1822bb7055bef76eae406b73c93b49f
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml
-    sha256: aa0d6a9e56150e268312cc5ca5a1e2c795fb68c578da32523cb2090be2e4bf43
+    sha256: 6d20c12b2c2a7aadcd1882f0d2e802395289b63beef072bafb814e10ce3c1782
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml
-    sha256: d735c90c29d47c5505b1c61b13013f3a2f21f902c8d3450adf0f8bf8e0940319
+    sha256: e00ad816955057dcf1731635d6e1e9b3654849ea0aa4bbc6ca9a8ecf0c35276f
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml
     sha256: 88be6954e01ccab4b19fa2843a11ff47fdddff153b48246706781fd113b460ef
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml
@@ -150,12 +151,22 @@ input:
     sha256: 980965520f929bcb0bf3ba424be1d26ac5027c6e99c8f179acdda2089fd05f87
   - path: .yidam/corpus/parameter/who-heat-walking-speed.yml
     sha256: 3cd1cac10e7842fed7e5fc30aec16c365cff255507ac441089e8bfe3488b53c0
-  resolved_graph_sha256: 8484f352e7a41a5a16c72a68559381d991cf3e2da2cea320ee40b96304fa15d4
+  - path: .yidam/corpus/source-term/ACTIONS.md
+    sha256: 34c4617e0a7b46968f53fc7f4525fe95628981ada2119bb136a0b9d1e677ae82
+  - path: .yidam/corpus/source-term/README.md
+    sha256: 4ae63f6eef168369d1f0728c835d5d6040f5dc4abf0777dc29b2c0e9fe0860bc
+  - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
+    sha256: 69a43eba531a7c1c580f5bc3497e03ed9aef0c614e78f4e32045d878b4e30aca
+  - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
+    sha256: 5a6cc096e878745fb7d69686a2042d71ff882764aedd94e9b11d9fe0dcd00586
+  - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
+    sha256: 953156159ffe4c1e5353f0adc286f7bc6fbaedbacf0b068bea70f22dbebfba62
+  resolved_graph_sha256: df1155b84f491131947a344832a515e790e6d66e5cd81a4cff3bbdee81121089
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 2ed4819a8e8b0f51ff4cadf0d4cee6c09c13d796d370596a64982dc2dfc4765e
+  sha256: 693edc90f3fe45f1d9bce086e4e54d61e2dfd88ee2bb209d787e247c24f7f4e4
 - path: .yidam/computed/engine-pack.json
-  sha256: d1c5cba77db7b4054e3b785007d5c5a6a26b278ec4776db828950fd789be1366
+  sha256: 53a518ace9a555c4296541152783527a1b4a5645362f262589007b1b03dc3b9a

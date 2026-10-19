@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "2fcd5970d8116e05b0cf6de8fa8be3d58c1e8d69",
+  "corpus_commit": "139faca962a6b464c7632ce68b27f293f1cbcee2",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -24,6 +24,18 @@
           "id": "who-europe-2020",
           "label": "who-europe-2020-airq-plus-introductory-manual",
           "parameters": [
+            {
+              "name": "cut_off_pm25_default",
+              "symbol": "cut-off value (PM2.5, long-term)",
+              "value": 10,
+              "unit": "ug/m^3",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-airq-plus-cut-off-pm25-default.yml",
+                "span": "value: 10",
+                "tier_span": "quality guidelines recommend. [verified]"
+              }
+            },
             {
               "name": "rr_all_cause_pm25_default",
               "symbol": "RR (all-cause mortality, PM2.5 long-term)",
@@ -56,6 +68,78 @@
           "id": "kahlmeier-2017",
           "label": "kahlmeier-2017-who-heat-methods",
           "parameters": [
+            {
+              "name": "age_lower_walking",
+              "symbol": "age_lower_walking",
+              "value": 20,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-age-lower-walking.yml",
+                "span": "value: 20",
+                "tier_span": "of a 20–74 band. [verified]"
+              }
+            },
+            {
+              "name": "age_upper_walking",
+              "symbol": "age_upper_walking",
+              "value": 74,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-age-upper-walking.yml",
+                "span": "value: 74",
+                "tier_span": "of a 20–74 band. [verified]"
+              }
+            },
+            {
+              "name": "benefit_cap_walking",
+              "symbol": "benefit_cap_walking",
+              "value": 30,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-benefit-cap-walking.yml",
+                "span": "value: 30",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "build_up_years",
+              "symbol": "build_up_years",
+              "value": 5,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-build-up-years.yml",
+                "span": "value: 5",
+                "tier_span": "effect: five years, an increment of 20% a year, by expert consensus. [verified]"
+              }
+            },
+            {
+              "name": "cap_volume_walking",
+              "symbol": "cap_volume_walking",
+              "value": 460,
+              "unit": "min/week",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-cap-volume-walking.yml",
+                "span": "value: 460",
+                "tier_span": "is reached: 460 minutes/week. [verified]"
+              }
+            },
+            {
+              "name": "reference_volume_walking",
+              "symbol": "reference_volume_walking",
+              "value": 168,
+              "unit": "min/week",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-reference-volume-walking.yml",
+                "span": "value: 168",
+                "tier_span": "common exposure of the meta-analysis. [verified]"
+              }
+            },
             {
               "name": "rr_cycling",
               "symbol": "RR_cycling",
@@ -90,6 +174,255 @@
                 "node": "parameter/who-heat-walking-speed.yml",
                 "span": "value: 4.8",
                 "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_terms": [
+    {
+      "node": "source-term/asphalt-pavement-albedo.yml",
+      "label": "Asphalt pavement albedo",
+      "emitted_quantity": "shortwave albedo",
+      "activity_unit": "m² of surface",
+      "formulation": {
+        "node": "source-term/asphalt-pavement-albedo.yml",
+        "span": "The share of incoming shortwave radiation an asphalt road surface reflects.",
+        "tier_span": "asphalt and concrete pavements reflect 5 to 40 percent. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "epa-2012",
+          "label": "epa-2012-cool-pavements",
+          "parameters": [
+            {
+              "name": "solar_reflectance_initial",
+              "symbol": "solar reflectance (initial)",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml",
+                "span": "value: 5",
+                "tier_span": "albedo](../source-term/asphalt-pavement-albedo.yml) term: initially 5%. [verified]"
+              }
+            },
+            {
+              "name": "solar_reflectance_seven_years",
+              "symbol": "solar reflectance (seven years)",
+              "value": 20,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml",
+                "span": "value: 20",
+                "tier_span": "pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 20%. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "source-term/cnossos-rolling-noise.yml",
+      "label": "CNOSSOS-EU rolling noise emission",
+      "emitted_quantity": "sound power level (rolling)",
+      "activity_unit": "vehicle pass",
+      "input_from": "traffic-design:vehicle-type (CNOSSOS category) and traffic-design:flow-phenomenon (speed and flow). Aligned by gather. [inference]",
+      "formulation": {
+        "node": "source-term/cnossos-rolling-noise.yml",
+        "span": "Rolling noise is L_WR = A_R + B_R·lg(v_m/70 km/h) + ΔL_WR, where the corrections are",
+        "tier_span": "falls as air temperature rises, by 0.08 dB/°C for light vehicles. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "eu-2015",
+          "label": "eu-2015-996-cnossos-eu-directive",
+          "parameters": [
+            {
+              "name": "k_m",
+              "symbol": "K_m",
+              "value": 0.08,
+              "unit": "dB/degC",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-k-m.yml",
+                "span": "value: 0.08",
+                "tier_span": "ΔL_W,temp = K_m·(τ_ref − τ): 0.08 dB/°C, applied on every octave band. [verified]"
+              }
+            },
+            {
+              "name": "source_height",
+              "symbol": "source_height",
+              "value": 0.05,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-source-height.yml",
+                "span": "value: 0.05",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "tau_ref",
+              "symbol": "τ_ref",
+              "value": 20,
+              "unit": "degC",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-tau-ref.yml",
+                "span": "value: 20",
+                "tier_span": "emission](../source-term/cnossos-rolling-noise.yml) coefficients: 20 °C. [verified]"
+              }
+            },
+            {
+              "name": "v_ref",
+              "symbol": "v_ref",
+              "value": 70,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-v-ref.yml",
+                "span": "value: 70",
+                "tier_span": "ΔL_WR: 70 km/h. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "source-term/road-vehicle-non-exhaust-pm25.yml",
+      "label": "Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear",
+      "emitted_quantity": "PM2.5 (non-exhaust)",
+      "activity_unit": "veh-km",
+      "input_from": "traffic-design:vehicle-type (vehicle category, powertrain and mass) and traffic-design:flow-phenomenon (mean speed, which scales tyre and brake wear). Aligned by gather. [inference]",
+      "formulation": {
+        "node": "source-term/road-vehicle-non-exhaust-pm25.yml",
+        "span": "PM2.5 emitted per vehicle-kilometre by tyre wear, brake wear and road-surface abrasion, as",
+        "tier_span": "tyres are not covered. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "tier-1",
+          "label": "Tier 1 (ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear)",
+          "parameters": [
+            {
+              "name": "ef_pm25_road",
+              "symbol": "EF_PM2.5 (1.A.3.b.vii)",
+              "value": 0.0041,
+              "unit": "g/(veh*km)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml",
+                "span": "value: 0.0041",
+                "tier_span": "0.0041 g km-1 vehicle-1, 95% CI 0.0024–0.0055. [verified]"
+              }
+            },
+            {
+              "name": "ef_pm25_tyre_and_brake",
+              "symbol": "EF_PM2.5 (1.A.3.b.vi)",
+              "value": 0.0093,
+              "unit": "g/(veh*km)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml",
+                "span": "value: 0.0093",
+                "tier_span": "term: 0.0093 g km-1 vehicle-1, 95% CI 0.0034–0.0150. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tier-2",
+          "label": "Tier 2 (ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear)",
+          "parameters": [
+            {
+              "name": "ef_tsp_b",
+              "symbol": "EF_TSP,B",
+              "value": 0.0122,
+              "unit": "g/(veh*km)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml",
+                "span": "value: 0.0122",
+                "tier_span": "uncertainty range 0.0073–0.0165 g/km, quality code B. [verified]",
+                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\"."
+              }
+            },
+            {
+              "name": "ef_tsp_t",
+              "symbol": "EF_TSP,T",
+              "value": 0.0107,
+              "unit": "g/(veh*km)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml",
+                "span": "value: 0.0107",
+                "tier_span": "uncertainty range 0.0067–0.0162 g/km, quality code B. [verified]",
+                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\"."
+              }
+            },
+            {
+              "name": "f_b_pm25",
+              "symbol": "f_B,PM2.5",
+              "value": 0.39,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml",
+                "span": "value: 0.39",
+                "tier_span": "PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.39. [verified]"
+              }
+            },
+            {
+              "name": "f_r_pm25",
+              "symbol": "f_R,PM2.5",
+              "value": 0.27,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml",
+                "span": "value: 0.27",
+                "tier_span": "non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.27. [verified]"
+              }
+            },
+            {
+              "name": "f_t_pm25",
+              "symbol": "f_T,PM2.5",
+              "value": 0.42,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml",
+                "span": "value: 0.42",
+                "tier_span": "PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.42. [verified]"
+              }
+            },
+            {
+              "name": "s_b_v_below_40",
+              "symbol": "S_B(V)",
+              "value": 1.67,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml",
+                "span": "value: 1.67",
+                "tier_span": "1.67. [verified]"
+              }
+            },
+            {
+              "name": "s_t_v_below_40",
+              "symbol": "S_T(V)",
+              "value": 1.39,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml",
+                "span": "value: 1.39",
+                "tier_span": "1.39. [verified]"
               }
             }
           ]
