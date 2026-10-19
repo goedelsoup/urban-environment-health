@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 4 | 1v / 2i / 0o | 0v / 2i / 0o | 30 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 6 | 1v / 2i / 1o | 0v / 4i / 0o | 44 |
-| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 6 | 1v / 2i / 1o | 0v / 4i / 0o | 43 |
+| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 7 | 2v / 3i / 2o | 0v / 4i / 0o | 58 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 5 | 1v / 3i / 0o | 0v / 3i / 0o | 41 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 7 | 9v / 2i / 2o | 1v / 3i / 0o | 58 |
@@ -93,7 +93,7 @@ Sorted by: kind, then alphabetically.
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 38 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 3v / 3i / 1o | 1v / 0i / 0o | 42 |
-| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 3 | 3v / 3i / 1o | 0v / 1i / 0o | 41 |
+| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 4v / 5i / 0o | 0v / 1i / 0o | 53 |
 <!-- /REGEN -->
 
 ## Semantic index status
