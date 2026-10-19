@@ -15,9 +15,16 @@ description: |
   these cohorts show above about 55 dB, not over the whole 40–80 dB range. [inference] A
   burden that applies 8% per 10 dB from 40 dB would count risk below 55 dB that these cohorts
   do not see. [inference]
-  [open] The steps between the façade level and the heart, through stress hormones, blood
-  pressure and sleep fragmentation, are held only in prose; the pooled cohorts measured none
-  of them.
+  One step has been tested against road noise directly. Per 10 dBA, adult systolic blood
+  pressure differed by 0.01 mmHg (−0.18 to 0.19) in cross-sectional studies, and hypertension
+  had RR 1.09 (1.03–1.14) in cross-sectional studies but 1.01 (0.99–1.03) in five cohort and
+  case-control studies; heart rate showed little to no effect. All at very low certainty under
+  GRADE. [verified] Source:
+  [Sivakumaran et al. 2022](../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md).
+  So a route through raised resting blood pressure is not shown for road noise; the evidence
+  neither confirms it nor rules it out. [inference]
+  [open] Whether the effect passes through stress hormones or sleep fragmentation is held only
+  in prose: that review left both out of scope, and the pooled cohorts measured neither.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -50,6 +57,8 @@ links:
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
