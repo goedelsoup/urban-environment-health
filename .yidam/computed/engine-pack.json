@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "139faca962a6b464c7632ce68b27f293f1cbcee2",
+  "corpus_commit": "663e505a593e2d1a93f4b4dd8acd4b410bd8ff7a",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -197,6 +197,22 @@
           "id": "epa-2012",
           "label": "epa-2012-cool-pavements",
           "parameters": [
+            {
+              "name": "solar_reflectance_aged",
+              "symbol": "solar reflectance (aged)",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 20
+              },
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml",
+                "span": "lower: 15\n  upper: 20",
+                "tier_span": "pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 15–20%. [verified]"
+              }
+            },
             {
               "name": "solar_reflectance_initial",
               "symbol": "solar reflectance (initial)",
