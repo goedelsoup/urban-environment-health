@@ -36,7 +36,7 @@ Sorted by: kind, then alphabetically.
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 7 | 2v / 4i / 1o | 0v / 4i / 0o | 55 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 9 | 4v / 4i / 1o | 0v / 4i / 0o | 72 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
-| [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 7 | 5v / 5i / 1o | 0v / 3i / 0o | 60 |
+| [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 8 | 6v / 6i / 1o | 0v / 3i / 0o | 70 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 7 | 9v / 2i / 2o | 1v / 3i / 0o | 58 |
 | [pyko-2023-road-noise-ihd.yml](finding/pyko-2023-road-noise-ihd.yml) | finding | NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts | 6 | 6v / 2i / 0o | 1v / 3i / 0o | 52 |
