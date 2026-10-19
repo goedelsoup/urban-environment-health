@@ -13,9 +13,14 @@ description: |
   one temperature series does not read off directly against another. The exposure–response
   functions used for 93 European cities were fitted on ERA5-Land at about 9 km, which covers
   rural areas; the assessment that applied them to modelled 100 m urban temperatures corrected
-  those temperatures city by city first. [verified] Source:
-  [Iungman et al. 2023](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md). The
-  correction is in its supplement, which was not read.
+  those temperatures city by city first. It regressed each city's 2015 daily mean UrbClim
+  temperature on its ERA5-Land one, T_urbclim = α + β·T_era5, and mapped every cell back as
+  (T_urbclim − α)/β; across 93 cities β is 0.91–1.05 and R² 0.95–1.00. [verified] Source:
+  [Iungman et al. 2023](../../catalog/iungman-2023-cooling-cities-uhi-mortality.md),
+  supplement D and Table S3.
+  The correction is fitted on city means, so it keeps each cell's departure from the city mean,
+  which is the heat island itself, to within the factor 1/β, and moves the city's level onto
+  the reanalysis scale. [inference]
   [open] Whether a curve fitted on station or reanalysis temperature holds for the hotter
   intra-urban temperatures this corpus would compute is not settled.
 properties:
