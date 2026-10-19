@@ -1,0 +1,206 @@
+{
+  "pack_format": 1,
+  "corpus": "urban-environment-health",
+  "corpus_commit": "43fdb23ede1cf3e8d233f3ffeb4cb84262132c2c",
+  "produced_by": {
+    "kind": "capability",
+    "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; effects, scenarios and fixtures are curated in the capability. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [
+    {
+      "node": "model/who-airq-plus.yml",
+      "label": "WHO AirQ+",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/who-airq-plus.yml",
+        "span": "Attributable cases = attributable proportion × baseline incidence × population at risk,",
+        "tier_span": "the relative risk's confidence limits. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "who-europe-2020",
+          "label": "who-europe-2020-airq-plus-introductory-manual",
+          "parameters": [
+            {
+              "name": "rr_all_cause_pm25_default",
+              "symbol": "RR (all-cause mortality, PM2.5 long-term)",
+              "value": 1.062,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-airq-plus-rr-all-cause-pm25-default.yml",
+                "span": "value: 1.062",
+                "tier_span": "meta-analysis of 13 cohorts. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/who-heat.yml",
+      "label": "WHO HEAT — Health Economic Assessment Tool for walking and cycling",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/who-heat.yml",
+        "span": "Risk reduction = (1 − RR) × (local volume / reference volume), capped. Deaths prevented",
+        "tier_span": "adults within the tool's age band. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "kahlmeier-2017",
+          "label": "kahlmeier-2017-who-heat-methods",
+          "parameters": [
+            {
+              "name": "rr_cycling",
+              "symbol": "RR_cycling",
+              "value": 0.9,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-rr-cycling.yml",
+                "span": "value: 0.9",
+                "tier_span": "HEAT](../model/who-heat.yml): 0.90, CI 0.87–0.94. [verified]"
+              }
+            },
+            {
+              "name": "rr_walking",
+              "symbol": "RR_walking",
+              "value": 0.89,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-rr-walking.yml",
+                "span": "value: 0.89",
+                "tier_span": "HEAT](../model/who-heat.yml): 0.89, CI 0.83–0.96, taken from Kelly et al. 2014. [verified]"
+              }
+            },
+            {
+              "name": "walking_speed",
+              "symbol": "walking_speed",
+              "value": 4.8,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-walking-speed.yml",
+                "span": "value: 4.8",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "walking-lowers-all-cause-mortality",
+      "cause": "exposure/walking-met-hours.yml",
+      "mechanism": "exposure-pathway/walking-mortality-benefit.yml",
+      "measure": "health-outcome/all-cause-mortality.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.11,
+        "unit": "1",
+        "relative": true,
+        "basis": "11.25 MET-h/week of walking against none (Kelly et al. 2014)"
+      },
+      "tier": "inference",
+      "source": {
+        "node": "exposure-pathway/walking-mortality-benefit.yml",
+        "span": "The size of the effect is an 11% lower risk at 11.25 MET-h/week of walking.",
+        "tier_span": "regular activity lowers all-cause mortality.\n  [inference]"
+      }
+    },
+    {
+      "id": "pm25-raises-natural-cause-mortality",
+      "cause": "exposure/pm25-annual-mean.yml",
+      "mechanism": "exposure-pathway/traffic-pm25-mortality.yml",
+      "measure": "health-outcome/natural-cause-mortality.yml",
+      "sign": "increase",
+      "magnitude": {
+        "value": 0.08,
+        "unit": "1",
+        "relative": true,
+        "basis": "per 10 µg/m³ of long-term PM2.5 mass from all sources (Chen & Hoek 2020)"
+      },
+      "tier": "inference",
+      "source": {
+        "node": "exposure-pathway/traffic-pm25-mortality.yml",
+        "span": "The size of the effect is 8% per 10 µg/m³ of PM2.5 mass.",
+        "tier_span": "mainly cardiovascular and respiratory.\n  [inference]"
+      }
+    },
+    {
+      "id": "road-noise-raises-ihd-incidence",
+      "cause": "exposure/road-traffic-noise-lden.yml",
+      "mechanism": "exposure-pathway/road-noise-ischaemic-heart-disease.yml",
+      "measure": "health-outcome/ischaemic-heart-disease-incidence.yml",
+      "sign": "increase",
+      "magnitude": {
+        "value": 0.05,
+        "unit": "1",
+        "relative": true,
+        "basis": "per 10 dB Lden above a threshold suggested at 54 dB; none below about 55 dB (Pyko et al. 2023)"
+      },
+      "tier": "inference",
+      "source": {
+        "node": "exposure-pathway/road-noise-ischaemic-heart-disease.yml",
+        "span": "with 1.05 (1.02–1.08) per 10 dB above it.",
+        "tier_span": "not over the whole 40–80 dB range. [inference]",
+        "note": "The pathway's own `effect` property gives 8% per 10 dB over 40–80 dB; the node reads that as near the slope above about 55 dB, so the cohorts' threshold slope is the magnitude exported."
+      }
+    },
+    {
+      "id": "heat-raises-all-cause-mortality",
+      "cause": "exposure/daily-mean-temperature.yml",
+      "mechanism": "exposure-pathway/urban-heat-mortality.yml",
+      "measure": "health-outcome/all-cause-mortality.yml",
+      "sign": "increase",
+      "tier": "inference",
+      "source": {
+        "node": "exposure-pathway/urban-heat-mortality.yml",
+        "span": "rises quickly and non-linearly with daily mean temperature, cumulated over up to three weeks.",
+        "tier_span": "raised temperature raises mortality, most of all among older people. [inference]",
+        "note": "Above each location's minimum-mortality temperature. The relation is a curve per location, not a relative risk per degree, so no magnitude is exported."
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "who-heat-walking-460-min-per-week",
+      "kind": "active-travel-volume",
+      "parameters": []
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "who-heat-walking-cap-volume",
+      "finding": "model/who-heat.yml",
+      "kind": "derivation",
+      "model": "model/who-heat.yml",
+      "parameter_sets": [
+        "kahlmeier-2017"
+      ],
+      "scenario": "who-heat-walking-460-min-per-week",
+      "measure": "risk_reduction",
+      "target": {
+        "value": 0.3,
+        "stated": "30%",
+        "unit": "1",
+        "tier": "verified",
+        "source": {
+          "node": "model/who-heat.yml",
+          "span": "reduction, which is reached at 460 minutes a week.",
+          "tier_span": "years, 20% a year. [verified]",
+          "note": "The volume at which WHO HEAT's walking risk reduction, (1 − RR) × volume / reference, reaches its 30% cap: 0.11 × 460 / 168 = 0.301. The stated figure is a percentage; the value is the same quantity as a fraction."
+        }
+      }
+    }
+  ]
+}

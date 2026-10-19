@@ -1,0 +1,103 @@
+# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
+# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
+input_commit: 43fdb23ede1cf3e8d233f3ffeb4cb84262132c2c
+exported:
+  models: 2
+  parameter_sets: 2
+  parameters: 4
+  scenarios: 1
+  fixtures: 1
+  effects: 4
+models:
+  - model: model/who-airq-plus.yml
+    sets: [who-europe-2020]
+  - model: model/who-heat.yml
+    sets: [kahlmeier-2017]
+omitted_parameter_reasons:
+  "parameter-of a source-term, not a model": 33
+  "unit 'years' has no engine unit": 3
+  "unit 'minutes/week' has no engine unit": 2
+  "unit '%' has no engine unit": 1
+  "unit 'µg/m3' has no engine unit": 1
+omitted_models: []
+omitted_parameters:
+  - node: parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-1000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-125hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-2000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-250hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-4000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-500hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-63hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-a-r-8000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-1000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-125hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-2000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-250hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-4000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-500hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-63hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-b-r-8000hz.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-k-m.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-source-height.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-tau-ref.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/cnossos-rolling-noise-v-ref.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml
+    reason: "parameter-of a source-term, not a model"
+  - node: parameter/who-airq-plus-cut-off-pm25-default.yml
+    reason: "unit 'µg/m3' has no engine unit"
+  - node: parameter/who-heat-age-lower-walking.yml
+    reason: "unit 'years' has no engine unit"
+  - node: parameter/who-heat-age-upper-walking.yml
+    reason: "unit 'years' has no engine unit"
+  - node: parameter/who-heat-benefit-cap-walking.yml
+    reason: "unit '%' has no engine unit"
+  - node: parameter/who-heat-build-up-years.yml
+    reason: "unit 'years' has no engine unit"
+  - node: parameter/who-heat-cap-volume-walking.yml
+    reason: "unit 'minutes/week' has no engine unit"
+  - node: parameter/who-heat-reference-volume-walking.yml
+    reason: "unit 'minutes/week' has no engine unit"
