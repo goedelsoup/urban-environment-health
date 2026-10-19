@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "43fdb23ede1cf3e8d233f3ffeb4cb84262132c2c",
+  "corpus_commit": "2fcd5970d8116e05b0cf6de8fa8be3d58c1e8d69",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -33,7 +33,7 @@
               "source": {
                 "node": "parameter/who-airq-plus-rr-all-cause-pm25-default.yml",
                 "span": "value: 1.062",
-                "tier_span": "meta-analysis of 13 cohorts. [verified]"
+                "tier_span": "(95% CI 4.1–8.4%). [verified]"
               }
             }
           ]

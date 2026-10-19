@@ -3,9 +3,14 @@ label: WHO AirQ+ default all-cause mortality relative risk for PM2.5
 description: |
   The default relative risk of all-cause mortality from long-term PM2.5 exposure in [WHO
   AirQ+](../model/who-airq-plus.yml): 1.062, 95% CI 1.040–1.083, from Hoek et al. 2013's
-  meta-analysis of 13 cohorts. [verified] The manual does not state the concentration increment
-  it is per. [open]
+  meta-analysis of 13 cohorts. [verified]
   Source: [WHO Europe 2020](../../catalog/who-europe-2020-airq-plus-introductory-manual.md), p. 10, footnote 9.
+  It is per 10 µg/m³: Hoek et al. present every effect estimate as an excess risk per 10 µg/m³
+  of exposure contrast (elemental carbon apart), and give all-cause mortality and PM2.5 as 6.2%
+  (95% CI 4.1–8.4%). [verified]
+  Source: [Hoek et al. 2013](../../catalog/hoek-2013-long-term-air-pollution-mortality-review.md).
+  The manual's interval is 0.001 narrower at each end than Hoek's (1.040–1.083 against
+  1.041–1.084) [verified]; it reads as a rounding of the same estimate. [inference]
 properties:
   symbol: "RR (all-cause mortality, PM2.5 long-term)"
   value: 1.062
@@ -17,6 +22,8 @@ links:
   - target: ../model/who-airq-plus.yml
     relationship: parameter-of
   - target: ../../catalog/who-europe-2020-airq-plus-introductory-manual.md
+    relationship: cites
+  - target: ../../catalog/hoek-2013-long-term-air-pollution-mortality-review.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

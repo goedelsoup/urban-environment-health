@@ -10,8 +10,9 @@ description: |
   all-cause relative risk of 1.062 (95% CI 1.040–1.083), from Hoek et al. 2013. [verified]
   Source: [WHO Europe 2020](../../catalog/who-europe-2020-airq-plus-introductory-manual.md), pp. 10–11.
   It takes concentrations as given, so the emission and dispersion stages of a pathway are
-  outside it. [inference] [open] The manual does not state the concentration increment the
-  default relative risk is per.
+  outside it. [inference] The manual does not state the increment the default relative risk is
+  per; its source does, as 10 µg/m³. [verified]
+  Source: [Hoek et al. 2013](../../catalog/hoek-2013-long-term-air-pollution-mortality-review.md).
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -37,6 +38,8 @@ links:
     relationship: reports-in
     claim_tag: inference
   - target: ../../catalog/who-europe-2020-airq-plus-introductory-manual.md
+    relationship: cites
+  - target: ../../catalog/hoek-2013-long-term-air-pollution-mortality-review.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
