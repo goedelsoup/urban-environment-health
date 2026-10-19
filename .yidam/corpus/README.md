@@ -27,7 +27,7 @@ Sorted by: kind, then alphabetically.
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 5 | 5v / 2i / 1o | 1v / 1i / 0o | 47 |
 | [guski-2017-road-noise-annoyance.yml](dose-response/guski-2017-road-noise-annoyance.yml) | dose-response | Guski 2017 — road traffic noise and high annoyance | 4 | 4v / 2i / 0o | 0v / 2i / 0o | 44 |
 | [kelly-2014-walking-all-cause-mortality.yml](dose-response/kelly-2014-walking-all-cause-mortality.yml) | dose-response | Kelly et al. 2014 — walking and all-cause mortality | 5 | 4v / 0i / 0o | 0v / 2i / 0o | 41 |
-| [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 6 | 6v / 2i / 1o | 1v / 1i / 0o | 58 |
+| [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 7 | 7v / 3i / 1o | 1v / 1i / 0o | 69 |
 | [who-eng-2018-road-noise-ihd.yml](dose-response/who-eng-2018-road-noise-ihd.yml) | dose-response | WHO ENG 2018 — road traffic noise and ischaemic heart disease incidence | 6 | 5v / 3i / 0o | 0v / 2i / 0o | 53 |
 | [daily-mean-temperature.yml](exposure/daily-mean-temperature.yml) | exposure | Daily mean ambient temperature | 5 | 4v / 2i / 1o | 0v / 1i / 0o | 53 |
 | [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 6 | 3v / 3i / 1o | 0v / 1i / 0o | 46 |
