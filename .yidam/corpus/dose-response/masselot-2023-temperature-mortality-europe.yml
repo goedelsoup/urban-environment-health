@@ -29,10 +29,19 @@ description: |
   622 of the 854 curves are predictions for cities with no mortality series, which the authors
   say may be biased, "especially in less covered areas such as eastern Europe". [verified]
   Same source as the curves.
+  A modelling test in 10 US cities shows why a city-wide curve cannot settle it. Reading the
+  curve off 1 km temperatures with each cell's own minimum-mortality temperature, the hottest
+  15% of cells had 70 heat deaths per million in 2019; with the city's, 115, and the coolest
+  15% fell from 64 to 10, with the city total held fixed. In idealized tests, a curve fitted
+  to the city-wide series looks the same under either. [verified] Source:
+  [Shindell et al. 2024](../../catalog/shindell-2024-neighbourhood-city-acclimatization-heat.md).
+  So the transfer turns on the scale people are acclimatized at, which these curves were not
+  fitted to see: applied to fine temperatures with a city-wide minimum, they spread a city's
+  heat deaths about tenfold more steeply across its neighbourhoods. [inference]
   [open] As with the 2015 curves, whether a curve fitted on 9 km reanalysis temperature holds
-  for 100 m intra-urban temperatures is not settled. The assessment that used them mapped its
-  temperatures onto the ERA5-Land scale city by city, which aligns the scales but does not test
-  the transfer.
+  for 100 m intra-urban temperatures is not settled, and needs neighbourhood-level mortality to
+  settle. The assessment that used them mapped its temperatures onto the ERA5-Land scale city
+  by city, which aligns the scales but does not test the transfer.
 properties:
   functional_form: spline
   exposure_range: city ERA5-Land daily mean temperatures 2000–19; country means from 5.1 °C (Finland) to 20.3 °C (Cyprus); each curve is estimated on its own city's range
@@ -53,6 +62,8 @@ links:
   - target: ../../catalog/masselot-2023-erf-dataset.md
     relationship: cites
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
+    relationship: cites
+  - target: ../../catalog/shindell-2024-neighbourhood-city-acclimatization-heat.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
