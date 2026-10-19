@@ -85,8 +85,8 @@ decision: |
   rr_all_cause_pm25_default 1.062.
 
   Candidate open questions the pack exposes, not opened here:
-    - rr_all_cause_pm25_default is exported because its value is verified, but the node holds
-      the increment it is per as [open]. An engine cannot apply it until that is known.
+    - rr_all_cause_pm25_default is exported because its value is verified, but the node held
+      the increment it is per as [open]. Settled since, from Hoek et al. 2013: per 10 µg/m³.
     - WHO HEAT's age band, build-up time, cap and volumes are verified but cannot travel, for
       want of units; the engine runs HEAT without them, or with gameplay defaults it labels.
 rationale: |
