@@ -4,12 +4,27 @@ description: |
   Trips made on foot add physical activity, and regular activity lowers all-cause mortality.
   [inference] The size of the effect is an 11% lower risk at 11.25 MET-h/week of walking.
   [verified] Source: [Kelly et al. 2014](../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md),
-  through the dose-response the pathway is quantified by. The chain itself is recalled, not
-  yet read. This is a benefit pathway with a behavioural exposure, so
-  it originates in no source term. The dose comes from travel-demand's mode shares. The same
-  walker also inhales a dose of traffic pollution and runs a crash risk. Both are held as harm
-  pathways on the same footing (crash injury is in traffic-design), so a net effect can be
-  computed. [inference]
+  through the dose-response the pathway is quantified by. The last step, weekly walking to
+  mortality, is the cohorts' association, adjusted for other activity; the first, trips to
+  MET-hours, is a conversion at an assumed intensity, which an active-travel model sets, 4.0
+  METs for walking in the model below. [verified] [open] Whether walking trips add activity
+  or replace activity the walker would have done anyway is not held, and the conversion
+  assumes they add it.
+  This is a benefit pathway with a behavioural exposure, so it originates in no source term.
+  The dose comes from travel-demand's mode shares. [inference]
+  The same walker also inhales more traffic pollution, and runs a crash risk, held in
+  traffic-design. [inference] A model that sets the activity benefit against the extra PM2.5
+  inhaled while walking (1.1 times background, at more than twice the resting ventilation;
+  RR 1.07 per 10 µg/m³) finds that at a 22 µg/m³ background the net benefit keeps rising up
+  to 16 hours of walking a day, and that at 100 µg/m³ walking still brings a net benefit up to
+  10 h 30 min a day; for half an hour a day, the benefit is never outweighed below
+  200 µg/m³. [verified] Source:
+  [Tainio et al. 2016](../../catalog/tainio-2016-air-pollution-active-travel-break-even.md).
+  Those are model outputs, from a power-0.5 activity curve, not observations. [verified]
+  Residential PM2.5 averaged 15.0 µg/m³ in the ELAPSE cohorts. [verified] Source:
+  [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md).
+  So at European urban PM2.5 the walker's extra pollution dose does not offset the benefit at
+  any volume people walk, and the net is the activity term less the crash term. [inference]
 properties:
   chain: |
     Walk mode share and trip length (travel-demand) → MET-hours of walking per week → lower
@@ -36,6 +51,10 @@ links:
     relationship: quantified-by
     claim_tag: inference
   - target: ../../catalog/kelly-2014-walking-cycling-mortality-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/tainio-2016-air-pollution-active-travel-break-even.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
