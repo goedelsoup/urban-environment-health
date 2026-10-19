@@ -11,7 +11,10 @@ description: |
   the UK. [verified] Source:
   [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md).
   The relation is a curve per location, not a relative risk per degree, so the `quantified-by`
-  edge sizes the pathway only once a location's curve is supplied. [inference]
+  edges size the pathway only once a location's curve is supplied. [inference] Two are held:
+  the 2015 curves above, and the 854-city European curves by age group that the heat-island
+  assessment below actually applied. Neither supersedes the other; they cover different places.
+  [inference]
   In 93 European cities in summer 2015, a health impact assessment put the modelled heat island
   at 1.5 °C on a population-weighted city average (city range 0.5–3.0 °C), 1.9 °C at night
   against 0.6 °C by day. Comparing modelled temperatures with and without it attributed 6,700
@@ -72,6 +75,10 @@ links:
   - target: ../dose-response/gasparrini-2015-temperature-mortality.yml
     relationship: quantified-by
     claim_tag: inference
+  - target: ../dose-response/masselot-2023-temperature-mortality-europe.yml
+    relationship: quantified-by
+    claim_tag: inference
+    source: iungman-2023-cooling-cities-uhi-mortality
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
     relationship: cites
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
