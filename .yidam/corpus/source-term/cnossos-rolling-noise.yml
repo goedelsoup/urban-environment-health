@@ -19,8 +19,14 @@ description: |
   summed over the octave bands, rolling noise exceeds propulsion noise from about 26 km/h,
   whether the bands run 63 Hz–8 kHz or 125 Hz–4 kHz. At 50 km/h it is about 7 dB higher.
   [inference] So at urban speeds the levers are speed and road surface, not engines.
-  [inference] [open] Whether the 2021 amendment widened the 2015 text's 125 Hz–4 kHz band range
-  for road sources was not confirmed.
+  [inference] The 2021 amendment did not widen the band range: it leaves the 2015 sentence
+  that road sound power is "calculated for each octave band i from 125 Hz to 4 kHz", and the
+  §2.1.1 statement that calculations are defined from 63 Hz to 8 kHz, both standing. So the
+  amended Annex states two ranges and gives coefficients for the wider one. [verified]
+  Source: [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), Annex items (1) and (2);
+  [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.1.1 and §2.2.1.
+  Which range a mapping uses is left to the implementation, and the crossover above does not
+  depend on it. [inference]
 properties:
   emitted_quantity: sound power level (rolling)
   source_kind: rolling-noise
