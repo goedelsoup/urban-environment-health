@@ -86,6 +86,14 @@ description: |
   zero. So protection may show where
   heat has lasted, on the evidence of one city and 75 hot days, and of a cumulative exposure,
   not of a later day of an alert. [inference]
+  The oldest estimate pooled the days after a warning with the warning day. In Philadelphia,
+  1995–98, among people 65 and over, one indicator covering each of 21 warning days and the 3
+  days after went with 2.58 fewer excess deaths a day (about −1.0 to 6.1; p 0.08), over 210
+  hot days, in a linear model without temperature. [verified] Source:
+  [Ebi et al. 2004](../../catalog/ebi-2004-philadelphia-heat-warning-lives-saved.md).
+  It is the origin of the often-repeated 117 lives saved. Its interval includes zero, warnings
+  were issued mostly at the highest heat index, which the model does not adjust for, and it
+  gives no estimate for any single day after a warning. [inference]
   [open] Protection on a given later day of an alert is not held, and on the hottest days the
   one estimate, above 32 °C, is too imprecise to say.
 properties:
@@ -108,6 +116,8 @@ links:
   - target: ../../catalog/heo-2019-korea-heat-alert-did.md
     relationship: cites
   - target: ../../catalog/benmarhnia-2016-montreal-heat-plan-did.md
+    relationship: cites
+  - target: ../../catalog/ebi-2004-philadelphia-heat-warning-lives-saved.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
