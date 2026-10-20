@@ -41,6 +41,18 @@ description: |
   noise, and a Stockholm study of 1,751 adolescents found none with level but some with
   annoyance. [verified] So a cortisol response to road noise level is not established: the
   larger studies do not see it. [inference]
+  In adults, one randomized, double-blind crossover has played recorded road noise at home for
+  a night: 74 healthy adults with a mean age of 26, at indoor LAeq 30.7 (control), 41.4
+  (30 events) and 44.1 dB (60 events). Brachial flow-mediated dilation the next morning fell
+  from 9.35% to 8.19% and 7.73%, by 1.16 (0.36–1.96) and 1.63 (0.82–2.43) points. Morning
+  cortisol (difference 0.19 µg/L, −0.53 to 0.92), adrenaline, CRP and blood pressure did not
+  differ, and self-rated sleep was worse. Heart-rate rises after noise peaks were larger in
+  control nights than in noise nights, although the abstract reports the odds ratio as a rise
+  with noise. [verified] Source:
+  [Hahad et al. 2026](../../catalog/hahad-2026-night-road-noise-endothelial-crossover.md).
+  So one night of road noise at an indoor LAeq near 44 dB impairs endothelial function in
+  young adults without a morning stress-hormone signal. That is a vascular step, shown
+  acutely, and the chain as written names only stress and sleep. [inference]
   The one adult cohort to follow a self-rated version of either step forward measured no noise
   level: in 15,010 Mainz adults, road-traffic annoyance "in your sleep" went with prevalent CVD,
   OR 1.15 (1.09–1.22) per point of a 1–5 scale, but not with incident CVD among the CVD-free,
@@ -125,6 +137,8 @@ links:
   - target: ../../catalog/basner-mcguire-2018-noise-sleep-review.md
     relationship: cites
   - target: ../../catalog/bloemsma-2021-piama-traffic-noise-saliva-cortisol.md
+    relationship: cites
+  - target: ../../catalog/hahad-2026-night-road-noise-endothelial-crossover.md
     relationship: cites
   - target: ../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md
     relationship: cites
