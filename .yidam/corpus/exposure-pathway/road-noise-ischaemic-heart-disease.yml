@@ -61,10 +61,22 @@ description: |
   So a stress-linked neural measure has been followed to heart events in adults, once. That
   study is small and clinically selected, mixes noise sources, and has an effect size far
   above the cohorts here, and it tests neither sleep nor hormones. [inference]
+  One large cohort has tested a sleep measure as mediator, for noise from all sources. In
+  114,116 US women followed 1988–2018, modelled anthropogenic night noise went with CHD, HR
+  1.05 (1.02–1.09) per 3.67 dBA with PM2.5 adjusted. Self-reported sleep of 5 h or less
+  explained under 0.01% of the association, and it was 6% in the quietest noise quintile and
+  7% in the loudest. [verified] Source:
+  [Roscoe et al. 2023](../../catalog/roscoe-2023-nhs-noise-cvd-sleep-mediation.md).
+  So short sleep duration does not carry the effect there, but it barely moved with noise.
+  The test says nothing about fragmented sleep, the step shown for road noise, and the noise
+  model does not separate road from other sources. Its HR, if linear, is near 1.14 per 10 dB,
+  above the Scandinavian cohorts. [inference]
   [open] Whether disturbed sleep or stress hormones carry the IHD effect is held only in prose:
   no study has measured either physiologically in adults and followed them to heart disease.
-  The one mediated share held, 12–26% through amygdalar activity, is for road and aircraft
-  noise together in a selected clinical sample, and is not repeated.
+  The one cohort test of a sleep mediator used self-reported short sleep, which hardly varied
+  with noise, against noise from all sources. The one mediated share held, 12–26% through
+  amygdalar activity, is for road and aircraft noise together in a selected clinical sample,
+  and is not repeated.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -107,6 +119,8 @@ links:
   - target: ../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md
     relationship: cites
   - target: ../../catalog/osborne-2020-transport-noise-amygdala-mace-mediation.md
+    relationship: cites
+  - target: ../../catalog/roscoe-2023-nhs-noise-cvd-sleep-mediation.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
