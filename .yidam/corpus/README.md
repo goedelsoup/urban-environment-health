@@ -35,7 +35,7 @@ Sorted by: kind, then alphabetically.
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 10 | 6v / 7i / 1o | 0v / 4i / 0o | 86 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 10 | 6v / 6i / 1o | 0v / 4i / 0o | 90 |
-| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 8v / 9i / 3o | 0v / 5i / 0o | 125 |
+| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 12 | 9v / 10i / 3o | 0v / 5i / 0o | 135 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 8 | 6v / 6i / 1o | 0v / 3i / 0o | 70 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 8 | 11v / 3i / 2o | 1v / 3i / 0o | 67 |

@@ -53,6 +53,14 @@ description: |
   supplement. Where the cap binds, removing the heat island changes no risk, so the 4.3% leaves
   out heat-island deaths on the hottest days in the hottest cells, and is a floor more than a
   central estimate. [inference]
+  The other convention, in projection work by the curves' own group, extends the curve
+  log-linearly past its observed maximum, as natural splines do, so heat risk keeps rising;
+  its authors call this a strong assumption about an unobserved range and a main source of
+  uncertainty, and compute no capped alternative. [verified] Source:
+  [Vicedo-Cabrera et al. 2019](../../catalog/vicedo-cabrera-2019-climate-health-projection-tutorial.md).
+  So the cap and the extension are two assumptions, flat and rising, about temperatures no
+  curve has data for; the 6,700 sits at the low one, and no evidence held says which is
+  nearer. [inference]
   [open] How much the cap lowers the 6,700, and how the 801-city curves differ from the
   published ones in shape, are not held.
   In a land-model study of 60 North American cities, the summer daytime surface heat island
@@ -120,6 +128,8 @@ links:
   - target: ../../catalog/masselot-2023-erf-dataset.md
     relationship: cites
   - target: ../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md
+    relationship: cites
+  - target: ../../catalog/vicedo-cabrera-2019-climate-health-projection-tutorial.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
