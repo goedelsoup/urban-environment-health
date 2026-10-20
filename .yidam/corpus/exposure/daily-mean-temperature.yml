@@ -30,9 +30,21 @@ description: |
   [Milojevic et al. 2016](../../catalog/milojevic-2016-uhi-acclimatization-london.md).
   So in London, reading the city curve off a cell's hotter temperature would overstate the
   heat-island's toll, and with it the benefit of cooling that cell. [inference]
-  [open] Whether that holds in cities with more hot days, for anomalies larger than London's
-  1.6 °C, or for a cooling that changes a cell's temperature over time rather than between
-  neighbourhoods, is not settled.
+  Hong Kong is hotter: about a third of its June–September days pass 29 °C. Its 2001–2009
+  deaths were split at the population median of a heat-island index, a 100 m class of
+  physiological equivalent temperature built from building form and greenery rather than a
+  measured air anomaly, and each half was set against one central station series. Per 1 °C
+  above 29 °C, mortality rose 4.1% (0.7–7.6) in heat-island areas and 0.7% (−2.4 to 3.9)
+  elsewhere, a difference not significant (p = 0.16). Heat-island areas were also poorer.
+  [verified] Source:
+  [Goggins et al. 2012](../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md).
+  So in a hotter city the point estimate leans toward risk rising with local heat, away from
+  London's null. But the index is not in °C of air, the difference could be chance, and income
+  is not separated, so it does not overturn London's result. [inference]
+  [open] Whether London's result holds in cities with more hot days is tested once, without a
+  significant answer. Anomalies larger than London's 1.6 °C measured as air temperature, and a
+  cooling that changes a cell's temperature over time rather than between neighbourhoods, are
+  not held.
 properties:
   exposure_kind: environmental
   agent: daily mean temperature
@@ -48,6 +60,8 @@ links:
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
     relationship: cites
   - target: ../../catalog/milojevic-2016-uhi-acclimatization-london.md
+    relationship: cites
+  - target: ../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of

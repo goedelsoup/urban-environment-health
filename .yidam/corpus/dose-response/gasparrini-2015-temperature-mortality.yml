@@ -23,7 +23,12 @@ description: |
   intra-urban temperatures a heat-island model computes is not settled. In London it did not:
   heat risk followed the city-wide series, not the cell's temperature. [verified] Source:
   [Milojevic et al. 2016](../../catalog/milojevic-2016-uhi-acclimatization-london.md).
-  That is one city with few hot days. [inference]
+  That is one city with few hot days. [inference] In hotter Hong Kong, against one central
+  series, heat risk per 1 °C above 29 °C was 4.1% (0.7–7.6) in heat-island areas and 0.7%
+  (−2.4 to 3.9) elsewhere, not a significant difference (p = 0.16), with the areas defined by a
+  building-form index rather than air temperature. [verified] Source:
+  [Goggins et al. 2012](../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md).
+  It leans the other way from London without settling it. [inference]
 properties:
   functional_form: spline
   exposure_range: location mean daily temperatures 2.6–29.3 °C (country means 6.5–27.6 °C); each curve is estimated on its own location's range
@@ -42,6 +47,8 @@ links:
   - target: ../../catalog/gasparrini-2015-temperature-attributable-mortality.md
     relationship: cites
   - target: ../../catalog/milojevic-2016-uhi-acclimatization-london.md
+    relationship: cites
+  - target: ../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
