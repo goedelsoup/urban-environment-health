@@ -62,8 +62,20 @@ description: |
   the paper does not say, the intercept predicts for values no city has. So a European
   warning system, like the US one, adds no measurable same-day protection on alert days at a
   given temperature, while plans as a whole go with a lower curve. [inference]
-  [open] Protection on later days of an alert, the hottest days, and the episode and the
-  alert's protection taken apart are not held.
+  Korea's system has been tested by crossing the alert with the heat wave itself. In seven
+  cities, June–September 2009–2014, forecast errors gave alerted and unalerted heat-wave days
+  (maximum ≥33 °C on 2+ days) and alerted and unalerted ordinary days. On days with a mean of
+  26–30.5 °C, where all four kinds occur, the propensity-weighted difference-in-differences was
+  +1.687 deaths per million per day (1.118–2.255) for the whole population: no protection.
+  Some subgroups, children under 5 and some older people living alone or with little
+  schooling, showed reductions, from many strata without correction for multiple testing.
+  [verified] Source:
+  [Heo et al. 2019](../../catalog/heo-2019-korea-heat-alert-did.md).
+  So a third national system, with the episode and the alert taken apart, shows no
+  all-population same-day protection either; but the design leaves out the hottest days, which
+  were all heat waves and so had no ordinary days to compare with. [inference]
+  [open] Protection on later days of an alert, and protection on the hottest days, are not
+  held.
 properties:
   context_type: episode
   standing: inference
@@ -80,6 +92,8 @@ links:
   - target: ../../catalog/urban-2025-european-heat-prevention-plans-mortality.md
     relationship: cites
   - target: ../../catalog/feldbusch-2025-german-heat-alerts-mortality-did.md
+    relationship: cites
+  - target: ../../catalog/heo-2019-korea-heat-alert-did.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
