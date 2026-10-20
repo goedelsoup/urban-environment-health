@@ -74,8 +74,20 @@ description: |
   So a third national system, with the episode and the alert taken apart, shows no
   all-population same-day protection either; but the design leaves out the hottest days, which
   were all heat waves and so had no ordinary days to compare with. [inference]
-  [open] Protection on later days of an alert, and protection on the hottest days, are not
-  held.
+  A city plan has been tested with heat that lasts. In Montreal, June–August 2000–2007, deaths
+  on days above 30 °C, the plan's alert level, fell after its 2004 start by 2.52 a day more than
+  on other days (−0.34 to 5.38). With heat cumulated over up to five hot days (lag 0–5) the fall
+  was 4.87 (0.67–8.20). Above 32 °C, from 26 days, it was 2.79 (−2.65 to 8.23). [verified]
+  Source:
+  [Benmarhnia et al. 2016](../../catalog/benmarhnia-2016-montreal-heat-plan-did.md).
+  Against about 44 deaths on a hot day before the plan, that is near 6% on the same day and 11%
+  cumulated, for a whole plan rather than an alert. The same-day estimate includes zero and,
+  like the US, German and Korean ones, shows no clear protection; the cumulated one excludes
+  zero. So protection may show where
+  heat has lasted, on the evidence of one city and 75 hot days, and of a cumulative exposure,
+  not of a later day of an alert. [inference]
+  [open] Protection on a given later day of an alert is not held, and on the hottest days the
+  one estimate, above 32 °C, is too imprecise to say.
 properties:
   context_type: episode
   standing: inference
@@ -94,6 +106,8 @@ links:
   - target: ../../catalog/feldbusch-2025-german-heat-alerts-mortality-did.md
     relationship: cites
   - target: ../../catalog/heo-2019-korea-heat-alert-did.md
+    relationship: cites
+  - target: ../../catalog/benmarhnia-2016-montreal-heat-plan-did.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
