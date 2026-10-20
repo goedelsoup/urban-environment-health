@@ -34,7 +34,11 @@ description: |
   (1.08–1.17) elsewhere, a difference beyond chance, though most deaths were in hospital.
   [verified] Source:
   [Smargiassi et al. 2009](../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md).
-  The three cities disagree, each on a different measure of local heat. [inference]
+  In Athens, against a central station, heat effects were larger in the hotter of six
+  sectors by modelled air temperature, and smaller and more even when each sector's own
+  modelled temperature and threshold were used. [verified] Source:
+  [Zafeiratou et al. 2019](../../catalog/zafeiratou-2019-athens-municipality-heat-mortality.md).
+  The four cities disagree, each on a different measure of local heat. [inference]
 properties:
   functional_form: spline
   exposure_range: location mean daily temperatures 2.6–29.3 °C (country means 6.5–27.6 °C); each curve is estimated on its own location's range
@@ -57,6 +61,8 @@ links:
   - target: ../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md
     relationship: cites
   - target: ../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md
+    relationship: cites
+  - target: ../../catalog/zafeiratou-2019-athens-municipality-heat-mortality.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of
