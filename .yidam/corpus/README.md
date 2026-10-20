@@ -35,7 +35,7 @@ Sorted by: kind, then alphabetically.
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 10 | 6v / 7i / 1o | 0v / 4i / 0o | 86 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 10 | 6v / 6i / 1o | 0v / 4i / 0o | 90 |
-| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
+| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 8v / 9i / 3o | 0v / 5i / 0o | 125 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 8 | 6v / 6i / 1o | 0v / 3i / 0o | 70 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 8 | 11v / 3i / 2o | 1v / 3i / 0o | 67 |
@@ -95,7 +95,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-rr-walking.yml](parameter/who-heat-rr-walking.yml) | parameter | WHO HEAT walking relative risk | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 2v / 1i / 0o | — | 29 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 38 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 40 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 4v / 4i / 0o | 1v / 0i / 0o | 48 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 4v / 5i / 0o | 0v / 1i / 0o | 53 |
 <!-- /REGEN -->
