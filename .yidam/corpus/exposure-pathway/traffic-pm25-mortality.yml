@@ -38,8 +38,18 @@ description: |
   [Segersson et al. 2017](../../catalog/segersson-2017-swedish-source-sector-pm-exposure.md).
   At 8% per 10 µg/m³, 0.73 µg/m³ raises relative risk by about 0.6%. In these studded-tyre
   cities residents receive more wear PM2.5 than exhaust PM2.5, but both are under
-  1 µg/m³. [inference] [open] A measured, rather than modelled, residential wear PM2.5 is not
-  held, nor any population-weighted value outside Sweden or after 2011.
+  1 µg/m³. [inference] Outside Sweden one wear component has been measured where people live.
+  Tread-polymer markers put tyre-and-road-wear PM2.5 at 0.034 µg/m³ (0.26%) at London's North
+  Kensington urban-background site in February–March 2015, close to London's roadside sites
+  on the same days (site means 0.014–0.104), and at 0.012–0.038 at Tokyo roadsides and at most
+  0.044 in Los Angeles. Those are means of 4–14 samples of 48–72 h in one season, with the
+  pavement share of the particles assumed, in a study funded by tyre makers. [verified]
+  Source: [Panko et al. 2019](../../catalog/panko-2019-tyre-wear-pm25-urban.md).
+  At 8% per 10 µg/m³, 0.034 µg/m³ raises relative risk by about 0.03%. It counts tyre wear
+  alone, a twentieth of Stockholm's modelled wear PM2.5, which adds brake and studded-tyre road
+  wear. [inference] [open] Measured brake and road-wear PM2.5 where people live, an annual mean
+  of any wear component outside Sweden, and any population-weighted value outside Sweden or
+  after 2011 are not held.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -85,6 +95,8 @@ links:
   - target: ../../catalog/amato-2016-airuse-pm-source-apportionment.md
     relationship: cites
   - target: ../../catalog/segersson-2017-swedish-source-sector-pm-exposure.md
+    relationship: cites
+  - target: ../../catalog/panko-2019-tyre-wear-pm25-urban.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
