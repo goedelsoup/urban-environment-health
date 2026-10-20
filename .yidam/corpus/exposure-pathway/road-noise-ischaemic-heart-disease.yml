@@ -64,6 +64,16 @@ description: |
   So long-term road noise level is not shown to stiffen arteries; the count of night events
   may matter more than the average, but those events are not split by source, and with one
   measurement the order of noise and stiffness is assumed. [inference]
+  One cohort has followed a vascular marker forward against road noise. In 3,155 Ruhr adults
+  without coronary disease, CT-scanned twice about 5 years apart, façade road Lden did not
+  predict progression of thoracic aortic calcification: OR 0.96 (0.85–1.08) per 14.4 dB. It
+  split by baseline calcification, 1.15 (0.97–1.37) where there was little and 0.80
+  (0.67–0.95) where there was more, and the low-stratum estimate held with each air
+  pollutant added. [verified] Source:
+  [Hennig et al. 2020](../../catalog/hennig-2020-hnr-noise-aortic-calcification-progression.md).
+  So road noise is not shown to advance atherosclerosis over 5 years. A rise confined to
+  people with clean arteries, beside a fall in the rest that no one explains, is a subgroup
+  pattern, not a vascular step. [inference]
   The one adult cohort to follow a self-rated version of either step forward measured no noise
   level: in 15,010 Mainz adults, road-traffic annoyance "in your sleep" went with prevalent CVD,
   OR 1.15 (1.09–1.22) per point of a 1–5 scale, but not with incident CVD among the CVD-free,
@@ -152,6 +162,8 @@ links:
   - target: ../../catalog/hahad-2026-night-road-noise-endothelial-crossover.md
     relationship: cites
   - target: ../../catalog/foraster-2017-sapaldia-noise-arterial-stiffness.md
+    relationship: cites
+  - target: ../../catalog/hennig-2020-hnr-noise-aortic-calcification-progression.md
     relationship: cites
   - target: ../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md
     relationship: cites
