@@ -41,7 +41,11 @@ description: |
   [open] As with the 2015 curves, whether a curve fitted on 9 km reanalysis temperature holds
   for 100 m intra-urban temperatures is not settled, and needs neighbourhood-level mortality to
   settle. The assessment that used them mapped its temperatures onto the ERA5-Land scale city
-  by city, which aligns the scales but does not test the transfer.
+  by city, which aligns the scales but does not test the transfer. Neighbourhood mortality
+  alone is not enough: a study with it for every small area of England and Wales still fitted
+  its curves per district and predicted small areas from their characteristics. [verified]
+  Source:
+  [Gasparrini et al. 2022](../../catalog/gasparrini-2022-small-area-temperature-mortality-england-wales.md).
 properties:
   functional_form: spline
   exposure_range: city ERA5-Land daily mean temperatures 2000–19; country means from 5.1 °C (Finland) to 20.3 °C (Cyprus); each curve is estimated on its own city's range
@@ -64,6 +68,8 @@ links:
   - target: ../../catalog/iungman-2023-cooling-cities-uhi-mortality.md
     relationship: cites
   - target: ../../catalog/shindell-2024-neighbourhood-city-acclimatization-heat.md
+    relationship: cites
+  - target: ../../catalog/gasparrini-2022-small-area-temperature-mortality-england-wales.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

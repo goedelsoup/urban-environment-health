@@ -55,6 +55,16 @@ description: |
   finds no shift; the two with coarser proxies find steeper risk. So reading the city curve
   off a hotter cell may understate risk in the hottest places or overstate it, and which
   depends on a measure none of them shares. [inference]
+  Air temperature at the residence has been used country-wide. In England and Wales
+  (2000–2019, 10.7 million deaths) each small area's deaths were set against its own 1 km
+  gridded air temperature, with curves fitted per district and predicted down to small areas
+  from area characteristics. The minimum-mortality temperature ran from 14.9 to 22.6 °C,
+  rising north to south, near the local 95th percentile; heat excess was highest in London,
+  3.21 deaths per 100,000 a year against 1.02–2.02 in other regions. [verified] Source:
+  [Gasparrini et al. 2022](../../catalog/gasparrini-2022-small-area-temperature-mortality-england-wales.md).
+  So between districts people are adapted to their own air temperature, and a city still has
+  more heat deaths after its warmth is counted. But no curve is fitted inside a district, so
+  it does not say at what scale within a city that adaptation stops. [inference]
   [open] Whether a city-wide curve read off a cell's own temperature gives that cell's heat
   risk is not settled: three cities disagree, on three different measures of local heat.
   Anomalies larger than London's 1.6 °C measured as air temperature at the residence, and a
@@ -79,6 +89,8 @@ links:
   - target: ../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md
     relationship: cites
   - target: ../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md
+    relationship: cites
+  - target: ../../catalog/gasparrini-2022-small-area-temperature-mortality-england-wales.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
