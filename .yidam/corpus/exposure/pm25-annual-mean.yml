@@ -29,9 +29,17 @@ description: |
   [Ljungman et al. 2019](../../catalog/ljungman-2019-swedish-source-pm-ihd-stroke.md). Wear
   and exhaust are emitted by the same vehicles on the same roads, so a residential-address
   cohort cannot separate them. Exhaust BC shares that spatial pattern, so the stroke result
-  does not rule out a wear contribution. [inference] So the mass assumption is neither supported nor refuted for wear alone. The
-  comparison needs a contrast where wear and exhaust diverge, which no cohort read here has.
-  [inference]
+  does not rule out a wear contribution. [inference] Where wear and exhaust do diverge, it is
+  over days rather than between homes. In Stockholm in November–May, coarse PM is mostly
+  studded-tyre pavement dust, and day to day it correlated 0.03 with CO. Daily mortality rose
+  1.69% (0.21–3.17) per 10 µg/m³ of it, and 1.55% (−0.01 to 3.11) with CO in the model. Per
+  10 µg/m³, the coarse estimate exceeded PM2.5's alone (1.68% against 1.46%) and together.
+  [verified] Source:
+  [Meister et al. 2012](../../catalog/meister-2012-stockholm-coarse-road-dust-mortality.md).
+  So in the one contrast read here where wear moves apart from exhaust, wear dust is not less
+  harmful per µg. That is coarse mineral dust over days, not wear PM2.5 over a year, and no
+  adjusted estimate excludes zero. [inference] So the mass assumption is neither supported
+  nor refuted for wear PM2.5 at the annual scale. [inference]
 properties:
   exposure_kind: environmental
   agent: PM2.5
@@ -51,6 +59,8 @@ links:
   - target: ../../catalog/fussell-2022-non-exhaust-particles-health-review.md
     relationship: cites
   - target: ../../catalog/ljungman-2019-swedish-source-pm-ihd-stroke.md
+    relationship: cites
+  - target: ../../catalog/meister-2012-stockholm-coarse-road-dust-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
