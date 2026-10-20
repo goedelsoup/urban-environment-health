@@ -41,8 +41,18 @@ description: |
   noise, and a Stockholm study of 1,751 adolescents found none with level but some with
   annoyance. [verified] So a cortisol response to road noise level is not established: the
   larger studies do not see it. [inference]
+  The one adult cohort to follow a self-rated version of either step forward measured no noise
+  level: in 15,010 Mainz adults, road-traffic annoyance "in your sleep" went with prevalent CVD,
+  OR 1.15 (1.09–1.22) per point of a 1–5 scale, but not with incident CVD among the CVD-free,
+  0.84 (0.69–1.00) at 5 years and 1.05 (0.89–1.22) at 10, on a composite that includes atrial
+  fibrillation and venous thromboembolism. [verified] Source:
+  [Hahad et al. 2024](../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md).
+  So annoyance in sleep marks people who already have heart disease and does not, at that
+  power, predict who gets it; it cannot say whether it carries a level effect, since no
+  level was entered. [inference]
   [open] Whether disturbed sleep or stress hormones carry the IHD effect is held only in prose:
-  no study has measured either in adults and followed them to heart disease.
+  no study has measured either physiologically in adults and followed them to heart disease,
+  nor split a road-noise level effect into a mediated share.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -81,6 +91,8 @@ links:
   - target: ../../catalog/basner-mcguire-2018-noise-sleep-review.md
     relationship: cites
   - target: ../../catalog/bloemsma-2021-piama-traffic-noise-saliva-cortisol.md
+    relationship: cites
+  - target: ../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
