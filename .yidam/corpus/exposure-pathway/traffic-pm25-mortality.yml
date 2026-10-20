@@ -56,10 +56,17 @@ description: |
   [Grange et al. 2021](../../catalog/grange-2021-swiss-non-exhaust-pm-increments.md).
   At 8% per 10 µg/m³, 0.4 µg/m³ raises relative risk by about 0.3%, within the range of the
   southern European sites. It is an increment over a rural site, not the whole urban value,
-  from receptor modelling the authors call uncertain. [inference] [open] Measured brake and
-  road-wear PM2.5 where people live, an annual mean of any wear component outside Sweden
-  separated from resuspension, and any population-weighted value outside Sweden or after 2011
-  are not held.
+  from receptor modelling the authors call uncertain. [inference] At two Canadian near-road
+  monitors (Toronto beside Highway 401, Vancouver on a port truck route, 2015–2017), PMF on 24
+  samples per site separated a brake/tyre factor from mineral and road dust. It gave about 0.27
+  and 0.17 µg/m³ of summed PM2.5 element mass, 31% and 28% of it, against mean PM2.5 of 8.2
+  and 6.6. [verified] Source:
+  [Celo et al. 2021](../../catalog/celo-2021-toronto-vancouver-near-road-pmf.md).
+  That is element mass, not particle mass: tyre rubber and the oxygen bound to the metals are
+  not weighed, so it sits below the factor's PM2.5 mass, and it is a roadside value, not a
+  residential one. [inference] [open] Wear PM2.5 mass separated from resuspension where people
+  live, an annual mean of it outside Sweden, and any population-weighted value outside Sweden
+  or after 2011 are not held.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -119,6 +126,8 @@ links:
   - target: ../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md
     relationship: cites
   - target: ../../catalog/grange-2021-swiss-non-exhaust-pm-increments.md
+    relationship: cites
+  - target: ../../catalog/celo-2021-toronto-vancouver-near-road-pmf.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
