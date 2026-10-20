@@ -22,9 +22,19 @@ description: |
   activity was detected (1.06, 0.84–1.32), nor any fall in recreation; the authors say
   self-report could hide a real rise. [verified] Source:
   [Panter et al. 2016](../../catalog/panter-2016-cambridge-busway-active-commuting.md).
-  So the one causal design held moved cycling, not walking, and neither shows nor excludes a
-  rise in total activity; it adds no evidence of compensation. [inference] [open] Whether an
-  outside rise in walking for transport raises total activity is not held.
+  So that design moved cycling, not walking, and neither shows nor excludes a rise in total
+  activity; it adds no evidence of compensation. [inference] In a second natural experiment,
+  new traffic-free routes at three UK sites changed nothing measurable at one year; at two
+  years, per km nearer, 1465 adults reported 8.8 min/week more walking for transport
+  (2.8–14.8), 15.3 more walking and cycling (6.5–24.2) and 12.5 more total activity
+  (1.9–23.1), with other activity unchanged (0.1, −6.3 to 6.5). Excluding the 65 whose
+  activity changed by 600 min/week or more, walking for transport held at 6.8 (1.8–11.8) and
+  total activity at 10.5 (1.8–19.2). All self-reported, from a 16% response. [verified]
+  Source: [Goodman et al. 2014](../../catalog/goodman-2014-iconnect-routes-physical-activity.md).
+  So an outside rise in transport walking did come with a rise in total activity of about its
+  size and no compensation, after a year's lag, on one self-reported study. [inference]
+  [open] Whether that holds under objective measurement, or for network-wide change rather
+  than three local routes, is not held.
   This is a benefit pathway with a behavioural exposure, so it originates in no source term.
   The dose comes from travel-demand's mode shares. [inference]
   The same walker also inhales more traffic pollution, and runs a crash risk, held in
@@ -74,6 +84,8 @@ links:
   - target: ../../catalog/sahlqvist-2013-active-travel-total-physical-activity.md
     relationship: cites
   - target: ../../catalog/panter-2016-cambridge-busway-active-commuting.md
+    relationship: cites
+  - target: ../../catalog/goodman-2014-iconnect-routes-physical-activity.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
