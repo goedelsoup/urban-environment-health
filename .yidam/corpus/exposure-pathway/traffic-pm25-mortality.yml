@@ -64,9 +64,21 @@ description: |
   [Celo et al. 2021](../../catalog/celo-2021-toronto-vancouver-near-road-pmf.md).
   That is element mass, not particle mass: tyre rubber and the oxygen bound to the metals are
   not weighed, so it sits below the factor's PM2.5 mass, and it is a roadside value, not a
-  residential one. [inference] [open] Wear PM2.5 mass separated from resuspension where people
-  live, an annual mean of it outside Sweden, and any population-weighted value outside Sweden
-  or after 2011 are not held.
+  residential one. [inference] In California an inventory model put statewide
+  population-weighted PM2.5 from brake and tyre wear, read from a figure, at about 0.10 µg/m³
+  in 2000 and 0.12 in 2019, rising while on-road PM2.5 as a whole fell from about 3.2 to 1.1;
+  residents of the most burdened communities had about 0.17–0.20. It is EMFAC2021 emissions
+  run through a reduced-complexity source-receptor model on cells averaging 2.4 km, with 2014
+  meteorology throughout, not a measurement, and it names no road-dust resuspension.
+  [verified] Source:
+  [Koolik et al. 2024](../../catalog/koolik-2024-california-on-road-pm25-exposure.md).
+  By that model wear went from about 3% to about 11% of on-road PM2.5 exposure as exhaust fell.
+  At 8% per 10 µg/m³, 0.12 µg/m³ raises relative risk by about 0.1%. The value is above
+  Panko's tyre-only readings and within the Swedish modelled range of 0.07–0.73, whose wear
+  includes studded-tyre road wear. Both models are inventory-driven, not measured.
+  [inference] [open] Wear PM2.5 mass measured where people live and separated from
+  resuspension is not held anywhere. Outside Sweden, annual population-weighted values are
+  held only from California's inventory model, which names no resuspension.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -128,6 +140,8 @@ links:
   - target: ../../catalog/grange-2021-swiss-non-exhaust-pm-increments.md
     relationship: cites
   - target: ../../catalog/celo-2021-toronto-vancouver-near-road-pmf.md
+    relationship: cites
+  - target: ../../catalog/koolik-2024-california-on-road-pm25-exposure.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
