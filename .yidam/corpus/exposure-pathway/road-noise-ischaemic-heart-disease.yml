@@ -15,6 +15,18 @@ description: |
   these cohorts show above about 55 dB, not over the whole 40–80 dB range. [inference] A
   burden that applies 8% per 10 dB from 40 dB would count risk below 55 dB that these cohorts
   do not see. [inference]
+  One national cohort has asked whether the timing of night noise, not only its level, adds
+  risk. In 4.1 million Swiss adults followed 2001–2015, with 109,570 IHD deaths, façade road
+  Lden went with IHD mortality at HR 1.034 (1.027–1.042) per 10 dB, with rail and aircraft
+  noise, PM2.5 and area deprivation adjusted but no smoking data; the curve rose from about
+  52 dB. Adding night intermittency or the count of night noise events left it at 1.033 and
+  1.035. Intermittency went with IHD deaths on its own, 1.027 in the top quartile against the
+  bottom, at a precision too narrow to be credible; the event count did not. Both night
+  metrics pool road, rail and aircraft. [verified] Source:
+  [Vienneau et al. 2022](../../catalog/vienneau-2022-snc-transport-noise-cvd-mortality.md).
+  So façade Lden is not displaced by how eventful the night is, and IHD mortality, like
+  incidence, rises only above the low 50s dB. Whether road events add risk beyond road level
+  is untested, since no event metric here is split by source. [inference]
   One step has been tested against road noise directly. Per 10 dBA, adult systolic blood
   pressure differed by 0.01 mmHg (−0.18 to 0.19) in cross-sectional studies, and hypertension
   had RR 1.09 (1.03–1.14) in cross-sectional studies but 1.01 (0.99–1.03) in five cohort and
@@ -152,6 +164,8 @@ links:
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../../catalog/vienneau-2022-snc-transport-noise-cvd-mortality.md
     relationship: cites
   - target: ../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md
     relationship: cites
