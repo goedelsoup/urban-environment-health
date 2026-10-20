@@ -20,7 +20,16 @@ description: |
   worked example scales the reduction, as below: twice the reference volume gives twice the
   benefit. [verified] Source:
   [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md).
-  [open] Whether the online tool has changed again after the 2024 update is not held.
+  The German edition issued in July 2026 is a translation of that update, with the same walking
+  parameters, and still names the 2023 e-bike release, version 5.2, as the newest. [verified]
+  Source: [WHO Europe 2026](../../catalog/who-europe-2026-heat-methods-german.md).
+  The online tool has labelled itself v5.3.0 since at least 4 October 2024, after v5.2.0 to at
+  least July 2024, and still did on 20 October 2026. [verified] Source:
+  [HEAT tool versions](../../catalog/who-heat-online-tool-versions.md).
+  So the running tool has been one minor version ahead of every methods text for two years,
+  and those texts describe 5.2. [inference]
+  [open] What v5.3 changed is not held: no release note or methods text for it was found, and
+  the defaults inside the running app were not inspected.
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -46,6 +55,10 @@ links:
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
     relationship: cites
   - target: ../../catalog/who-europe-2024-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-europe-2026-heat-methods-german.md
+    relationship: cites
+  - target: ../../catalog/who-heat-online-tool-versions.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
