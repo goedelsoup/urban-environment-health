@@ -39,7 +39,15 @@ description: |
   So in the one contrast read here where wear moves apart from exhaust, wear dust is not less
   harmful per µg. That is coarse mineral dust over days, not wear PM2.5 over a year, and no
   adjusted estimate excludes zero. [inference] So the mass assumption is neither supported
-  nor refuted for wear PM2.5 at the annual scale. [inference]
+  nor refuted for wear PM2.5 at the annual scale. [inference] Since that review, the same
+  Swedish cohorts' group gave per-µg/m³ hazards. In four cohorts (68,679 people, 7344 natural
+  deaths, 1990–2011), modelled residential wear PM10, mostly studded-tyre road wear, carried a
+  natural-mortality HR of 1.02 (1.00–1.03) per 1 µg/m³ and exhaust PM2.5 1.10 (1.00–1.22). The
+  two correlated at r = 0.94 and the authors could not separate them. [verified] Source:
+  [Stockfelt et al. 2026](../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md).
+  It is the first wear estimate per microgram held here, but it is PM10, modelled, and at that
+  correlation it carries exhaust's signal, so it does not give the comparison the review found
+  missing, and the mass assumption for wear PM2.5 stays open. [inference]
 properties:
   exposure_kind: environmental
   agent: PM2.5
@@ -61,6 +69,8 @@ links:
   - target: ../../catalog/ljungman-2019-swedish-source-pm-ihd-stroke.md
     relationship: cites
   - target: ../../catalog/meister-2012-stockholm-coarse-road-dust-mortality.md
+    relationship: cites
+  - target: ../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
