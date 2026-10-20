@@ -65,8 +65,19 @@ description: |
   So between districts people are adapted to their own air temperature, and a city still has
   more heat deaths after its warmth is counted. But no curve is fitted inside a district, so
   it does not say at what scale within a city that adaptation stops. [inference]
+  In Athens (warm seasons 2000–2012, 42 municipalities, against one central station) heat
+  deaths rose more per °C in the hotter of six sectors by modelled air temperature: 3.0%
+  (2.5–3.6) at a sector mean daily maximum of 27.2 °C against 2.1% (1.4–2.8) at 26.1 °C, and
+  more where buildings, roads and people were denser. Refitted on each sector's own modelled
+  temperature and threshold (24.8–27.5 °C), the effects fell by 15–34% and the spread between
+  municipalities narrowed, though not consistently beyond chance. [verified] Source:
+  [Zafeiratou et al. 2019](../../catalog/zafeiratou-2019-athens-municipality-heat-mortality.md).
+  So in a hotter city, reading each area's own air temperature takes up part of the steeper
+  risk in hotter areas, and the thresholds rise with sector warmth as between districts in
+  England. But the local series is six values over 439 km², each modifier was tested alone,
+  and the hotter sectors are also the denser ones. [inference]
   [open] Whether a city-wide curve read off a cell's own temperature gives that cell's heat
-  risk is not settled: three cities disagree, on three different measures of local heat.
+  risk is not settled: four cities disagree, on four different measures of local heat.
   Anomalies larger than London's 1.6 °C measured as air temperature at the residence, and a
   cooling that changes a cell's temperature over time rather than between neighbourhoods, are
   not held.
@@ -91,6 +102,8 @@ links:
   - target: ../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md
     relationship: cites
   - target: ../../catalog/gasparrini-2022-small-area-temperature-mortality-england-wales.md
+    relationship: cites
+  - target: ../../catalog/zafeiratou-2019-athens-municipality-heat-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
