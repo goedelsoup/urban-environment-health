@@ -23,11 +23,19 @@ description: |
   (14–37%) of annual PM2.5. In PM2.5 non-exhaust was below exhaust at four sites and similar
   at Milan, and it was 1–8% of PM2.5 on high-pollution days. [verified] Source:
   [Amato et al. 2016](../../catalog/amato-2016-airuse-pm-source-apportionment.md).
-  [open] Non-exhaust's own annual PM2.5 per European city is not held: AIRUSE gives it only
-  in a figure not read, at single sites rather than where residents live.
-  The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic increment assumes traffic particles are as harmful per
-  microgram as the mix. In the ELAPSE cohorts traffic-source PM2.5, exhaust and brake-wear
-  tracers together, carried the same hazard per µg/m³ as PM2.5 mass. [verified] Source:
+  By site, non-exhaust's own annual PM2.5 was 0.2 µg/m³ in Barcelona, 0.3 in Florence, 0.6 in
+  Athens, 1.3 at Porto's traffic site and 2.5 in Milan, 1–8% of PM2.5, against exhaust's
+  1.7–8.1. [verified] Source:
+  [Amato et al. 2016](../../catalog/amato-2016-airuse-pm-source-apportionment.md). At 8% per
+  10 µg/m³ that is a relative risk raised by 0.2–0.5% at three sites, 1% at Porto and about
+  2% at Milan, the one site where non-exhaust's point estimate is above exhaust's, within
+  overlapping error bars. Non-exhaust includes road-dust resuspension. [inference] [open] What
+  residents breathe is not held: these are one monitor per city, in 2013, in southern Europe
+  only, and no population-weighted non-exhaust PM2.5 for any European city is read.
+  The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
+  increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
+  cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
+  hazard per µg/m³ as PM2.5 mass. [verified] Source:
   [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md), through
   the finding that supports this pathway. So the assumption holds for traffic as a whole on
   that evidence; whether it holds for wear particles alone is held open on the exposure.
