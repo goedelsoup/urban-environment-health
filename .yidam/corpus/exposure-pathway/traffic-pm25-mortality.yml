@@ -57,7 +57,15 @@ description: |
   [Chen et al. 2022](../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md), through
   the finding that supports this pathway. So the assumption holds for traffic as a whole on
   that evidence; whether it holds for wear particles alone is held open on the exposure.
-  [inference]
+  [inference] In four Swedish cohorts (68,679 people, 7344 natural deaths, 1990–2011),
+  modelled residential wear PM10, mostly studded-tyre road wear, carried a natural-mortality
+  HR of 1.02 (1.00–1.03) per 1 µg/m³, and exhaust PM2.5 1.10 (1.00–1.22). The two correlated
+  at r = 0.94 and the authors could not separate them. [verified] Source:
+  [Stockfelt et al. 2026](../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md).
+  Taken log-linear, the wear estimate is about 22% per 10 µg/m³, above the 8% for PM2.5 mass.
+  But it is PM10, it is modelled, at that correlation it carries exhaust's signal, and its
+  lower bound is null. So it does not give wear particles their own hazard. [inference]
+  [open] A hazard for wear particles separated from exhaust is not held.
 properties:
   chain: |
     Vehicle activity (traffic-design) → non-exhaust and exhaust PM2.5 per veh-km → dispersion
@@ -97,6 +105,8 @@ links:
   - target: ../../catalog/segersson-2017-swedish-source-sector-pm-exposure.md
     relationship: cites
   - target: ../../catalog/panko-2019-tyre-wear-pm25-urban.md
+    relationship: cites
+  - target: ../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
