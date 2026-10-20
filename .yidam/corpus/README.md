@@ -34,7 +34,7 @@ Sorted by: kind, then alphabetically.
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 10 | 6v / 7i / 1o | 0v / 4i / 0o | 86 |
-| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 9 | 4v / 4i / 1o | 0v / 4i / 0o | 72 |
+| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 9 | 5v / 5i / 1o | 0v / 4i / 0o | 80 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 11 | 7v / 8i / 3o | 0v / 5i / 0o | 116 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 8 | 6v / 6i / 1o | 0v / 3i / 0o | 70 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
