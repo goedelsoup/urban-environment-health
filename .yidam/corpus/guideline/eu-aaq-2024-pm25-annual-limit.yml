@@ -13,8 +13,18 @@ description: |
   target 4, which is the 2005 guideline value. [verified]
   Source: [WHO 2021](../../catalog/who-2021-global-air-quality-guidelines.md).
   The directive names neither a dose-response nor the interim target as the basis of the value,
-  so no `derived-from` edge is defensible from its text. [verified] Whether the Commission's
-  impact assessment derives it from one is a separate document, not read. [open]
+  so no `derived-from` edge is defensible from its text. [verified] The Commission's impact
+  assessment set 10 µg/m³ as its option I-2, "guided by" WHO interim target 4, beside 5 µg/m³
+  (I-1) and 15 µg/m³ (I-3), and called the choice among them "a political choice". For 2030 it
+  gave I-2 a benefit-cost ratio of 7.5:1 to 21:1 and found it achievable with available
+  measures at 94% of PM2.5 sampling points, against 29% for 5 µg/m³. It valued benefits with
+  WHO's 2021 concentration-response functions, counting exposure above the guideline levels
+  only. [verified] Source:
+  [SWD(2022) 545](../../catalog/ec-2022-swd-545-aaq-impact-assessment.md).
+  So the level was taken from an interim target and chosen on cost and feasibility. A
+  dose-response priced the options and set none of them, and no `derived-from` edge is held.
+  [inference] Whether the co-legislators' reasons for keeping 10 µg/m³ differ from the
+  Commission's is not held. [open]
 properties:
   issuer: European Parliament and Council of the European Union
   guideline_type: limit-value
@@ -32,6 +42,8 @@ links:
   - target: ../../catalog/eu-2024-2881-ambient-air-quality-directive.md
     relationship: cites
   - target: ../../catalog/who-2021-global-air-quality-guidelines.md
+    relationship: cites
+  - target: ../../catalog/ec-2022-swd-545-aaq-impact-assessment.md
     relationship: cites
   - target: ../guideline.ont.yml
     relationship: instance-of
