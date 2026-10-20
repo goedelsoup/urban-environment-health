@@ -11,8 +11,10 @@ description: |
   urban canopy layer. [inference] A surface's albedo is not a city's: in a land model of 60
   North American cities, the cities' effective albedo, facets and geometry combined, made them
   reflect more than their rural surroundings and contributed cooling to the daytime surface
-  heat island, a result the authors say depends on the albedos assumed. [verified] Source:
-  [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md). So the term's
+  heat island, a result the authors say depends on the albedos assumed. The effective urban
+  albedos were 0.20–0.27 against rural 0.17–0.29, higher in 53 of 60 cities by a median 0.04,
+  and the net-radiation term lowered the daytime surface island by about 0.4–1.2 °C. [verified]
+  Source: [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md), Table S1 and Figure 1B. So the term's
   effect on urban temperature cannot be read from its value alone. [inference]
   This term converts a surface into a radiative forcing. The
   surface itself, as an extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface

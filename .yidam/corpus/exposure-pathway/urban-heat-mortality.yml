@@ -65,9 +65,18 @@ description: |
   So the route from surface materials to the heat island runs less through low reflectance
   than through lost evaporation by day and stored heat released at night; and the night-time
   island is the larger part of the one the European assessment sized. [inference]
-  [open] The size of each contribution (in figures not read), whether it holds for the air
-  heat island in European cities, and how much pavement albedo in particular adds once
-  canyon geometry is counted, are not held.
+  Read off the bars, the 60-city daytime surface island is about 1.4–1.6 °C: lost evaporation
+  (surface resistance) adds about 3 °C, heat storage takes away 0.9–1.3 °C, net radiation
+  0.4–1.2 °C, and aerodynamics adds 0.1–0.2 °C, rising to about 1 °C by 2081–2100. At night,
+  in 51 cities, the island is about 1.5–1.8 °C, of which released stored heat is 1–1.9 °C,
+  lost evaporation 0.15–0.75, and net radiation and aerodynamics near zero. [verified]
+  Source: [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md),
+  Figure 1B and supplement Figure S2, simulation, surface temperature.
+  So in this model the cities' reflection lowers the daytime island rather than raising it,
+  and lost evaporation by day and stored heat at night each carry about all of the island;
+  the reconstruction's error by day (0.7–1.3 °C) is near the island's own size. [inference]
+  [open] Whether this holds for the air heat island in European cities, and how much pavement
+  albedo in particular adds once canyon geometry is counted, are not held.
 properties:
   chain: |
     Surface materials and cover (land-cover owner [open]) → less evaporation by day, and heat
