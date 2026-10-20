@@ -29,9 +29,17 @@ description: |
   [Amato et al. 2016](../../catalog/amato-2016-airuse-pm-source-apportionment.md). At 8% per
   10 µg/m³ that is a relative risk raised by 0.2–0.5% at three sites, 1% at Porto and about
   2% at Milan, the one site where non-exhaust's point estimate is above exhaust's, within
-  overlapping error bars. Non-exhaust includes road-dust resuspension. [inference] [open] What
-  residents breathe is not held: these are one monitor per city, in 2013, in southern Europe
-  only, and no population-weighted non-exhaust PM2.5 for any European city is read.
+  overlapping error bars. Non-exhaust includes road-dust resuspension. [inference] Where
+  residents live, a 2011 dispersion model weighted by population put traffic-wear PM2.5 at
+  0.41 µg/m³ in Gothenburg, 0.73 in Stockholm and 0.07 in Umeå, above exhaust PM2.5 at 0.27,
+  0.21 and 0.04, with total PM2.5 at 5.2–6.5. That is modelled from emission inventories, not
+  measured. Wear's PM2.5 share of non-exhaust PM10 is a fixed 0.2–0.3, and only total
+  concentrations are checked against monitors. [verified] Source:
+  [Segersson et al. 2017](../../catalog/segersson-2017-swedish-source-sector-pm-exposure.md).
+  At 8% per 10 µg/m³, 0.73 µg/m³ raises relative risk by about 0.6%. In these studded-tyre
+  cities residents receive more wear PM2.5 than exhaust PM2.5, but both are under
+  1 µg/m³. [inference] [open] A measured, rather than modelled, residential wear PM2.5 is not
+  held, nor any population-weighted value outside Sweden or after 2011.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -75,6 +83,8 @@ links:
   - target: ../../catalog/chen-2022-elapse-source-specific-pm25-mortality.md
     relationship: cites
   - target: ../../catalog/amato-2016-airuse-pm-source-apportionment.md
+    relationship: cites
+  - target: ../../catalog/segersson-2017-swedish-source-sector-pm-exposure.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
