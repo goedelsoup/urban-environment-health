@@ -41,8 +41,23 @@ description: |
   So in a hotter city the point estimate leans toward risk rising with local heat, away from
   London's null. But the index is not in °C of air, the difference could be chance, and income
   is not separated, so it does not overturn London's result. [inference]
-  [open] Whether London's result holds in cities with more hot days is tested once, without a
-  significant answer. Anomalies larger than London's 1.6 °C measured as air temperature, and a
+  In Montreal (1990–2003, 48,272 summer deaths, against the airport series), deaths were split
+  by the satellite surface temperature at the place of death on two clear mornings. Odds of
+  death at 26 °C against 20 °C were 1.28 (1.18–1.38) in the hottest quarter of places and 1.13
+  (1.08–1.17) in the rest, with distinct intervals; the middle and coolest strata did not
+  differ. The rise with surface heat was seen mostly where dwellings were worth more, not
+  where they were worth less. [verified] Source:
+  [Smargiassi et al. 2009](../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md).
+  So a second city finds heat risk steeper where it is locally hotter, and this time beyond
+  chance and not explained by poorer areas. But 69% of those deaths were in hospital, the
+  measure is surface rather than air temperature, and only the hottest quarter stands out. Of
+  three cities, the one whose measure is closest to a residence's air temperature, London,
+  finds no shift; the two with coarser proxies find steeper risk. So reading the city curve
+  off a hotter cell may understate risk in the hottest places or overstate it, and which
+  depends on a measure none of them shares. [inference]
+  [open] Whether a city-wide curve read off a cell's own temperature gives that cell's heat
+  risk is not settled: three cities disagree, on three different measures of local heat.
+  Anomalies larger than London's 1.6 °C measured as air temperature at the residence, and a
   cooling that changes a cell's temperature over time rather than between neighbourhoods, are
   not held.
 properties:
@@ -62,6 +77,8 @@ links:
   - target: ../../catalog/milojevic-2016-uhi-acclimatization-london.md
     relationship: cites
   - target: ../../catalog/goggins-2012-hong-kong-uhi-heat-mortality.md
+    relationship: cites
+  - target: ../../catalog/smargiassi-2009-montreal-micro-uhi-heat-mortality.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
