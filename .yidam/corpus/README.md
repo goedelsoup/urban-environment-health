@@ -40,7 +40,7 @@ Sorted by: kind, then alphabetically.
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 8 | 11v / 3i / 2o | 1v / 3i / 0o | 67 |
 | [pyko-2023-road-noise-ihd.yml](finding/pyko-2023-road-noise-ihd.yml) | finding | NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts | 6 | 6v / 2i / 0o | 1v / 3i / 0o | 52 |
-| [eu-aaq-2024-pm25-annual-limit.yml](guideline/eu-aaq-2024-pm25-annual-limit.yml) | guideline | EU AAQ Directive 2024 — PM2.5 annual limit value | 4 | 4v / 0i / 1o | 0v / 1i / 0o | 37 |
+| [eu-aaq-2024-pm25-annual-limit.yml](guideline/eu-aaq-2024-pm25-annual-limit.yml) | guideline | EU AAQ Directive 2024 — PM2.5 annual limit value | 5 | 5v / 1i / 1o | 0v / 1i / 0o | 49 |
 | [who-aqg-2021-pm25-annual.yml](guideline/who-aqg-2021-pm25-annual.yml) | guideline | WHO AQG 2021 — PM2.5 annual guideline level | 4 | 4v / 1i / 0o | 1v / 1i / 0o | 36 |
 | [who-eng-2018-road-noise-lden.yml](guideline/who-eng-2018-road-noise-lden.yml) | guideline | WHO ENG 2018 — road traffic noise guideline level, Lden | 5 | 4v / 2i / 0o | 0v / 2i / 0o | 43 |
 | [all-cause-mortality.yml](health-outcome/all-cause-mortality.yml) | health-outcome | All-cause mortality | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
