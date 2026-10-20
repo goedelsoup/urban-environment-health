@@ -26,10 +26,17 @@ description: |
   The online tool has labelled itself v5.3.0 since at least 4 October 2024, after v5.2.0 to at
   least July 2024, and still did on 20 October 2026. [verified] Source:
   [HEAT tool versions](../../catalog/who-heat-online-tool-versions.md).
-  So the running tool has been one minor version ahead of every methods text for two years,
-  and those texts describe 5.2. [inference]
-  [open] What v5.3 changed is not held: no release note or methods text for it was found, and
-  the defaults inside the running app were not inspected.
+  The tool's own news page dates 5.3 to July 2024. It lists two changes: a Spanish
+  translation, partly machine-generated, and diagrams in the Results section. It names no
+  change to methods or parameters. Its physical-activity pages give the walking module as
+  above: RR 0.89 at 168 minutes a week and 5.3 km/hour, ages 20–74, the 30% cap at 460
+  minutes, and the five-year build-up. They print the formula with the reduction scaled,
+  (1 − RR) × (local / reference volume). [verified] Source:
+  [HEAT news and method pages](../../catalog/who-heat-online-tool-news-and-method-pages.md).
+  So the version gap between tool and methods text is one of interface, not of the walking
+  method, as far as the tool documents itself. [inference]
+  [open] The values the calculator applies when it runs were not observed, only the pages
+  that describe them.
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -59,6 +66,8 @@ links:
   - target: ../../catalog/who-europe-2026-heat-methods-german.md
     relationship: cites
   - target: ../../catalog/who-heat-online-tool-versions.md
+    relationship: cites
+  - target: ../../catalog/who-heat-online-tool-news-and-method-pages.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
