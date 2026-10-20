@@ -86,10 +86,22 @@ description: |
   That share is about 20 to 60 times Panko's polymer-marker shares (0.10–0.68%). The chemical
   factor may carry mass that is not tyre wear, the polymer-to-particle conversion may run low,
   or the PRD may differ that much; the two methods have not been run side by side. [inference]
+  The chemical markers' ratio to tyre mass has been followed from tread to air, though not in
+  PM2.5. Across 11 used tyres 6PPD ran from about 100 to 9,800 ng/mg. On a road-driven tyre it
+  fell from 2,749 ng/mg in the tread to 167–282 in the emitted particles, and DPG from 43 to
+  14–24. The quinone 6PPDq was 1% of 6PPD plus 6PPDq in reference tyre material, 26% in road
+  emissions and about 50% in ambient ultrafine particles. [verified] Source:
+  [Eckenberger et al. 2026](../../catalog/eckenberger-2026-tyre-marker-variability-air.md).
+  So these markers carry no fixed ratio to tyre mass: it differs about a hundredfold between
+  tyres and shifts tenfold in abrasion and again in air. The PRD tyre factor rests on 6PPDq and
+  DPG as well as BTSA, which was not measured here, and assumes a steady profile that this does
+  not support. That makes the 13% the less secure figure, though the polymer method's
+  conversion to mass is not tested here. [inference]
   [open] Wear PM2.5 mass measured where people live and separated from resuspension is not
   held anywhere. Outside Sweden, annual population-weighted values are held only from
   California's inventory model, which names no resuspension. Measured tyre-wear shares of urban
-  PM2.5 disagree by more than an order of magnitude between polymer and chemical markers.
+  PM2.5 disagree by more than an order of magnitude between polymer and chemical markers, and
+  no study in hand has run both on the same PM2.5 samples.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -155,6 +167,8 @@ links:
   - target: ../../catalog/koolik-2024-california-on-road-pm25-exposure.md
     relationship: cites
   - target: ../../catalog/tian-2024-prd-tyre-wear-pm25-markers.md
+    relationship: cites
+  - target: ../../catalog/eckenberger-2026-tyre-marker-variability-air.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
