@@ -38,7 +38,7 @@ Sorted by: kind, then alphabetically.
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 10v / 11i / 3o | 0v / 5i / 0o | 148 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 10 | 8v / 8i / 1o | 0v / 3i / 0o | 91 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
-| [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 8 | 11v / 3i / 2o | 1v / 3i / 0o | 67 |
+| [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 8 | 13v / 5i / 1o | 1v / 3i / 0o | 79 |
 | [pyko-2023-road-noise-ihd.yml](finding/pyko-2023-road-noise-ihd.yml) | finding | NordSOUND 2023 — road traffic noise and incident ischaemic heart disease, nine cohorts | 6 | 6v / 2i / 0o | 1v / 3i / 0o | 52 |
 | [eu-aaq-2024-pm25-annual-limit.yml](guideline/eu-aaq-2024-pm25-annual-limit.yml) | guideline | EU AAQ Directive 2024 — PM2.5 annual limit value | 5 | 5v / 1i / 1o | 0v / 1i / 0o | 49 |
 | [who-aqg-2021-pm25-annual.yml](guideline/who-aqg-2021-pm25-annual.yml) | guideline | WHO AQG 2021 — PM2.5 annual guideline level | 4 | 4v / 1i / 0o | 1v / 1i / 0o | 36 |
