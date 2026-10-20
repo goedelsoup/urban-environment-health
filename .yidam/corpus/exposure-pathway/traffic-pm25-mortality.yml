@@ -47,9 +47,19 @@ description: |
   Source: [Panko et al. 2019](../../catalog/panko-2019-tyre-wear-pm25-urban.md).
   At 8% per 10 µg/m³, 0.034 µg/m³ raises relative risk by about 0.03%. It counts tyre wear
   alone, a twentieth of Stockholm's modelled wear PM2.5, which adds brake and studded-tyre road
-  wear. [inference] [open] Measured brake and road-wear PM2.5 where people live, an annual mean
-  of any wear component outside Sweden, and any population-weighted value outside Sweden or
-  after 2011 are not held.
+  wear. [inference] In Switzerland a year of filters (June 2018–May 2019) put the urban
+  increment of non-exhaust PM2.5, resuspension included, at 0.4 µg/m³ at Zürich's urban
+  background site over a rural site (0.7 as a compositional upper bound), against 1.2 for
+  traffic combustion, and at 1.2 more at a Bern street canyon. Brake-wear metals (antimony, barium,
+  copper, iron) were the most enhanced, over twice rural levels in the urban background.
+  [verified] Source:
+  [Grange et al. 2021](../../catalog/grange-2021-swiss-non-exhaust-pm-increments.md).
+  At 8% per 10 µg/m³, 0.4 µg/m³ raises relative risk by about 0.3%, within the range of the
+  southern European sites. It is an increment over a rural site, not the whole urban value,
+  from receptor modelling the authors call uncertain. [inference] [open] Measured brake and
+  road-wear PM2.5 where people live, an annual mean of any wear component outside Sweden
+  separated from resuspension, and any population-weighted value outside Sweden or after 2011
+  are not held.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -107,6 +117,8 @@ links:
   - target: ../../catalog/panko-2019-tyre-wear-pm25-urban.md
     relationship: cites
   - target: ../../catalog/stockfelt-2026-swedish-source-specific-pm-mortality.md
+    relationship: cites
+  - target: ../../catalog/grange-2021-swiss-non-exhaust-pm-increments.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
