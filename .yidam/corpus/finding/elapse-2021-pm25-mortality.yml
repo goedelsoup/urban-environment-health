@@ -32,9 +32,19 @@ description: |
   So the largest cohort does not make the slope. On baseline-year exposure ELAPSE comes close
   to the harmonized 1.042 and to Chen & Hoek's 1.08 per 10 (about 1.04 per 5), so most of the
   gap goes with which year's exposure is assigned. [inference]
-  [open] Which exposure timing is right is not settled: the baseline-year and 5-year-strata
-  analyses give the smaller slope and the 1-year-strata analysis does not, and no per-cohort
-  estimates are held.
+  Starting follow-up later, so that the 2010 exposure sits nearer the years followed, lowers
+  the HR step by step: 1.120 from 2000, 1.084 from 2005 and 1.058 (1.025–1.093) from 2008.
+  A third of all deaths fell in 2010–2017. Within single cohorts the report finds most PM2.5
+  associations positive, and gives them only as a forest plot. [verified] Source:
+  [Brunekreef et al. 2021](../../catalog/brunekreef-2021-hei-elapse-report.md), Appendix 2
+  Table P13 and Figure P24. Read by eye from that plot, KORA (near 0.8, interval spanning 1)
+  is the one cohort below 1, and HNR (near 1.5) has the widest interval. [inference]
+  The 2008 start, closest to contemporaneous exposure, lands with the baseline-year and
+  5-year-strata analyses rather than the 1-year strata. A later start also leaves an older,
+  surviving population, though, so it does not isolate timing. [inference]
+  [open] Which exposure timing is right is not settled: the baseline-year, 5-year-strata and
+  delayed-start analyses give the smaller slope and the 1-year-strata analysis does not.
+  Per-cohort estimates are held only as readings from a figure, not as reported numbers.
   It supports the exposure-to-outcome segment of the traffic pathway, not the share of PM2.5
   attributed to traffic, since it measured mass from all sources. [inference] It measures the
   annual PM2.5 exposure, because its exposure assessment assigned that dose to every
@@ -70,6 +80,8 @@ links:
     claim_tag: inference
     source: strak-2021-elapse-pm25-mortality
   - target: ../../catalog/strak-2021-elapse-pm25-mortality.md
+    relationship: cites
+  - target: ../../catalog/brunekreef-2021-hei-elapse-report.md
     relationship: cites
   - target: ../../catalog/who-2021-global-air-quality-guidelines.md
     relationship: cites
