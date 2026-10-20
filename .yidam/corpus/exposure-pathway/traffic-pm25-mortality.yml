@@ -76,9 +76,20 @@ description: |
   At 8% per 10 µg/m³, 0.12 µg/m³ raises relative risk by about 0.1%. The value is above
   Panko's tyre-only readings and within the Swedish modelled range of 0.07–0.73, whose wear
   includes studded-tyre road wear. Both models are inventory-driven, not measured.
-  [inference] [open] Wear PM2.5 mass measured where people live and separated from
-  resuspension is not held anywhere. Outside Sweden, annual population-weighted values are
-  held only from California's inventory model, which names no resuspension.
+  [inference] One measurement separates tyre wear from resuspension at urban sites and gives a
+  far larger share. In nine Pearl River Delta cities, 8 days each in 2018, a PMF using three
+  tyre chemicals (BTSA, DPG, 6PPD-Q) as markers put the tyre factor at 13 ± 7% of PM2.5, from
+  6% in Zhaoqing to 25% in Guangzhou, beside a soil and road-dust factor of 11–17%. No mass is
+  given, brake wear is not resolved, and the authors' own data tie the markers to tyre
+  production, textiles and SO2 as well as to traffic. [verified] Source:
+  [Tian et al. 2024](../../catalog/tian-2024-prd-tyre-wear-pm25-markers.md).
+  That share is about 20 to 60 times Panko's polymer-marker shares (0.10–0.68%). The chemical
+  factor may carry mass that is not tyre wear, the polymer-to-particle conversion may run low,
+  or the PRD may differ that much; the two methods have not been run side by side. [inference]
+  [open] Wear PM2.5 mass measured where people live and separated from resuspension is not
+  held anywhere. Outside Sweden, annual population-weighted values are held only from
+  California's inventory model, which names no resuspension. Measured tyre-wear shares of urban
+  PM2.5 disagree by more than an order of magnitude between polymer and chemical markers.
   The dose-response is estimated for PM2.5 mass from all sources. Applying it to the traffic
   increment assumes traffic particles are as harmful per microgram as the mix. In the ELAPSE
   cohorts traffic-source PM2.5, exhaust and brake-wear tracers together, carried the same
@@ -142,6 +153,8 @@ links:
   - target: ../../catalog/celo-2021-toronto-vancouver-near-road-pmf.md
     relationship: cites
   - target: ../../catalog/koolik-2024-california-on-road-pm25-exposure.md
+    relationship: cites
+  - target: ../../catalog/tian-2024-prd-tyre-wear-pm25-markers.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
