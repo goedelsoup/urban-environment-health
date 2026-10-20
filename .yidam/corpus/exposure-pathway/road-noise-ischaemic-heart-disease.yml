@@ -53,6 +53,17 @@ description: |
   So one night of road noise at an indoor LAeq near 44 dB impairs endothelial function in
   young adults without a morning stress-hormone signal. That is a vascular step, shown
   acutely, and the chain as written names only stress and sleep. [inference]
+  Whether a vascular change persists at the levels people live with has been tested once,
+  in a cross-sectional study. In 2,775 Swiss adults aged 49–81, brachial-ankle pulse wave velocity, a measure
+  of arterial stiffness, did not rise with façade road Lden: 0.16% (−0.53 to 0.85) per 10.6
+  dB, with other noise sources, NO2 and mean arterial pressure adjusted. It leaned positive in
+  urban areas, 0.72% (−0.14 to 1.58), and negative in rural ones (interaction p=0.031). The
+  top quartile of night noise events from all sources went with 2.64% (1.05–4.22), and
+  railway Lden with 0.87% (0.31–1.43) per 8.1 dB. [verified] Source:
+  [Foraster et al. 2017](../../catalog/foraster-2017-sapaldia-noise-arterial-stiffness.md).
+  So long-term road noise level is not shown to stiffen arteries; the count of night events
+  may matter more than the average, but those events are not split by source, and with one
+  measurement the order of noise and stiffness is assumed. [inference]
   The one adult cohort to follow a self-rated version of either step forward measured no noise
   level: in 15,010 Mainz adults, road-traffic annoyance "in your sleep" went with prevalent CVD,
   OR 1.15 (1.09–1.22) per point of a 1–5 scale, but not with incident CVD among the CVD-free,
@@ -139,6 +150,8 @@ links:
   - target: ../../catalog/bloemsma-2021-piama-traffic-noise-saliva-cortisol.md
     relationship: cites
   - target: ../../catalog/hahad-2026-night-road-noise-endothelial-crossover.md
+    relationship: cites
+  - target: ../../catalog/foraster-2017-sapaldia-noise-arterial-stiffness.md
     relationship: cites
   - target: ../../catalog/hahad-2024-gutenberg-noise-annoyance-cvd.md
     relationship: cites
