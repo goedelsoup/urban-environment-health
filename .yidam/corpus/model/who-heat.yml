@@ -43,8 +43,17 @@ description: |
   two-case run, as the 2024 methods say; values are discounted at 5% from the first year.
   [verified] Source:
   [HEAT calculator runs](../../catalog/who-heat-calculator-walking-runs-2026.md).
-  [open] Whether the calculator follows its pages for cycling, e-biking and the
-  air-pollution-adjusted RR; only the walking physical-activity path was run.
+  Run the same way for cycling, it applies RR 0.903 at 100 minutes a week, linear, and caps
+  the reduction at 45% between 450 and 465 minutes a week, above the 447 its pages give. For
+  e-biking it applies 0.903 at 124 minutes a week, with a default age band of 20–64 where the
+  pages say 20–74. With the air-pollution module on it uses walking 0.883 and cycling 0.899,
+  RR 1.08 for PM2.5 and, for Germany, 11.7 µg/m³ from the WHO Global Health Observatory; at
+  24 minutes of walking a day, pollution costs 2.5 of the 117 deaths a year that activity
+  prevents. Entries above about an hour a day of cycling or e-biking do not get past the data
+  page. [verified] Source:
+  [HEAT cycling, e-bike and air-pollution runs](../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md).
+  [open] Where the e-bike cap binds, which no accepted entry reached, and how the tool turns
+  concentration and volume into the air-pollution harm.
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -78,6 +87,8 @@ links:
   - target: ../../catalog/who-heat-online-tool-news-and-method-pages.md
     relationship: cites
   - target: ../../catalog/who-heat-calculator-walking-runs-2026.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

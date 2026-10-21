@@ -4,6 +4,10 @@ description: |
   The relative risk of all-cause mortality for regular walking at the reference volume in [WHO
   HEAT](../model/who-heat.yml): 0.89, CI 0.83–0.96, taken from Kelly et al. 2014. [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9.2 and Table 1, p. 30.
+  The online calculator, run 2026-10-21, applies 0.886, the unrounded value [verified]
+  (source: [HEAT walking runs](../../catalog/who-heat-calculator-walking-runs-2026.md)), and 0.883
+  when the air-pollution module is on [verified] (source:
+  [HEAT cycling, e-bike and air-pollution runs](../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md)).
 properties:
   symbol: RR_walking
   value: 0.89
@@ -15,6 +19,10 @@ links:
   - target: ../model/who-heat.yml
     relationship: parameter-of
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-walking-runs-2026.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
