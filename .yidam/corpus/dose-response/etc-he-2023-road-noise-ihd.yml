@@ -32,6 +32,9 @@ description: |
   This replaces the WHO 2018 estimate as the current one: it includes it, adds four cohorts
   with more than 3 million people at better-resolved exposures, and comes from the evidence
   process the EEA burden method draws on. [inference]
+  A UKHSA pool by WHO's methods, over 22 studies to 2023, gives 1.02 (1.01–1.04) for heart
+  disease incidence, with the same Danish cohort at 1.05. [verified] It is held beside this
+  one, not over it, in [the UKHSA estimate](ukhsa-2025-road-noise-heart-disease.yml).
 properties:
   functional_form: log-linear
   relative_risk: 1.041
@@ -58,6 +61,8 @@ links:
   - target: ../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md
     relationship: cites
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
+  - target: ../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

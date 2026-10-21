@@ -33,6 +33,19 @@ description: |
   cohorts with better low-level exposure, and 4.1% is the better central value over the range
   those cohorts span. Whether it holds as a line from 45 dB or above a threshold near 55 dB,
   the Danish cohort and the Nordic pool disagree. [inference]
+  A second update of the WHO review, by UKHSA with WHO's own methods and studies to December
+  2023, pools 22 road studies of incident heart disease, 21 of them IHD or myocardial
+  infarction, at 1.02 (1.01–1.04) per 10 dB from a starting point of 42 dB, I² 74%. It
+  includes the Danish nationwide cohort at 1.05, and it counts two Danish cohorts twice, each
+  as its own row and inside the Nordic pool. [verified] Source:
+  [Minkin et al. 2025](../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md).
+  Re-pooled without the duplicated cohorts it stays at 2.1%, and without the Danish
+  nationwide row it is 1.8%. [inference] So the two pools agree on the Danish cohort and
+  differ in what surrounds it: Umbrella+ sets it beside four large recent rows, UKHSA beside
+  twenty mostly older or smaller studies near 1. The gap between 4.1% and 2% comes from study
+  selection and weighting, not from the Danish cohort or the overlap. [inference] Which
+  central value is right is [open]; this node keeps 4.1% as the estimate the European burden
+  method draws on, and holds UKHSA's as a competing one.
   One national cohort has asked whether the timing of night noise, not only its level, adds
   risk. In 4.1 million Swiss adults followed 2001–2015, with 109,570 IHD deaths, façade road
   Lden went with IHD mortality at HR 1.034 (1.027–1.042) per 10 dB, with rail and aircraft
@@ -204,6 +217,9 @@ links:
   - target: ../dose-response/etc-he-2023-road-noise-ihd.yml
     relationship: quantified-by
     claim_tag: inference
+  - target: ../dose-response/ukhsa-2025-road-noise-heart-disease.yml
+    relationship: quantified-by
+    claim_tag: inference
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
@@ -235,6 +251,8 @@ links:
   - target: ../../catalog/abohashem-2025-noise-ses-amygdala-mace.md
     relationship: cites
   - target: ../../catalog/munzel-2025-transport-noise-cvd-review.md
+    relationship: cites
+  - target: ../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
