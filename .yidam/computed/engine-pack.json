@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "09f7fece35c0456dc6ccb78098c8e1618d7db06e",
+  "corpus_commit": "e2c538b9c35b4ec16e01a58d9fbd005906eaec5d",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -443,6 +443,19 @@
               }
             },
             {
+              "name": "s_b_v_40_to_95_slope",
+              "symbol": "S_B(V), slope",
+              "value": -0.027,
+              "unit": "1/(km/h)",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-slope-tier-2.yml",
+                "span": "value: -0.0270",
+                "tier_span": "it is per km/h.\n  [inference]",
+                "note": "The node writes unstated; it is 1/(km/h) because the node states \"it is per km/h\" under [inference]."
+              }
+            },
+            {
               "name": "s_b_v_above_95",
               "symbol": "S_B(V)",
               "value": 0.185,
@@ -479,6 +492,19 @@
               }
             },
             {
+              "name": "s_t_v_40_to_90_slope",
+              "symbol": "S_T(V), slope",
+              "value": -0.00974,
+              "unit": "1/(km/h)",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml",
+                "span": "value: -0.00974",
+                "tier_span": "it is per km/h.\n  [inference]",
+                "note": "The node writes unstated; it is 1/(km/h) because the node states \"it is per km/h\" under [inference]."
+              }
+            },
+            {
               "name": "s_t_v_above_90",
               "symbol": "S_T(V)",
               "value": 0.902,
@@ -502,7 +528,8 @@
                 "tier_span": "1.39. [verified]"
               }
             }
-          ]
+          ],
+          "context": "V is the mean trip speed, not the constant travelling speed, and the corrections, measured on passenger cars, are to be used for all vehicle categories. [verified]"
         }
       ]
     }

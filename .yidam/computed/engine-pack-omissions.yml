@@ -1,11 +1,11 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 09f7fece35c0456dc6ccb78098c8e1618d7db06e
+input_commit: e2c538b9c35b4ec16e01a58d9fbd005906eaec5d
 exported:
   models: 2
   source_terms: 3
   parameter_sets: 6
-  parameters: 32
+  parameters: 34
   scenarios: 1
   fixtures: 1
   effects: 4
@@ -22,7 +22,7 @@ source_terms:
   - source_term: source-term/road-vehicle-non-exhaust-pm25.yml
     sets: [tier-1, tier-2]
 omitted_parameter_reasons:
-  "unit 'unstated': the cited source states no unit for it": 18
+  "unit 'unstated': the cited source states no unit for it": 16
 omitted_models: []
 omitted_source_terms: []
 omitted_parameters:
@@ -57,8 +57,4 @@ omitted_parameters:
   - node: parameter/cnossos-rolling-noise-b-r-63hz.yml
     reason: "unit 'unstated': the cited source states no unit for it"
   - node: parameter/cnossos-rolling-noise-b-r-8000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-slope-tier-2.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml
     reason: "unit 'unstated': the cited source states no unit for it"
