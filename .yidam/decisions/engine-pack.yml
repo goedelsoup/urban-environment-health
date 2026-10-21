@@ -98,12 +98,12 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  Against 1dcd837 the run exports 2 models, 3 source terms, 6 parameter sets, 27 parameters,
-  4 effects, 1 scenario and 1 fixture. Omitted: 17 parameters, 0 models, 0 source terms.
+  At 35b9bd0 the run exports 2 models, 3 source terms, 6 parameter sets, 28 parameters,
+  4 effects, 1 scenario and 1 fixture. Omitted: 16 parameters, 0 models, 0 source terms.
     - unit 'unstated': the cited source states no unit for it: 16 (CNOSSOS-EU A_R and B_R,
       eight octave bands each; Table F-1 gives none, and dB is only read from eq. 2.2.4)
-    - unit 'g/km' with no per-vehicle statement on the node: 1 (EMEP/EEA road-wear EF_R,
-      whose basis the node holds [open])
+  EMEP/EEA road-wear EF_R, omitted against 1dcd837 while its node held the basis [open], goes
+  out as [inference] in g/(veh*km).
   Against 097b804 it exported 26 parameters, the aged asphalt reflectance (15–20%) omitted as
   an observed range with no distribution stated. The first run, against the traffic enum,
   exported 2 models, 2 sets and 4 parameters, and omitted 33 source-term parameters and 7 for
