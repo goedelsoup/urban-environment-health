@@ -51,7 +51,7 @@ Sorted by: kind, then alphabetically.
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 3v / 3i / 0o | 0v / 3i / 0o | 45 |
-| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 9 | 10v / 1i / 1o | 2v / 1i / 0o | 73 |
+| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 10 | 11v / 1i / 1o | 2v / 1i / 0o | 83 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
 | [asphalt-pavement-albedo-solar-reflectance-seven-years.yml](parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml) | parameter | Conventional asphalt solar reflectance after seven years | 3 | 1v / 0i / 0o | — | 21 |
@@ -96,8 +96,8 @@ Sorted by: kind, then alphabetically.
 | [who-heat-age-lower-walking.yml](parameter/who-heat-age-lower-walking.yml) | parameter | WHO HEAT walking age band, lower bound | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-age-upper-walking.yml](parameter/who-heat-age-upper-walking.yml) | parameter | WHO HEAT walking age band, upper bound | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-benefit-cap-walking.yml](parameter/who-heat-benefit-cap-walking.yml) | parameter | WHO HEAT walking benefit cap | 3 | 2v / 0i / 0o | — | 21 |
-| [who-heat-build-up-years.yml](parameter/who-heat-build-up-years.yml) | parameter | WHO HEAT build-up time to full effect | 3 | 1v / 0i / 0o | — | 20 |
-| [who-heat-cap-volume-walking.yml](parameter/who-heat-cap-volume-walking.yml) | parameter | WHO HEAT walking volume at the cap | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-build-up-years.yml](parameter/who-heat-build-up-years.yml) | parameter | WHO HEAT build-up time to full effect | 4 | 2v / 0i / 0o | — | 27 |
+| [who-heat-cap-volume-walking.yml](parameter/who-heat-cap-volume-walking.yml) | parameter | WHO HEAT walking volume at the cap | 4 | 2v / 1i / 0o | — | 28 |
 | [who-heat-reference-volume-walking.yml](parameter/who-heat-reference-volume-walking.yml) | parameter | WHO HEAT walking reference volume | 3 | 1v / 0i / 0o | — | 21 |
 | [who-heat-rr-cycling.yml](parameter/who-heat-rr-cycling.yml) | parameter | WHO HEAT cycling relative risk | 3 | 1v / 0i / 0o | — | 20 |
 | [who-heat-rr-walking.yml](parameter/who-heat-rr-walking.yml) | parameter | WHO HEAT walking relative risk | 3 | 1v / 0i / 0o | — | 20 |

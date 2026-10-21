@@ -4,6 +4,11 @@ description: |
   The time [WHO HEAT](../model/who-heat.yml) takes for physical-activity benefits to reach full
   effect: five years, an increment of 20% a year, by expert consensus. [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9, p. 29.
+  It applies to a two-case assessment only. A single-case assessment is taken as a steady state
+  and applies no build-up; the running calculator shows 0 years for one case and 5 for two,
+  and its two-case result is the full annual effect times 0.2, 0.4, 0.6, 0.8, then 1.
+  [verified] Source:
+  [HEAT calculator runs](../../catalog/who-heat-calculator-walking-runs-2026.md).
 properties:
   symbol: build_up_years
   value: 5
@@ -15,6 +20,8 @@ links:
   - target: ../model/who-heat.yml
     relationship: parameter-of
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-walking-runs-2026.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
