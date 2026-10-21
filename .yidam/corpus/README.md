@@ -22,7 +22,7 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [attributable-deaths.yml](burden-measure/attributable-deaths.yml) | burden-measure | Attributable deaths | 3 | 0v / 2i / 0o | 0v / 2i / 0o | 23 |
-| [declared-heatwave-episode.yml](context/declared-heatwave-episode.yml) | context | Declared heatwave episode | 10 | 11v / 10i / 1o | 0v / 1i / 0o | 123 |
+| [declared-heatwave-episode.yml](context/declared-heatwave-episode.yml) | context | Declared heatwave episode | 11 | 12v / 11i / 1o | 0v / 1i / 0o | 133 |
 | [chen-hoek-2020-pm25-natural-mortality.yml](dose-response/chen-hoek-2020-pm25-natural-mortality.yml) | dose-response | Chen & Hoek 2020 — long-term PM2.5 and natural-cause mortality | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 45 |
 | [etc-he-2023-road-noise-ihd.yml](dose-response/etc-he-2023-road-noise-ihd.yml) | dose-response | Umbrella+ 2023 — road traffic noise and ischaemic heart disease incidence | 7 | 5v / 4i / 0o | 0v / 3i / 0o | 68 |
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 8 | 8v / 4i / 1o | 1v / 1i / 0o | 68 |
