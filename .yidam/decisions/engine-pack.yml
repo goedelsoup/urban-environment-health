@@ -58,8 +58,15 @@ decision: |
       unit is no surer than the statement. Elsewhere it is omitted as having no per-vehicle
       statement. Until 2026-10-21 the generator read only the node's own tag here, so EF_R,
       verified with an [inference] per-vehicle statement, stayed omitted.
-    - Omitted with a named reason: unit `unstated` (the cited source states no unit). An
-      observed range is no longer omitted: it goes out as `observed-range`, never as uniform.
+    - `unstated` is 1/(km/h) (city-engine 49565d1) only where the node states "it is per km/h"
+      under a [verified] or [inference] tag, by the same rule as `g/km`: the source note quotes
+      the statement with its tag, and the parameter goes out at that tag. The node keeps
+      `unit: unstated`, since its source prints none; the pack's reading is the node's own
+      inference, not a unit written to fit the schema. The EMEP/EEA tyre and brake slopes go out
+      this way, at [inference]. Asked by city-engine 2026-10-21, whose vehicles run free near
+      72 km/h, inside both bands.
+    - Omitted with a named reason: unit `unstated` (the cited source states no unit) with no
+      per-km/h statement. An observed range is no longer omitted: it goes out as `observed-range`, never as uniform.
     - Source span: the parameter's own `value:` line, governed by the first description line
       carrying its tag within 600 bytes, cut through the tag.
     - Set: `parameter_set`, slugged; with none, the cited catalog stem cut after the year
@@ -73,6 +80,12 @@ decision: |
       curated in the script (the node holds its formulation in prose), its emitted_quantity
       and activity_unit as the node writes them, and input_from as the node writes it, with
       the whitespace collapsed, unless the node holds it [open] (asphalt-pavement-albedo).
+    - A parameter set's optional `context` carries the conditions it holds under, curated in
+      the script as the source term's own sentence through its tag, whitespace collapsed; the
+      check refuses the pack unless the text is in the node and ends in [verified] or
+      [inference]. EMEP/EEA Tier 2 carries "V is the mean trip speed, not the constant
+      travelling speed …", so an engine does not apply the speed corrections to an
+      instantaneous or free-flow speed.
     - Fidelity by model_family: health-impact-assessment → macro. Both models multiply a
       relative risk, a baseline rate and a population over a city and a year: an analytical
       citywide calculation, with no network loading (meso) and no agents (micro).

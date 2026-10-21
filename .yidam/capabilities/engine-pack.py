@@ -60,9 +60,15 @@ UNITS = {
     "minutes/week": "min/week",
 }
 
-# `g/km` is g/(veh*km) only where the node says the figure is per vehicle; the node must hold
-# this text, governed by a [verified] or [inference] tag, or the parameter is omitted.
-PER_VEHICLE = ("g/km", "g/(veh*km)", "It is per vehicle-kilometre")
+# A unit the node writes that names no engine unit by itself, and the statement that makes it
+# one: `g/km` is g/(veh*km) only where the node says the figure is per vehicle, and `unstated`
+# is 1/(km/h) (city-engine 49565d1) only where the node says the coefficient is per km/h. The
+# node must hold the text, governed by a [verified] or [inference] tag, or the parameter is
+# omitted.
+STATED_UNITS = {
+    "g/km": ("g/(veh*km)", "It is per vehicle-kilometre"),
+    "unstated": ("1/(km/h)", "it is per km/h"),
+}
 
 # Units that are omitted for a reason more specific than having no engine unit.
 UNIT_REASONS = {
@@ -118,6 +124,16 @@ FORMULATIONS = {
         "source-term/asphalt-pavement-albedo.yml",
         "The share of incoming shortwave radiation an asphalt road surface reflects.",
         "asphalt and concrete pavements reflect 5 to 40 percent. [verified]"),
+}
+
+
+# A parameter set's context: the conditions the set holds under, in the source term's own words
+# through the tag that governs them, whitespace collapsed. Keyed by (source term, set id); the
+# check holds each to the node. EMEP/EEA's speed corrections take the mean trip speed.
+CONTEXTS = {
+    ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-2"): (
+        "V is the mean trip speed, not the constant travelling speed, and the corrections, "
+        "measured on passenger cars, are to be used for all vehicle categories. [verified]"),
 }
 
 
@@ -380,14 +396,15 @@ def parameter(path, node):
     text = body(path)
     raw_unit = props.get("unit")
     unit = UNITS.get(raw_unit)
-    per_vehicle, unit_tier = None, tier
-    if raw_unit == PER_VEHICLE[0]:
+    stated, unit_tier = None, tier
+    if raw_unit in STATED_UNITS:
         # The statement may carry either tag (decisions/engine-pack.yml). An [inference] one
         # makes the exported parameter [inference], whatever the node's standing.
+        engine_unit, phrase = STATED_UNITS[raw_unit]
         for t in dict.fromkeys((tier, "inference")):
-            statement = src(path, PER_VEHICLE[2], following_tag(text, t, PER_VEHICLE[2]))
+            statement = src(path, phrase, following_tag(text, t, phrase))
             if span_problem(statement, t) is None:
-                unit, per_vehicle, unit_tier = PER_VEHICLE[1], statement, t
+                unit, stated, unit_tier = engine_unit, statement, t
                 break
     if unit is None:
         return None, UNIT_REASONS.get(raw_unit, f"unit {raw_unit!r} has no engine unit")
@@ -432,11 +449,11 @@ def parameter(path, node):
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
     if unit_tier != tier:
-        governing = per_vehicle["tier_span"]
+        governing = stated["tier_span"]
     note = None
-    if per_vehicle is not None:
+    if stated is not None:
         note = (f"The node writes {raw_unit}; it is {unit} because the node states "
-                f"\"{per_vehicle['span']}\" under [{unit_tier}].")
+                f"\"{stated['span']}\" under [{unit_tier}].")
     entry.update({"unit": unit, "tier": unit_tier, "source": src(path, span, governing, note)})
     if dist == "swept":
         range_span = value_span(text, ["lower", "upper"])
@@ -566,6 +583,9 @@ def source_terms(graph, sets, omitted):
             entry["input_from"] = held
         entry["formulation"] = FORMULATIONS[term]
         entry["parameter_sets"] = sets[term]
+        for s in entry["parameter_sets"]:
+            if (term, s["id"]) in CONTEXTS:
+                s["context"] = CONTEXTS[(term, s["id"])]
         out.append(entry)
     return out
 
@@ -609,6 +629,15 @@ def check(pack, graph):
                 r = p.get("valid_range")
                 if r and "value" in p and not r["min"] <= p["value"] <= r["max"]:
                     problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
+        for s in m["parameter_sets"]:
+            c = s.get("context")
+            if c is None:
+                continue
+            flat = " ".join(body(m["node"]).decode().split())
+            if "[open]" in c or not re.search(r"\[(verified|inference)\]$", c):
+                problems.append(f"{m['node']}#{s['id']}: context does not end in [verified] or [inference]")
+            elif c not in flat:
+                problems.append(f"{m['node']}#{s['id']}: context not in the node: {c!r}")
         ids = [s["id"] for s in m["parameter_sets"]]
         problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
     return problems
