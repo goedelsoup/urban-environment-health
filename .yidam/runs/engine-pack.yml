@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: be63e83a65bbc062dddda762a84612599cb2e72b4adbba3584419c6ac6797295
+input_state: 23ed8f0f96e6b8d2d98cfb0bb80bf86d23376dd2751947c6fa06059da1341c8c
 input:
-  commit: e2c538b9c35b4ec16e01a58d9fbd005906eaec5d
+  commit: a4a940becc2654d33fc036aa5a6556d789ea114f
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -28,7 +28,7 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 12e9d2c0f03ef22079710f2f3313092174f281689af1819854d4100e794cf02b
+    sha256: 923b7fa8f0830ca49c0b24757075824814d601eca05047752d6c0e2bb582d854
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
     sha256: 4119176cf346136b6ed4592c62d34fd25e8996b469293732acc4c4a32ac2177e
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
@@ -179,6 +179,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 867146490e00cbb12dd99834e8d0e2128ccc96e6c253ba95157956b30dbd787c
+  sha256: afc92de128b85ddf32c06cc2c8cbff23d83a7f9f770093b096c9a54d293686f1
 - path: .yidam/computed/engine-pack.json
-  sha256: fb3cfb7c6c8cc2c9adea26d6fce289e522c77d70b12e529bcd916f2476ba1998
+  sha256: f16a10fecf265ebfd95c3772cf8bdfd4ee14d4aca4db6085a8aa279a845eac1f
