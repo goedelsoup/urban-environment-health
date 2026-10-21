@@ -10,16 +10,24 @@ description: |
   Heart disease there is IHD, atrial fibrillation and heart failure, one estimate per cohort
   in the order IHD > MI > HF > AF. Of the 22 road rows eight are IHD, thirteen myocardial
   infarction and one heart failure; IHD-only and MI-only pools both give 1.02. [verified]
+  The IHD-only pool is eight rows, 1.02 (0.99–1.04), I² 89%, prediction interval 0.95–1.08;
+  the Danish nationwide cohort (1.05, 11.7%), an Italian cohort and a London small-area study
+  (both 1.00, about 11% each) carry the three largest weights in it. [verified]
   Read as an IHD incidence estimate it is close to one, not exactly one. [inference]
   The starting point, 42 dB Lden, is the weighted average of the studies' lowest modelled
   levels, not a fitted threshold; the paper did not test the shape and states no upper bound.
   [verified]
-  It includes the Danish nationwide cohort at 1.05 (1.04–1.06), and it counts the Diet,
-  Cancer and Health cohort and the Danish Nurse Cohort twice: each is a row of its own and
-  also one of the nine cohorts in the Nordic pool, which is a third row. [verified] Re-pooling
-  the 22 published rows by REML reproduces 1.022 (1.007–1.038); leaving out the two
-  duplicated cohorts gives 1.021 (1.006–1.036), and leaving out the Danish nationwide row
-  1.018 (1.003–1.032). [inference]
+  It includes the Danish nationwide cohort at 1.05 (1.04–1.06), and it counts cohorts of the
+  Nordic pool twice: the Diet, Cancer and Health cohort, the Danish Nurse Cohort and the
+  Gothenburg Primary Prevention Study are each a row of their own and also among the pool's
+  nine cohorts, a further row. The review's duplication table has no row for the Nordic pool
+  or for any Swedish cohort. [verified] A Stockholm County cohort row (Pyko 2019) is likely a
+  fourth, as the pool holds four Stockholm County cohorts. [inference]
+  Re-pooling the 22 published rows by REML reproduces 1.022 (1.007–1.038). Leaving out the
+  four doubled cohorts gives 1.022 (1.007–1.036), and leaving out the Danish nationwide row
+  1.018 (1.003–1.032). The eight IHD-only rows re-pool to 1.017 (0.996–1.039): 1.018 without
+  the two Swedish rows, 1.028 (1.001–1.057) without the two rows at 1.00, and 1.006 without
+  the Danish nationwide row. [inference]
   The form is held as log-linear, as for the WHO and Umbrella+ estimates; the paper pools
   ratios per 10 dB without naming one. [inference]
   This does not supersede the Umbrella+ estimate of 1.041. It is a competing pool of the same

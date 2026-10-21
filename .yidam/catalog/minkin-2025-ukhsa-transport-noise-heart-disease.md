@@ -1,6 +1,6 @@
 ---
 name: "Minkin et al. 2025 — Revisiting the association between transportation noise and heart disease reported in the WHO Environmental Noise Guidelines for the European Region: a systematic review and meta-analysis"
-description: "UKHSA's update of the WHO 2018 noise and heart-disease review, by WHO's own methods, with studies to December 2023: 53 studies, 41 meta-analysed, one estimate per cohort by IHD > MI > HF > AF. Road traffic noise and heart-disease incidence: RR 1.02 (1.01–1.04) per 10 dB Lden over 22 studies, I² 74%, starting point 42 dB Lden, GRADE moderate; IHD-only 1.02 (0.99–1.04), MI-only 1.02 (1.01–1.04). Mortality 1.03 (1.01–1.05). The Danish nationwide cohort enters at 1.05 (1.04–1.06). Peer-reviewed; supplements not read."
+description: "UKHSA's update of the WHO 2018 noise and heart-disease review, by WHO's own methods, with studies to December 2023: 53 studies, 41 meta-analysed, one estimate per cohort by IHD > MI > HF > AF. Road traffic noise and heart-disease incidence: RR 1.02 (1.01–1.04) per 10 dB Lden over 22 studies, I² 74%, starting point 42 dB Lden, GRADE moderate; IHD-only 1.02 (0.99–1.04), MI-only 1.02 (1.01–1.04). Mortality 1.03 (1.01–1.05). The Danish nationwide cohort enters at 1.05 (1.04–1.06). Peer-reviewed. Supplement 1 read 2026-10-21: its duplication table never assesses the Nordic pool, and two Swedish cohorts in it also enter as rows of their own."
 type: paper
 obtained: true
 retrieved: 2026-10-21
@@ -12,6 +12,9 @@ location:
   - kind: url
     value: https://ndownloader.figshare.com/files/56608313
     description: the publisher's PDF (23 pages, read) from figshare record 29656832, licensed there under the Open Government Licence v3.0; SHA-1 29b43d407a26a9e1cd63a6b5201cfcde59cc3b52
+  - kind: url
+    value: https://ars.els-cdn.com/content/image/1-s2.0-S0160412025004180-mmc1.docx
+    description: Supplementary Materials 1 from the publisher (49 pages, read 2026-10-21); SHA-1 2d34c26a78b632ff902971fff2211e2dee91ec98. Materials 2 and 3 are -mmc2.xlsx and -mmc3.xlsx beside it
 ---
 
 # Minkin et al. 2025 (UKHSA)
@@ -31,8 +34,11 @@ Inter-Noise 2022 (doi:10.25144/14470; the proceedings PDF returned 404 and was n
 
 The whole article (pp. 1–23) from the publisher's PDF on figshare: methods, Tables 1–6,
 Figs. 3 and 6 (the road-noise forest plot was read as an image), discussion and references.
-Supplementary Materials 1–3 (the per-study tables, the cohort-duplication decisions, the
-IHD-only and MI-only forest plots, leave-one-out plots) were not read.
+On 2026-10-21, Supplementary Materials 1 from the publisher's site: its list of contents,
+Tables 2 (study characteristics), 4 (cohort duplication) and 11 (road summary of findings),
+and Figs. 5 and 6 (the IHD-only and MI-only forest plots, read as images). Materials 2 (the
+RR transformations) and 3 (risk-of-bias narratives) were opened for their column headings
+only.
 
 ## What it establishes
 
@@ -79,6 +85,20 @@ IHD-only and MI-only forest plots, leave-one-out plots) were not read.
   predicts more risk than WHO's 1.08 below 58 dB Lden and less above it. Non-linearity was
   not tested, because the studies with categorical results are mostly old and high-exposure.
 
+- **Cohort duplication** (Supplement 1, Table 4). The rule is one estimate per cohort, the
+  newest or the highest-priority outcome. The table covers the Swiss National Cohort, the
+  Dutch population, UK Biobank, the Danish Nurse Cohort, Diet, Cancer and Health, the Danish
+  population, and Caerphilly and Speedwell. It has no row for the Nordic pool (Pyko 2023) or
+  any Swedish cohort.
+- **IHD-only road incidence** (Supplement 1, Fig. 5). Eight rows: Andersson 2020 1.07
+  (1.00–1.15), Babisch 1999 0.91, Bustaffa 2022 1.00 (0.98–1.01) at 11.2%, Cai 2018 1.03,
+  Halonen 2015 1.00 (0.99–1.02) at 11.0%, Pyko 2019 0.96 (0.90–1.03), Pyko 2023 1.02
+  (1.00–1.04) and Thacher 2022b 1.05 (1.04–1.06) at 11.7%. Pooled 1.02 (0.99–1.04), I² 89%,
+  τ 0.0230, prediction interval 0.95–1.08.
+- **MI-only road incidence** (Supplement 1, Fig. 6). Sixteen rows, among them Pyko 2023's MI
+  result at 1.00 (0.96–1.04) and Thacher 2022b at 1.04 (1.03–1.05). Pooled 1.02 (1.01–1.04),
+  I² 54%, prediction interval 0.98–1.06.
+
 ## What it does not establish
 
 - An IHD-specific main estimate: the headline is heart disease, though 21 of its 22 road
@@ -86,19 +106,24 @@ IHD-only and MI-only forest plots, leave-one-out plots) were not read.
 - A comparison with the Umbrella+ IHD estimate of 1.041 (Engelmann et al. 2023). The
   ad hoc 2024–25 section quotes Umbrella+ mortality figures only, and nothing reconciles the
   two incidence values.
-- Whether the duplication rule caught every overlap. The Diet, Cancer and Health cohort and
-  the Danish Nurse Cohort are among the nine Nordic cohorts in Pyko 2023
-  ([Pyko et al. 2023](pyko-2023-transport-noise-ihd-scandinavian-cohorts.md)), yet each is
-  also a row of its own (Roswall 2017, Lim 2021b). The text does not say why.
+- That every cohort is counted once. Cohorts of the nine in Pyko 2023
+  ([Pyko et al. 2023](pyko-2023-transport-noise-ihd-scandinavian-cohorts.md)) also enter the
+  road incidence pool as rows of their own. Two are Danish: Diet, Cancer and Health (Roswall
+  2017) and the Danish Nurse Cohort (Lim 2021b). One is Swedish: the Gothenburg Primary
+  Prevention Study (Andersson 2020). A fourth is likely: Pyko 2019 studies 20,012 people from
+  Stockholm County, by the same first author, and the pool has four Stockholm County cohorts.
+  Table 4 assesses neither the pool nor the Swedish cohorts, so the duplication rule was
+  never applied to them. The Danish nationwide cohort (Thacher 2022b) also covers the Danish
+  members of all these by residence; the paper treats a national population as no cohort.
 - A shape: the 42 dB starting point is a weighted average of lowest exposures, not a fitted
   threshold.
 
 ## What else it holds, unread
 
-Supplementary Materials 1 (Tables 1–23: search strategy, per-study characteristics and
-conversions, cohort-duplication decisions, risk of bias, GRADE steps, meta-regression nulls;
-Figs. 1–13: funnel and Doi plots, leave-one-out, cumulative, IHD-only and MI-only forest
-plots), 2 (all RR transformations) and 3 (risk-of-bias narratives).
+The rest of Supplementary Materials 1: search strategy, exclusions, risk of bias, GRADE
+steps, the other summary-of-findings tables, meta-regression nulls, mortality and prevalence
+forest plots, and the March 2025 ad hoc studies. Materials 2 (all RR transformations) and 3
+(risk-of-bias narratives) beyond their headings.
 
 ## Defects
 
@@ -108,6 +133,8 @@ plots), 2 (all RR transformations) and 3 (risk-of-bias narratives).
   rows sum to 51.9%.
 - Carey 2016 enters as 0.96 (0.86–1.07); Umbrella+ enters the same study as 0.996. The
   extraction behind either is not shown in the main text.
+- Supplement 1, Table 4 omits the Nordic pool and the Swedish cohorts, so three cohorts, and
+  likely a fourth, are counted twice in the road incidence pool (above).
 - Crossref's update filter lists no correction (checked 2026-10-21).
 
 ## Access constraints

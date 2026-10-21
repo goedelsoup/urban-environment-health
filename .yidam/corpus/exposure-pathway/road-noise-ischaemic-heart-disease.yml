@@ -36,11 +36,14 @@ description: |
   A second update of the WHO review, by UKHSA with WHO's own methods and studies to December
   2023, pools 22 road studies of incident heart disease, 21 of them IHD or myocardial
   infarction, at 1.02 (1.01–1.04) per 10 dB from a starting point of 42 dB, I² 74%. It
-  includes the Danish nationwide cohort at 1.05, and it counts two Danish cohorts twice, each
-  as its own row and inside the Nordic pool. [verified] Source:
+  includes the Danish nationwide cohort at 1.05, and it counts two Danish cohorts and one
+  Swedish cohort twice, each as its own row and inside the Nordic pool, which its duplication
+  table never assessed. Its IHD-only pool, eight rows, is 1.02 (0.99–1.04). [verified] Source:
   [Minkin et al. 2025](../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md).
-  Re-pooled without the duplicated cohorts it stays at 2.1%, and without the Danish
-  nationwide row it is 1.8%. [inference] So the two pools agree on the Danish cohort and
+  Re-pooled without the doubled cohorts, a likely fourth from Stockholm included, it stays at
+  2.2%, and without the Danish nationwide row it is 1.8%. In the IHD-only rows the Danish
+  cohort is the whole of the excess: without it, 0.6%. [inference] So the two pools agree on
+  the Danish cohort and
   differ in what surrounds it: Umbrella+ sets it beside four large recent rows, UKHSA beside
   twenty mostly older or smaller studies near 1. The gap between 4.1% and 2% comes from study
   selection and weighting, not from the Danish cohort or the overlap. [inference] Which
