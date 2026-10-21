@@ -1,0 +1,54 @@
+class: dose-response
+label: UKHSA 2025 — road traffic noise and heart disease incidence
+description: |
+  The relative risk of incident heart disease per 10 dB Lden of road traffic noise, from
+  UKHSA's update of the WHO 2018 review by WHO's own methods, with studies to December 2023:
+  RR 1.02 (95% CI 1.01–1.04), random-effects REML over 22 studies, I² 74%, prediction
+  interval 0.97–1.07, GRADE moderate. [verified] Source:
+  [Minkin et al. 2025](../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md),
+  peer-reviewed.
+  Heart disease there is IHD, atrial fibrillation and heart failure, one estimate per cohort
+  in the order IHD > MI > HF > AF. Of the 22 road rows eight are IHD, thirteen myocardial
+  infarction and one heart failure; IHD-only and MI-only pools both give 1.02. [verified]
+  Read as an IHD incidence estimate it is close to one, not exactly one. [inference]
+  The starting point, 42 dB Lden, is the weighted average of the studies' lowest modelled
+  levels, not a fitted threshold; the paper did not test the shape and states no upper bound.
+  [verified]
+  It includes the Danish nationwide cohort at 1.05 (1.04–1.06), and it counts the Diet,
+  Cancer and Health cohort and the Danish Nurse Cohort twice: each is a row of its own and
+  also one of the nine cohorts in the Nordic pool, which is a third row. [verified] Re-pooling
+  the 22 published rows by REML reproduces 1.022 (1.007–1.038); leaving out the two
+  duplicated cohorts gives 1.021 (1.006–1.036), and leaving out the Danish nationwide row
+  1.018 (1.003–1.032). [inference]
+  The form is held as log-linear, as for the WHO and Umbrella+ estimates; the paper pools
+  ratios per 10 dB without naming one. [inference]
+  This does not supersede the Umbrella+ estimate of 1.041. It is a competing pool of the same
+  question, broader and older in its studies, and which central value is right is [open].
+properties:
+  functional_form: log-linear
+  relative_risk: 1.02
+  ci_lower: 1.01
+  ci_upper: 1.04
+  increment: 10
+  increment_unit: dB Lden
+  exposure_range: >-
+    from 42 dB Lden, the weighted average of the studies' lowest modelled levels; no upper
+    bound stated
+  averaging_period: long-term, annual or converted to Lden
+  counterfactual: 42 dB Lden, the review's starting point
+  standing: verified
+links:
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: takes-dose-of
+    claim_tag: verified
+    source: minkin-2025-ukhsa-transport-noise-heart-disease
+  - target: ../health-outcome/ischaemic-heart-disease-incidence.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+    source: minkin-2025-ukhsa-transport-noise-heart-disease
+  - target: ../../catalog/minkin-2025-ukhsa-transport-noise-heart-disease.md
+    relationship: cites
+  - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../dose-response.ont.yml
+    relationship: instance-of
