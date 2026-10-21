@@ -431,6 +431,8 @@ def parameter(path, node):
     governing = tag_span(text, tier, span)
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
+    if unit_tier != tier:
+        governing = per_vehicle["tier_span"]
     note = None
     if per_vehicle is not None:
         note = (f"The node writes {raw_unit}; it is {unit} because the node states "
@@ -441,7 +443,7 @@ def parameter(path, node):
         entry["valid_range"] = {"min": props["lower"], "max": props["upper"], "tier": tier,
                                 "source": src(path, range_span, tag_span(text, tier, range_span),
                                               "The range the authors swept in simulation, not a calibration.")}
-    problem = span_problem(entry["source"], tier)
+    problem = span_problem(entry["source"], unit_tier)
     if problem is None and "valid_range" in entry:
         problem = span_problem(entry["valid_range"]["source"], tier)
     if problem:
