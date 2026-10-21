@@ -36,7 +36,7 @@ Sorted by: kind, then alphabetically.
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 24 | 20v / 22i / 2o | 0v / 6i / 0o | 258 |
-| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 17 | 13v / 13i / 2o | 0v / 4i / 0o | 174 |
+| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 17 | 13v / 14i / 2o | 0v / 4i / 0o | 182 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 10v / 11i / 3o | 0v / 5i / 0o | 148 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 10 | 8v / 8i / 1o | 0v / 3i / 0o | 91 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
@@ -83,7 +83,13 @@ Sorted by: kind, then alphabetically.
 | [road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, brake wear | 3 | 1v / 0i / 0o | — | 21 |
 | [road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, road surface wear | 3 | 1v / 0i / 0o | — | 21 |
 | [road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, tyre wear | 3 | 1v / 0i / 0o | — | 21 |
+| [road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-intercept-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-intercept-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, intercept from 40 to 95 km/h | 3 | 2v / 0i / 0o | — | 25 |
+| [road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-slope-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-slope-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, slope from 40 to 95 km/h | 3 | 1v / 1i / 0o | — | 26 |
+| [road-vehicle-non-exhaust-pm25-s-b-v-above-95-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-above-95-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, above 95 km/h | 3 | 2v / 0i / 0o | — | 24 |
 | [road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for brake wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
+| [road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-intercept-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-intercept-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, intercept from 40 to 90 km/h | 3 | 2v / 0i / 0o | — | 25 |
+| [road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, slope from 40 to 90 km/h | 3 | 1v / 1i / 0o | — | 26 |
+| [road-vehicle-non-exhaust-pm25-s-t-v-above-90-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-above-90-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, above 90 km/h | 3 | 2v / 0i / 0o | — | 24 |
 | [road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
 | [who-airq-plus-cut-off-pm25-default.yml](parameter/who-airq-plus-cut-off-pm25-default.yml) | parameter | WHO AirQ+ default PM2.5 cut-off value | 3 | 1v / 0i / 0o | — | 21 |
 | [who-airq-plus-rr-all-cause-pm25-default.yml](parameter/who-airq-plus-rr-all-cause-pm25-default.yml) | parameter | WHO AirQ+ default all-cause mortality relative risk for PM2.5 | 4 | 3v / 1i / 0o | — | 29 |
@@ -99,7 +105,7 @@ Sorted by: kind, then alphabetically.
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 40 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 4v / 4i / 0o | 1v / 0i / 0o | 48 |
-| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 4v / 5i / 0o | 0v / 1i / 0o | 53 |
+| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 60 |
 <!-- /REGEN -->
 
 ## Semantic index status
