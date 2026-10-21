@@ -118,6 +118,14 @@ description: |
   But it is PM10, it is modelled, at that correlation it carries exhaust's signal, and its
   lower bound is null. So it does not give wear particles their own hazard. [inference]
   [open] A hazard for wear particles separated from exhaust is not held.
+  The dispersion link of the chain, from grams along a road to the annual mean where people
+  live, lies outside this pathway: no node here models it, and the
+  [AirQ+ model](../model/who-airq-plus.yml) takes concentrations as given. So do the inputs a
+  burden needs besides the relative risk. A whole annual mean, not traffic's increment alone,
+  since AirQ+ counts exposure above a cut-off; a baseline incidence; and a population at risk
+  are a scenario's to bring, from measurement or a dispersion model, not this corpus's to
+  supply. The modelled and measured wear increments held above say how large traffic's share
+  is in some places; they are not a background for any other. [inference]
 properties:
   chain: |
     Vehicle activity (traffic-design) → non-exhaust and exhaust PM2.5 per veh-km → dispersion
