@@ -1,0 +1,26 @@
+class: parameter
+label: EMEP/EEA Tier 2 speed correction for brake wear, slope from 40 to 95 km/h
+description: |
+  The slope of the Tier 2 speed correction for brake wear at mean speeds V from 40 to 95 km/h,
+  behind the [road vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml)
+  term: -0.0270. V is the mean trip speed, not the constant travelling speed, and the guidebook
+  applies the correction to all vehicle categories although it was measured on passenger cars.
+  [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), equation 8, S_B(V) = −0.0270·V + 2.75.
+  The equation prints no unit for it; with V in km/h and S_B dimensionless it is per km/h.
+  [inference]
+properties:
+  symbol: S_B(V), slope
+  parameter_set: Tier 2
+  value: -0.0270
+  unit: unstated
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

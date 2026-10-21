@@ -9,6 +9,13 @@ description: |
   scaled by speed: 1.39 and 1.67 below 40 km/h. Road wear has no speed correction, and studded
   tyres are not covered. [verified]
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Tables 3-1 to 3-9.
+  From 40 km/h the tyre correction falls linearly, −0.00974·V + 1.78, to 0.902 at 90 km/h, and
+  the brake correction, −0.0270·V + 2.75, to 0.185 at 95 km/h; both are held flat beyond for
+  want of data. V is the mean trip speed, not the constant travelling speed, and the
+  corrections, measured on passenger cars, are to be used for all vehicle categories.
+  [verified] Source: equations 5 and 8 of the same chapter.
+  So a vehicle's speed on one link is not the V these factors take; applied to a free-flow
+  speed rather than a trip mean they would understate urban brake and tyre wear. [inference]
   For a medium petrol or diesel car the Tier 2 defaults give 0.0045 g/km of tyre-wear PM2.5 and
   0.0048 of brake-wear PM2.5, which sum to the Tier 1 value. Below 40 km/h they become about
   0.0062 and 0.0080, so in urban driving brake wear is the larger of the two. [inference]
