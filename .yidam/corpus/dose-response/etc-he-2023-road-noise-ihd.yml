@@ -17,9 +17,17 @@ description: |
   for its own cardiovascular function the report proposes counting risk from 45 dB Lden.
   [verified]
   The report does not show that studies in both the WHO pool and the Nordic pool were counted
-  once; the WHO row is its published value, unchanged. If some are counted twice, removing
-  them would shrink the weight of the 1.08 row, so the pooled value would if anything fall.
-  [inference] The form is held as log-linear, as for the WHO estimate; the report pools ratios
+  once; the WHO row is its published value, unchanged. One of the WHO pool's three cohorts is
+  the Danish Diet, Cancer and Health cohort, which is also one of the nine Nordic cohorts.
+  [verified] Source:
+  [van Kempen et al. 2018](../../catalog/van-kempen-2018-noise-cardiometabolic-review.md).
+  Its Copenhagen and Aarhus participants, and the Danish nurses in the Nordic pool, are very
+  likely inside the Danish nationwide cohort too. [inference] The overlap barely moves the
+  result: re-pooling the five published rows by DerSimonian–Laird reproduces 1.041
+  (1.023–1.059), and leaving out the WHO row, the Nordic row or both gives 1.038, 1.044 and
+  1.039. Leaving out the Danish nationwide row gives 1.030 (1.011–1.048): the value rests most
+  on that one cohort, not on the overlap. [inference]
+  The form is held as log-linear, as for the WHO estimate; the report pools ratios
   per 10 dB without naming a form. [inference]
   This replaces the WHO 2018 estimate as the current one: it includes it, adds four cohorts
   with more than 3 million people at better-resolved exposures, and comes from the evidence
@@ -48,6 +56,8 @@ links:
     relationship: supersedes
     claim_tag: inference
   - target: ../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md
+    relationship: cites
+  - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

@@ -36,6 +36,13 @@ disease), from the Europe PMC open-access XML. The complete RIVM report was not 
   incident cases of IHD, we found an RR of 1.08 (95% CI: 1.01–1.15) per 10 dB (LDEN) for the
   association between road traffic noise and the incidence of IHD within the range of
   approximately 40–80 dB LDEN." The evidence was rated "high".
+- **The seven studies behind the 1.08** (§3.2 citations and Table A6, reread 2026-10-21 from the
+  same XML, SHA-1 6250c6e545bc32f40aafa8ecf5cc02d893b49485). Three cohorts: Caerphilly and
+  Speedwell (UK, Babisch and colleagues, 1984–1999) and the Danish Diet, Cancer and Health
+  cohort (DCH; Sørensen et al. 2012, myocardial infarction). Four case-control studies:
+  NaRoMI and the Berlin case-control studies (Babisch, 1992–2005) and the Stockholm SHEEP study
+  (Selander et al. 2009). DCH is the one rated low risk of bias on every item among the
+  cohorts. Per-study weights are in the complete RIVM report, not this paper.
 - **Shape** (§3.2). "the risk of IHD increases continuously for road traffic noise levels from
   about 50 dB (LDEN)."
 - **Exposure metric** (§2.2.2). Results were converted to Lden "to retain the link with the
