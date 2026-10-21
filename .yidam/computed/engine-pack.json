@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "0a01d4fc0204eb474efec484f6e76eb353a9c00c",
+  "corpus_commit": "da79cc7ec240aced86ba2e65df689563edeafac8",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",

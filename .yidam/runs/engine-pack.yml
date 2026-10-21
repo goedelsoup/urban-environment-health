@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c1bccd48bbda7865038534c0e39773144d6c9c0b0f62a19e4f800ccb2ab562dd
+input_state: 5d9d4410a020fe31e8383cf5244b7e905a6546b65cfae18c60c81cf26aaf58a4
 input:
-  commit: 0a01d4fc0204eb474efec484f6e76eb353a9c00c
+  commit: da79cc7ec240aced86ba2e65df689563edeafac8
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -30,7 +30,7 @@ input:
   - path: .yidam/capabilities/engine-pack.py
     sha256: 75ba745518de237d62f1daa964e66553ad903b98c97b89a7d50a97103aed4530
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
-    sha256: aef14b8c592f83b764689370019f21f5321dd6773d9277510671a735098a94f1
+    sha256: 4119176cf346136b6ed4592c62d34fd25e8996b469293732acc4c4a32ac2177e
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
     sha256: 9a8784ff042d4c4c2d2c0c2881e91ee005fd11baf4ca18e9e71e89fb1e95363f
   - path: .yidam/corpus/exposure-pathway/urban-heat-mortality.yml
@@ -179,6 +179,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 6f4697e1e7663908020a962c533edebd32fb2e12c4a8fd336b17e6b9f3772afe
+  sha256: 5aee823a749f489e19b3aafe56872723467ac7b88b6c059278001ee7d927ade4
 - path: .yidam/computed/engine-pack.json
-  sha256: 114810e85857e8ac86365260cb3225ca2a2654c6c99088eecc7c331a37eae844
+  sha256: a40fc7fb85932d7beb48cfeb92d18529891cb39a4c8c5a5194384373e1566c5c
