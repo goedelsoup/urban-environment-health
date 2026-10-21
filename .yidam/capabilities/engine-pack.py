@@ -380,11 +380,15 @@ def parameter(path, node):
     text = body(path)
     raw_unit = props.get("unit")
     unit = UNITS.get(raw_unit)
-    per_vehicle = None
+    per_vehicle, unit_tier = None, tier
     if raw_unit == PER_VEHICLE[0]:
-        statement = src(path, PER_VEHICLE[2], following_tag(text, tier, PER_VEHICLE[2]))
-        if span_problem(statement, tier) is None:
-            unit, per_vehicle = PER_VEHICLE[1], statement
+        # The statement may carry either tag (decisions/engine-pack.yml). An [inference] one
+        # makes the exported parameter [inference], whatever the node's standing.
+        for t in dict.fromkeys((tier, "inference")):
+            statement = src(path, PER_VEHICLE[2], following_tag(text, t, PER_VEHICLE[2]))
+            if span_problem(statement, t) is None:
+                unit, per_vehicle, unit_tier = PER_VEHICLE[1], statement, t
+                break
     if unit is None:
         return None, UNIT_REASONS.get(raw_unit, f"unit {raw_unit!r} has no engine unit")
     stem = os.path.splitext(os.path.basename(path))[0]
@@ -430,8 +434,8 @@ def parameter(path, node):
     note = None
     if per_vehicle is not None:
         note = (f"The node writes {raw_unit}; it is {unit} because the node states "
-                f"\"{per_vehicle['span']}\".")
-    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing, note)})
+                f"\"{per_vehicle['span']}\" under [{unit_tier}].")
+    entry.update({"unit": unit, "tier": unit_tier, "source": src(path, span, governing, note)})
     if dist == "swept":
         range_span = value_span(text, ["lower", "upper"])
         entry["valid_range"] = {"min": props["lower"], "max": props["upper"], "tier": tier,

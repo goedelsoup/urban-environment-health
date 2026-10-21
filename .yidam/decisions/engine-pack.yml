@@ -53,8 +53,11 @@ decision: |
       `minutes/week` → min/week. No conversion; `%` is not read as a fraction. The cited span
       stays the node's own value line; only the pack's `unit` field changes.
     - `g/km` is g/(veh*km) only where the node states "It is per vehicle-kilometre" under a
-      [verified] or [inference] tag, and the parameter's source note quotes it. Elsewhere it is
-      omitted as having no per-vehicle statement.
+      [verified] or [inference] tag, and the parameter's source note quotes it with its tag.
+      Under [inference] the parameter goes out as [inference] whatever the node's standing: its
+      unit is no surer than the statement. Elsewhere it is omitted as having no per-vehicle
+      statement. Until 2026-10-21 the generator read only the node's own tag here, so EF_R,
+      verified with an [inference] per-vehicle statement, stayed omitted.
     - Omitted with a named reason: unit `unstated` (the cited source states no unit). An
       observed range is no longer omitted: it goes out as `observed-range`, never as uniform.
     - Source span: the parameter's own `value:` line, governed by the first description line
