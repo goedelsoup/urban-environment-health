@@ -635,7 +635,8 @@ def check(pack, graph):
                 continue
             flat = " ".join(body(m["node"]).decode().split())
             if "[open]" in c or not re.search(r"\[(verified|inference)\]$", c):
-                problems.append(f"{m['node']}#{s['id']}: context does not end in [verified] or [inference]")
+                problems.append(f"{m['node']}#{s['id']}: context ends in no [verified] "
+                                "or [inference]")
             elif c not in flat:
                 problems.append(f"{m['node']}#{s['id']}: context not in the node: {c!r}")
         ids = [s["id"] for s in m["parameter_sets"]]

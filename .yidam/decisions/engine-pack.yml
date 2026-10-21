@@ -66,7 +66,8 @@ decision: |
       this way, at [inference]. Asked by city-engine 2026-10-21, whose vehicles run free near
       72 km/h, inside both bands.
     - Omitted with a named reason: unit `unstated` (the cited source states no unit) with no
-      per-km/h statement. An observed range is no longer omitted: it goes out as `observed-range`, never as uniform.
+      per-km/h statement. An observed range is no longer omitted: it goes out as
+      `observed-range`, never as uniform.
     - Source span: the parameter's own `value:` line, governed by the first description line
       carrying its tag within 600 bytes, cut through the tag.
     - Set: `parameter_set`, slugged; with none, the cited catalog stem cut after the year
@@ -111,11 +112,12 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  At 0a01d4f the run exports 2 models, 3 source terms, 6 parameter sets, 32 parameters,
-  4 effects, 1 scenario and 1 fixture. Omitted: 18 parameters, 0 models, 0 source terms.
-    - unit 'unstated': the cited source states no unit for it: 18 (CNOSSOS-EU A_R and B_R,
-      eight octave bands each; Table F-1 gives none, and dB is only read from eq. 2.2.4; and
-      the EMEP/EEA tyre and brake speed-correction slopes, per km/h only by inference)
+  At e2c538b the run exports 2 models, 3 source terms, 6 parameter sets, 34 parameters,
+  4 effects, 1 scenario and 1 fixture. Omitted: 16 parameters, 0 models, 0 source terms.
+    - unit 'unstated': the cited source states no unit for it: 16 (CNOSSOS-EU A_R and B_R,
+      eight octave bands each; Table F-1 gives none, and dB is only read from eq. 2.2.4)
+  The EMEP/EEA tyre and brake speed-correction slopes, omitted at 0a01d4f as unstated, go out
+  as [inference] in 1/(km/h).
   EMEP/EEA road-wear EF_R, omitted against 1dcd837 while its node held the basis [open], goes
   out as [inference] in g/(veh*km).
   Against 097b804 it exported 26 parameters, the aged asphalt reflectance (15–20%) omitted as
