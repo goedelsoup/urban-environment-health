@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "da79cc7ec240aced86ba2e65df689563edeafac8",
+  "corpus_commit": "f04ec24a90c34a8296a6b48ae6191e437f323ccc",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -125,7 +125,7 @@
               "source": {
                 "node": "parameter/who-heat-cap-volume-walking.yml",
                 "span": "value: 460",
-                "tier_span": "is reached: 460 minutes/week. [verified]"
+                "tier_span": "was at it. [verified]"
               }
             },
             {

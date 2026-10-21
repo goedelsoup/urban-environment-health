@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5d9d4410a020fe31e8383cf5244b7e905a6546b65cfae18c60c81cf26aaf58a4
+input_state: 5f66f807ad1e5a84705f415e110c42f656c75af98d1e9e501a257d60e71b81e9
 input:
-  commit: da79cc7ec240aced86ba2e65df689563edeafac8
+  commit: f04ec24a90c34a8296a6b48ae6191e437f323ccc
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -58,7 +58,7 @@ input:
   - path: .yidam/corpus/model/who-airq-plus.yml
     sha256: bee35913bdf16bf6221a205b512704a887d1fb16380e244ddee4487f739c44e9
   - path: .yidam/corpus/model/who-heat.yml
-    sha256: 0c728604961bde03bd392b6d593a87388b4a43eca7732ae29f876fd1a2214c1e
+    sha256: ddcbf71fdfc068e2f156b46da925934a82d73612d57f3aeba4e9ec1cdff278f6
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: cb15ac007609c8600e538b0356ab03b480a4c7cf6e44ea6d2b1c3567b81b3614
   - path: .yidam/corpus/parameter/README.md
@@ -152,9 +152,9 @@ input:
   - path: .yidam/corpus/parameter/who-heat-benefit-cap-walking.yml
     sha256: 6f0f3eb79b763caec20569ffa4df74d166a79f03cbb46582f800e27663cf829a
   - path: .yidam/corpus/parameter/who-heat-build-up-years.yml
-    sha256: f866fdafe61ccf9f6e4bfb34c94f4841c48711e131e106333594cfd0f131c940
+    sha256: 96dec8ad3b01a70a357026c659114f4747277ae4eeb2376a56dbdc3288a25934
   - path: .yidam/corpus/parameter/who-heat-cap-volume-walking.yml
-    sha256: 4b32fbdfdd60c13e3102b57c83306b75107c38ff38f765c92e02eac9af70aa51
+    sha256: 19b104ff21ccfbd915e2a461e5213380f3a023e93a4b3a98a1dd84e25f49b3f5
   - path: .yidam/corpus/parameter/who-heat-reference-volume-walking.yml
     sha256: bb5f1b3287601e35a0a72c3d91b01e73a2234be48b3a3b346bc7e38742ca1b7a
   - path: .yidam/corpus/parameter/who-heat-rr-cycling.yml
@@ -173,12 +173,12 @@ input:
     sha256: f78b8f93c7213c7b458d86f7aae849a1d384bcad5af4e9ab5162e5fac8d67373
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
     sha256: ffd360b4fd6d82c694d520fb5d4d6d08a9e3a39fd982770001bfd75215f32dbd
-  resolved_graph_sha256: 793b01ec1f88395c611518cda0e3fab1663373f7598b05236842c986fc5ac14f
+  resolved_graph_sha256: 5fbe217298d99bc58f0f0a8c8ae5884ecdc9fdb4f9587d88f092281096c8afb9
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 5aee823a749f489e19b3aafe56872723467ac7b88b6c059278001ee7d927ade4
+  sha256: 28c31a4795949c924214289034a0b2c4ff1938b39c0f40df227650407d156e4e
 - path: .yidam/computed/engine-pack.json
-  sha256: a40fc7fb85932d7beb48cfeb92d18529891cb39a4c8c5a5194384373e1566c5c
+  sha256: 6cfa1e4b0ba49a2634c171bfc442952ce97ee29f3bb621da0a08fc9f551fcfb4
