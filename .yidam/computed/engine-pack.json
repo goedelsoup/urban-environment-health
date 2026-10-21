@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "35b9bd03953234de5f3593ee3d15c6db43943514",
+  "corpus_commit": "0a01d4fc0204eb474efec484f6e76eb353a9c00c",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -431,6 +431,30 @@
               }
             },
             {
+              "name": "s_b_v_40_to_95_intercept",
+              "symbol": "S_B(V), intercept",
+              "value": 2.75,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-b-v-40-to-95-intercept-tier-2.yml",
+                "span": "value: 2.75",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_b_v_above_95",
+              "symbol": "S_B(V)",
+              "value": 0.185,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-b-v-above-95-tier-2.yml",
+                "span": "value: 0.185",
+                "tier_span": "to all vehicle categories although it was measured on passenger cars. [verified]"
+              }
+            },
+            {
               "name": "s_b_v_below_40",
               "symbol": "S_B(V)",
               "value": 1.67,
@@ -440,6 +464,30 @@
                 "node": "parameter/road-vehicle-non-exhaust-pm25-s-b-v-below-40-tier-2.yml",
                 "span": "value: 1.67",
                 "tier_span": "1.67. [verified]"
+              }
+            },
+            {
+              "name": "s_t_v_40_to_90_intercept",
+              "symbol": "S_T(V), intercept",
+              "value": 1.78,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-intercept-tier-2.yml",
+                "span": "value: 1.78",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_t_v_above_90",
+              "symbol": "S_T(V)",
+              "value": 0.902,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-s-t-v-above-90-tier-2.yml",
+                "span": "value: 0.902",
+                "tier_span": "to all vehicle categories although it was measured on passenger cars. [verified]"
               }
             },
             {
