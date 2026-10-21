@@ -27,6 +27,18 @@ description: |
   So façade Lden is not displaced by how eventful the night is, and IHD mortality, like
   incidence, rises only above the low 50s dB. Whether road events add risk beyond road level
   is untested, since no event metric here is split by source. [inference]
+  An earlier pass over the same cohort asked which hours carry the risk, again for all sources
+  together. In 4.41 million adults followed 2000–2008, with 60,261 IHD deaths, IHD mortality
+  rose 1.025 (1.016–1.034) per SD of façade Leq for 01–05 h and 1.018 (1.009–1.028) for
+  07–19 h, SDs of 7.35 and 7.98 dB, with NO2 and night intermittency adjusted. The windows
+  correlate at 0.94 or more and the intervals overlap; the authors call the difference not
+  significant. Intermittency in the core night peaked at 1.025 (0.998–1.053) in its fourth
+  quintile and was flat by day. Road Leq correlates with the combined level at 0.79–0.91.
+  [verified] Source:
+  [Héritier et al. 2018](../../catalog/heritier-2018-snc-diurnal-noise-cvd-mortality.md).
+  So the core night leans higher for IHD, but in these data the hours cannot be told apart,
+  and road is not separated from rail and aircraft. A night term for road noise beside Lden is
+  suggested, not shown. [inference]
   One step has been tested against road noise directly. Per 10 dBA, adult systolic blood
   pressure differed by 0.01 mmHg (−0.18 to 0.19) in cross-sectional studies, and hypertension
   had RR 1.09 (1.03–1.14) in cross-sectional studies but 1.01 (0.99–1.03) in five cohort and
@@ -166,6 +178,8 @@ links:
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites
   - target: ../../catalog/vienneau-2022-snc-transport-noise-cvd-mortality.md
+    relationship: cites
+  - target: ../../catalog/heritier-2018-snc-diurnal-noise-cvd-mortality.md
     relationship: cites
   - target: ../../catalog/sivakumaran-2022-noise-stress-cardiovascular-biomarkers.md
     relationship: cites
