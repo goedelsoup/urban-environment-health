@@ -74,7 +74,9 @@ not obtained in an earlier phase), and the Schmidt and Herzog bedroom experiment
 - The Umbrella+ pooled values (1.04 for IHD, 1.04 for heart failure, 1.01 for arrhythmia) are
   cited to "Blanes et al., 2023", whose reference entry is the ETC HE methodology document for
   a 2017 noise-exposure baseline, while Figure 3's caption credits the same Umbrella+ review to
-  Engelmann et al. 2023. One of the two attributions is wrong.
+  Engelmann et al. 2023. The Umbrella+ review is ETC HE Report 2023/11 by Engelmann et al.
+  ([read](engelmann-2023-etc-he-noise-hra-umbrella-review.md)), so the "Blanes" citation is the
+  wrong one; the pooled IHD value it carries, 1.04 (1.02–1.06), is right.
 - A closing figure caption says noise from road, rail and aircraft activates the amygdala and
   HPA axis; the human neuroimaging it rests on is for road and aircraft noise combined.
 
