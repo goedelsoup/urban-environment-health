@@ -137,6 +137,17 @@ description: |
   [Abohashem et al. 2025](../../catalog/abohashem-2025-noise-ses-amygdala-mace.md).
   So this is not an independent repeat: the people overlap with the first study, and no
   share is reported for noise alone. [inference]
+  A 2025 narrative review by the groups that run several of these cohorts and experiments
+  names no adult cohort that measured sleep or stress hormones physiologically and followed
+  people to heart disease. Its human mechanism evidence is acute: one or a few nights of
+  played-back aircraft or train noise raised next-morning adrenaline and impaired
+  flow-mediated dilation. It lists cortisol among biomarkers still to be developed. It reports
+  an Umbrella+ pooled RR for road noise and IHD of 1.04 (1.02–1.06) per 10 dB, read here only
+  second-hand. [verified] Source:
+  [Münzel et al. 2025](../../catalog/munzel-2025-transport-noise-cvd-review.md).
+  So the gap below is the field's own, not an artefact of what this node has read; and a
+  pooled 4% sits under the 8% this pathway carries, which is unchanged until the pooled
+  review is read directly. [inference]
   [open] Whether disturbed sleep or stress hormones carry the IHD effect is held only in prose:
   no study has measured either physiologically in adults and followed them to heart disease.
   The one cohort test of a sleep mediator used self-reported short sleep, which hardly varied
@@ -144,6 +155,7 @@ description: |
   amygdalar activity, is for road and aircraft noise together in a selected clinical sample.
   It has not been repeated in other people: the second report, 8% for noise and low income
   together, comes from the same imaging pool.
+  The field's leading groups list physiological biomarkers as a priority, not a finding.
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -200,6 +212,8 @@ links:
   - target: ../../catalog/roscoe-2023-nhs-noise-cvd-sleep-mediation.md
     relationship: cites
   - target: ../../catalog/abohashem-2025-noise-ses-amygdala-mace.md
+    relationship: cites
+  - target: ../../catalog/munzel-2025-transport-noise-cvd-review.md
     relationship: cites
   - target: ../exposure-pathway.ont.yml
     relationship: instance-of
