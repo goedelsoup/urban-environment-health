@@ -46,6 +46,11 @@ skimmed.
   battery-electric car 0.0035. Mass fraction: PM10 0.980, PM2.5 0.390, PM1 0.100, PM0.1 0.080.
   The speed correction is 1.67 below 40 km/h, −0.0270·V + 2.75 from 40 to 95 km/h, and 0.185
   above 95 km/h.
+- **What V is** (§3.3.2, re-read 2026-10-21). V is the mean trip speed, "not constant
+  travelling speed". Both corrections stay flat below 40 km/h and above 90 (tyre) or 95 km/h
+  (brake) "due to the absence of any experimental data"; S_T is 1 at 80 km/h and S_B is
+  normalised at 65 km/h. Both were measured on passenger cars and are "to be used for all
+  vehicle categories".
 - **Tier 2, road surface wear** (Tables 3-8, 3-9). TSP, medium ICE passenger car: 0.0150 g/km;
   medium battery-electric car 0.0169. Mass fraction: PM10 0.50, PM2.5 0.27. No speed
   correction is given.

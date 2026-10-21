@@ -1,0 +1,24 @@
+class: parameter
+label: EMEP/EEA Tier 2 speed correction for tyre wear, above 90 km/h
+description: |
+  The Tier 2 speed correction for tyre wear at a mean speed V above 90 km/h, behind the [road
+  vehicle non-exhaust PM2.5](../source-term/road-vehicle-non-exhaust-pm25.yml) term: 0.902. V is
+  the mean trip speed, not the constant travelling speed, and the guidebook applies the correction
+  to all vehicle categories although it was measured on passenger cars. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), equation 5.
+  It is held flat above 90 km/h, as below 40, for want of experimental data. [verified]
+properties:
+  symbol: S_T(V)
+  parameter_set: Tier 2
+  value: 0.902
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/road-vehicle-non-exhaust-pm25.yml
+    relationship: parameter-of
+  - target: ../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
