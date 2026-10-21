@@ -36,6 +36,14 @@ description: |
   [Weinberger et al. 2021](../../catalog/weinberger-2021-heat-alerts-medicare-mortality.md).
   So, at a given temperature, being declared adds no measurable mortality there, net of
   whatever protection the alert gives; the day's temperature carries the risk. [inference]
+  The earlier test, at all ages in 20 US cities, April–October 2001–2006, compared death days
+  with other days of the same month whose heat index made an alert possible but not certain:
+  alerts went with −0.5% (−2.8 to 1.9). Philadelphia alone was protective, −4.4% (−8.3 to
+  −0.3), 45.1 deaths a year if causal. Adding the heat index and alerts of the two days before
+  left the summary materially unchanged. [verified] Source:
+  [Weinberger et al. 2018](../../catalog/weinberger-2018-nws-heat-alerts-20-cities.md).
+  That adjusts the alert day for its predecessors; it is not an estimate for a second or
+  third day of an alert, which the main text does not report. [inference]
   European plans have been evaluated as a whole rather than day by day. Across 102 cities in
   14 countries, May–September 1990–2019, with city curves refitted every three years and
   region-specific trends taken out, the relative risk at the 99th percentile was 1.27
@@ -94,8 +102,8 @@ description: |
   It is the origin of the often-repeated 117 lives saved. Its interval includes zero, warnings
   were issued mostly at the highest heat index, which the model does not adjust for, and it
   gives no estimate for any single day after a warning. [inference]
-  [open] Protection on a given later day of an alert is not held, and on the hottest days the
-  one estimate, above 32 °C, is too imprecise to say.
+  [open] Protection on a given later day of an alert is not held: no study read reports one,
+  and on the hottest days the one estimate, above 32 °C, is too imprecise to say.
 properties:
   context_type: episode
   standing: inference
@@ -108,6 +116,8 @@ links:
   - target: ../../catalog/guo-2017-heat-wave-mortality-multicountry.md
     relationship: cites
   - target: ../../catalog/weinberger-2021-heat-alerts-medicare-mortality.md
+    relationship: cites
+  - target: ../../catalog/weinberger-2018-nws-heat-alerts-20-cities.md
     relationship: cites
   - target: ../../catalog/urban-2025-european-heat-prevention-plans-mortality.md
     relationship: cites
