@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "cd5c338018730eb819b8b4848569fe34c79ac336",
+  "corpus_commit": "35b9bd03953234de5f3593ee3d15c6db43943514",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -173,7 +173,7 @@
               "source": {
                 "node": "parameter/who-heat-walking-speed.yml",
                 "span": "value: 4.8",
-                "tier_span": "[verified]"
+                "tier_span": "health benefit, and keeps the reference at 168 minutes a week. [verified]"
               }
             }
           ]
@@ -356,6 +356,19 @@
           "label": "Tier 2 (ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear)",
           "parameters": [
             {
+              "name": "ef_r",
+              "symbol": "EF_R",
+              "value": 0.015,
+              "unit": "g/(veh*km)",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml",
+                "span": "value: 0.015",
+                "tier_span": "It is per vehicle-kilometre: the Tier 2 value is the Tier 1 per-vehicle factor, and only that\n  reading keeps equation (9)'s units with Nj counting vehicles. [inference]",
+                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [inference]."
+              }
+            },
+            {
               "name": "ef_tsp_b",
               "symbol": "EF_TSP,B",
               "value": 0.0122,
@@ -365,7 +378,7 @@
                 "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml",
                 "span": "value: 0.0122",
                 "tier_span": "uncertainty range 0.0073–0.0165 g/km, quality code B. [verified]",
-                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\"."
+                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [verified]."
               }
             },
             {
@@ -378,7 +391,7 @@
                 "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml",
                 "span": "value: 0.0107",
                 "tier_span": "uncertainty range 0.0067–0.0162 g/km, quality code B. [verified]",
-                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\"."
+                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [verified]."
               }
             },
             {

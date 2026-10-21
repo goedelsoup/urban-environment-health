@@ -1,11 +1,11 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: cd5c338018730eb819b8b4848569fe34c79ac336
+input_commit: 35b9bd03953234de5f3593ee3d15c6db43943514
 exported:
   models: 2
   source_terms: 3
   parameter_sets: 6
-  parameters: 27
+  parameters: 28
   scenarios: 1
   fixtures: 1
   effects: 4
@@ -23,7 +23,6 @@ source_terms:
     sets: [tier-1, tier-2]
 omitted_parameter_reasons:
   "unit 'unstated': the cited source states no unit for it": 16
-  "unit 'g/km' with no per-vehicle statement on the node": 1
 omitted_models: []
 omitted_source_terms: []
 omitted_parameters:
@@ -59,5 +58,3 @@ omitted_parameters:
     reason: "unit 'unstated': the cited source states no unit for it"
   - node: parameter/cnossos-rolling-noise-b-r-8000hz.yml
     reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml
-    reason: "unit 'g/km' with no per-vehicle statement on the node"
