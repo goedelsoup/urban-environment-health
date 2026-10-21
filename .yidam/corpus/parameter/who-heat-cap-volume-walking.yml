@@ -4,6 +4,12 @@ description: |
   The walking volume at which [WHO HEAT](../model/who-heat.yml)'s 30% cap on the risk reduction
   is reached: 460 minutes/week. [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9, p. 29, and Table 1, p. 30.
+  The 460 follows from the rounded RR 0.89 (0.30 / 0.11 × 168). The running calculator applies
+  0.886 and caps the reduction, not the volume: 434 minutes a week was below the cap and 448
+  was at it. [verified] Source:
+  [HEAT calculator runs](../../catalog/who-heat-calculator-walking-runs-2026.md).
+  So the volume at which the tool's cap bites is about 442 minutes a week; 460 is the
+  documented figure, not the one the tool reaches. [inference]
 properties:
   symbol: cap_volume_walking
   value: 460
@@ -15,6 +21,8 @@ links:
   - target: ../model/who-heat.yml
     relationship: parameter-of
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-walking-runs-2026.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

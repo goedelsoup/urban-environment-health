@@ -35,8 +35,16 @@ description: |
   [HEAT news and method pages](../../catalog/who-heat-online-tool-news-and-method-pages.md).
   So the version gap between tool and methods text is one of interface, not of the walking
   method, as far as the tool documents itself. [inference]
-  [open] The values the calculator applies when it runs were not observed, only the pages
-  that describe them.
+  Run on 2026-10-21 for walking alone, the calculator applies RR 0.886, not the rounded 0.89:
+  at 168 minutes a week it removes 11.4% of deaths. The reduction is linear in volume, twice
+  the reference giving twice the benefit, and stops at 30%. The cap is on the reduction and
+  bites between 434 and 448 minutes a week, so below the 460 minutes the pages give, which
+  follow from 0.89. Build-up is 0 years in a single-case run and 5 years at 20% a year in a
+  two-case run, as the 2024 methods say; values are discounted at 5% from the first year.
+  [verified] Source:
+  [HEAT calculator runs](../../catalog/who-heat-calculator-walking-runs-2026.md).
+  [open] Whether the calculator follows its pages for cycling, e-biking and the
+  air-pollution-adjusted RR; only the walking physical-activity path was run.
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
@@ -68,6 +76,8 @@ links:
   - target: ../../catalog/who-heat-online-tool-versions.md
     relationship: cites
   - target: ../../catalog/who-heat-online-tool-news-and-method-pages.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-walking-runs-2026.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
