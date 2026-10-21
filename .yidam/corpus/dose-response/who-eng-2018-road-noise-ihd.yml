@@ -23,6 +23,12 @@ description: |
   [Pyko et al. 2023](../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md).
   So on that evidence the log-linear form holds above about 55 dB and overstates below it.
   [inference]
+  The 2023 Umbrella+ update of this review pools this 1.08 with four later cohorts and gets
+  1.041 (1.023–1.059); the EU adopted this review's relations in Annex III of the Environmental
+  Noise Directive in 2020. [verified] Source:
+  [Engelmann et al. 2023](../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md).
+  So the update supersedes this estimate, which is kept because the guideline and the
+  directive's annex rest on it. [inference]
 properties:
   functional_form: log-linear
   relative_risk: 1.08
@@ -48,6 +54,8 @@ links:
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md
     relationship: cites
   - target: ../dose-response.ont.yml
     relationship: instance-of

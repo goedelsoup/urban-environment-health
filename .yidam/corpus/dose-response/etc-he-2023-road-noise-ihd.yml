@@ -1,0 +1,53 @@
+class: dose-response
+label: Umbrella+ 2023 — road traffic noise and ischaemic heart disease incidence
+description: |
+  The relative risk of incident ischaemic heart disease per 10 dB Lden of road traffic noise,
+  from the Umbrella+ review the European Topic Centre on Human Health and the Environment made
+  for the EEA's noise burden method: RR 1.041 (95% CI 1.023–1.059), random-effects REML.
+  [verified] It updates WHO's 2018 estimate rather than replacing its studies: the WHO pooled
+  1.080 (1.012–1.152) enters as one row weighted 7.3%, beside the nine-cohort Nordic pool
+  (1.030, 13.9%), the Danish nationwide cohort of 2.5 million adults (1.052, 16.0%), UK
+  Biobank (1.020, 13.0%) and a UK primary-care cohort (0.996, 1.6%). Heterogeneity is moderate,
+  I² 47%, and using air-pollution-adjusted estimates gives 1.04 (1.02–1.05). The evidence is
+  rated high. [verified] Source:
+  [Engelmann et al. 2023](../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md),
+  version 3 of June 2025, an agency technical report rather than a journal paper.
+  The pooled estimates are linear per 10 dB, and the report names no exposure range for the
+  1.041. Its contributing cohorts show risk above 1 from 45 dB (Danish) and 55 dB (Nordic);
+  for its own cardiovascular function the report proposes counting risk from 45 dB Lden.
+  [verified]
+  The report does not show that studies in both the WHO pool and the Nordic pool were counted
+  once; the WHO row is its published value, unchanged. If some are counted twice, removing
+  them would shrink the weight of the 1.08 row, so the pooled value would if anything fall.
+  [inference] The form is held as log-linear, as for the WHO estimate; the report pools ratios
+  per 10 dB without naming a form. [inference]
+  This replaces the WHO 2018 estimate as the current one: it includes it, adds four cohorts
+  with more than 3 million people at better-resolved exposures, and comes from the evidence
+  process the EEA burden method draws on. [inference]
+properties:
+  functional_form: log-linear
+  relative_risk: 1.041
+  ci_lower: 1.023
+  ci_upper: 1.059
+  increment: 10
+  increment_unit: dB Lden
+  exposure_range: not stated by the report; the pooled estimates are linear per 10 dB
+  averaging_period: annual
+  counterfactual: none named for IHD; 45 dB Lden is proposed for all cardiovascular disease
+  standing: verified
+links:
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: takes-dose-of
+    claim_tag: inference
+    source: engelmann-2023-etc-he-noise-hra-umbrella-review
+  - target: ../health-outcome/ischaemic-heart-disease-incidence.yml
+    relationship: predicts-risk-of
+    claim_tag: inference
+    source: engelmann-2023-etc-he-noise-hra-umbrella-review
+  - target: who-eng-2018-road-noise-ihd.yml
+    relationship: supersedes
+    claim_tag: inference
+  - target: ../../catalog/engelmann-2023-etc-he-noise-hra-umbrella-review.md
+    relationship: cites
+  - target: ../dose-response.ont.yml
+    relationship: instance-of
