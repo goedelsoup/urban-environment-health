@@ -4,6 +4,9 @@ description: |
   The relative risk of all-cause mortality for regular cycling at the reference volume in [WHO
   HEAT](../model/who-heat.yml): 0.90, CI 0.87–0.94. [verified]
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9.2 and Table 1, p. 30.
+  The online calculator, run 2026-10-21, applies 0.903, the unrounded value its RR page gives,
+  and 0.899 when the air-pollution module is on. [verified] Source:
+  [HEAT cycling, e-bike and air-pollution runs](../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md).
 properties:
   symbol: RR_cycling
   value: 0.9
@@ -15,6 +18,8 @@ links:
   - target: ../model/who-heat.yml
     relationship: parameter-of
   - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
