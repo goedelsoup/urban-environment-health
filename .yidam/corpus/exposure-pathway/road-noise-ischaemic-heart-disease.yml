@@ -23,7 +23,9 @@ description: |
   Danish adults at 1.052 (1.045–1.060), UK Biobank at 1.020 and a small UK primary-care
   cohort; heterogeneity is moderate, and air-pollution-adjusted estimates give 1.04 again. The
   Danish risk is above 1 from 45 dB and significantly so from 50 dB. The update does not show
-  that studies in both the WHO and Nordic pools were counted once. For the European burden it
+  that studies in both the WHO and Nordic pools were counted once, and one Danish cohort is in
+  both. [verified] Re-pooled without either overlapping row the value stays at 3.8–4.4%; only
+  leaving out the Danish nationwide cohort brings it to 3.0%. [inference] For the European burden it
   proposes no IHD function at all, but one for all cardiovascular incidence, 3.2% per 10 dB of
   road noise from 45 dB Lden. Its authors read the smaller slope as older studies' high
   reference levels steepening it. [verified]
