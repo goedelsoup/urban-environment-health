@@ -19,6 +19,18 @@ description: |
   For a medium petrol or diesel car the Tier 2 defaults give 0.0045 g/km of tyre-wear PM2.5 and
   0.0048 of brake-wear PM2.5, which sum to the Tier 1 value. Below 40 km/h they become about
   0.0062 and 0.0080, so in urban driving brake wear is the larger of the two. [inference]
+  The Tier 2 factors held are each one vehicle class, the medium ICE passenger car. Tables 3-4,
+  3-6 and 3-8 give a row per segment (Mini, Small, Medium, Large) and powertrain (ICE, Hybrid,
+  PHEV, BEV), as well as two-wheelers, light-commercial and heavy-duty vehicles. Tier 1's
+  "Passenger cars" are "small or larger family cars", and its TSP factors equal the Medium ICE
+  rows: tyre and brake 0.0229 = 0.0107 + 0.0122, and road 0.0150. The chapter gives no fleet
+  shares and no fleet-weighted factor. [verified] Source:
+  [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), §3.2.1 and Tables 3-1 to 3-8.
+  So Tier 1's passenger-car value is the medium ICE car standing in for the fleet, and Tier 2
+  held here is the same car. Among ICE cars the Mini rows are 21–33% below Medium and the
+  Large rows 10–17% above, so a segment mix moves the value by less than that; a powertrain mix
+  can move brake wear far more, the medium BEV row being 0.0035 against 0.0122. The mix is a
+  scenario's to bring. [inference]
   The guidebook does not settle whether non-exhaust emissions match exhaust. One inventory it
   cites puts the three sources at 1.7% of the EU-15's PM2.5 emissions; another finds German tyre-wear PM10 alone
   comparable to diesel exhaust PM10. It attributes the spread to differing methods. [verified]

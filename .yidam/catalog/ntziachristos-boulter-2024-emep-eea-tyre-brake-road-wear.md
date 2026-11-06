@@ -61,6 +61,18 @@ skimmed.
   1's road surface wear factors are in "g km-1 vehicle-1", with Mj "average mileage driven per
   vehicle". The passenger-car Tier 1 TSP factor is 0.0150, the Tier 2 medium ICE car's value;
   times Table 3-9's fractions, 0.0150 gives 0.0075 PM10 and 0.0041 PM2.5, Tier 1's own values.
+- **Tier 2 rows are vehicle classes, not a fleet** (§3.2.1; §3.3.2, Tables 3-4 and 3-6; §3.3.3,
+  Table 3-8; re-read 2026-11-05). Each table has one row per class j: two-wheel vehicles;
+  passenger cars by powertrain (ICE, Hybrid, PHEV, BEV) and segment (Mini, Small, Medium,
+  Large; no Mini for PHEV or BEV); light-commercial vehicles N1-I and N1-II/III; heavy-duty
+  vehicles by equation. "A differentiation of emission factors among different segments of
+  passenger cars has been performed based on recent literature." Tyre TSP for ICE cars runs
+  0.0085, 0.0096, 0.0107, 0.0118 g/km from Mini to Large; brake 0.0082, 0.0102, 0.0122, 0.0143;
+  road 0.0105, 0.0127, 0.0150, 0.0174. Tier 1's class is "Passenger cars", which "are small or
+  larger family cars used mainly for the carriage of people". The Tier 1 tyre-and-brake TSP,
+  0.0229, is the Medium ICE tyre and brake sum (0.0107 + 0.0122), as the road TSP 0.0150 is the
+  Medium ICE road value. The chapter gives no fleet shares by segment or powertrain and no
+  fleet-weighted factor.
 - **The contribution to total emissions is unsettled** (§2.4). CEPMEIP (2003) put the three
   sources at 24.7% of TSP in the EU-15 but only 3.1% of PM10 and 1.7% of PM2.5. Rauterberg-Wulff
   (1999) put German tyre-wear PM10 at 56–98 kt a year against about 76 kt from diesel exhaust,
