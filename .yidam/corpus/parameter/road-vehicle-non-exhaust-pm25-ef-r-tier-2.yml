@@ -13,12 +13,6 @@ description: |
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Tables 3-2, 3-8 and 3-9.
   It is per vehicle-kilometre: the Tier 2 value is the Tier 1 per-vehicle factor, and only that
   reading keeps equation (9)'s units with Nj counting vehicles. [inference]
-  This is one row of Table 3-8, one vehicle class: the table gives each passenger-car segment and
-  powertrain its own row, with the other ICE segments at 0.0105 (Mini), 0.0127 (Small) and 0.0174 (Large) g/km.
-  [verified] Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-8.
-  So it describes a medium petrol or diesel car, not the passenger-car fleet; the other rows are
-  not held here, and a fleet value would weight the rows by a fleet mix the chapter does not
-  give. [inference]
 properties:
   symbol: EF_R
   parameter_set: Tier 2

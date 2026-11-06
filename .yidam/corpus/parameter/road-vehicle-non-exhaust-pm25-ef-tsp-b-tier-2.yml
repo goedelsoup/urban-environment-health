@@ -8,12 +8,6 @@ description: |
   It is per vehicle-kilometre: equation (2) multiplies it by the number of vehicles and the
   "mileage [km] driven by each vehicle" to give a total emission in grams. [verified]
   Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), §3.3.1.
-  This is one row of Table 3-6, one vehicle class: the table gives each passenger-car segment and
-  powertrain its own row, with the other ICE segments at 0.0082 (Mini), 0.0102 (Small) and 0.0143 (Large) g/km.
-  [verified] Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), Table 3-6.
-  So it describes a medium petrol or diesel car, not the passenger-car fleet; the other rows are
-  not held here, and a fleet value would weight the rows by a fleet mix the chapter does not
-  give. [inference]
 properties:
   symbol: "EF_TSP,B"
   parameter_set: Tier 2
