@@ -53,7 +53,7 @@ page numbers.
 - **The source of the RR** (§3.9.3, p.30). The common exposure is 11.25 MET-h/week. That is about 170
   minutes of walking at 4.0 METs, taken from the HEAT meta-analysis (Kelly et al. 2014).
 
-- **The cycling reference speed** (§3.9.3, p. 31; re-read 2026-11-05). "The reference volume of
+- **The cycling reference speed** (§3.9.2, pp. 30–31; re-read 2026-11-05). "The reference volume of
   cycling per person is calculated based on 100 minutes per week for 52 weeks per year at an
   estimated speed of 14 km/hour."
 - **Converting entered volumes** (§3.7, pp. 26–27; re-read 2026-11-05). The tool "converts these
@@ -62,7 +62,7 @@ page numbers.
   and frequency categories into days a year by their midpoints ("daily or almost daily" 5.5
   days a week × 52; "1–3 days per week" 2 days a week), then divided by 365 and multiplied by
   three all-mode trips per person per day times the average trip distance.
-- **Trip data** (§3.8.3, p. 28; re-read 2026-11-05). "In HEAT, trip or count data need to be
+- **Trip data** (§3.8.3, p. 29; re-read 2026-11-05). "In HEAT, trip or count data need to be
   combined with an estimate of average trip length", from user or travel surveys.
 - **Table 6, general defaults** (p. 46; re-read 2026-11-05). 3.0 trips (all modes) per person
   per day; average walking speed 5.3 km/h; average cycling speed 14.0 km/h; 1.3 km per walking
@@ -85,8 +85,7 @@ for claims.
 The §3.9.2 formula is mangled by text extraction ("1 – RR × ..."). Its operands are clear from
 the surrounding text, but the exact typography was not confirmed against the page image.
 Table 6 gives 5.3 km/h as the average walking speed, where §3.9.3 bases the walking reference
-volume on 4.8 km/hour; the text does not say which the conversions use. Page numbers for §3.7,
-§3.8.3 and Table 6 are printed ones as extracted, not checked against the page images.
+volume on 4.8 km/hour; the text does not say which the conversions use.
 
 ## Access constraints
 
