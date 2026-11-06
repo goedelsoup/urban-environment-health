@@ -3,8 +3,11 @@ label: CNOSSOS-EU rolling noise coefficient A_R, category 1, 8000 Hz
 description: |
   The [CNOSSOS-EU rolling noise emission](../source-term/cnossos-rolling-noise.yml) coefficient
   A_R (the level at the reference speed) for category 1 (light motor vehicles) in the 8000 Hz
-  octave band: 76.2. [verified] The table states no unit; L_WR is a sound power level in dB.
+  octave band: 76.2. [verified]
   Source: [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), Table F-1 as replaced.
+  The table states no unit. It is in dB re 10⁻¹² W: the act gives sound power levels in "[dB]
+  (re. 10⁻¹² W)" and calls L_WR "the sound power level for rolling noise". [inference]
+  Source: [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.1.1 and §2.2.2.
 properties:
   symbol: A_R
   value: 76.2
@@ -18,6 +21,8 @@ links:
   - target: ../source-term/cnossos-rolling-noise.yml
     relationship: parameter-of
   - target: ../../catalog/eu-2021-1226-cnossos-amendment.md
+    relationship: cites
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

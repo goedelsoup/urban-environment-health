@@ -26,8 +26,10 @@ HTML address for the same CELEX number captured only a stub page.
 The recitals, the articles, and the road traffic source section of the Annex (§2.2: §2.2.1 the
 traffic flow and vehicle categories, §2.2.2 the number and position of sources and the
 reference conditions, §2.2.3 rolling noise, and the propulsion noise formula), as text
-extracted from the PDF. The propagation, railway, industrial and aircraft sections were not
-read. References below are to sections of the Annex.
+extracted from the PDF. Re-read 2026-11-05: §2.1.1 with its list of noise parameters and
+units, the working-hours correction of §2.4.1, and the closing summation of §2.5.5
+(equation 2.5.11). The rest of the propagation section, and the railway, industrial and
+aircraft sections, were not read. References below are to sections of the Annex.
 
 ## What it establishes
 
@@ -51,6 +53,24 @@ read. References below are to sections of the Annex.
   and air temperature. The temperature correction makes rolling noise fall as temperature
   rises: it is K_m·(20 − τ), positive below 20 °C and negative above, with K_m 0.08 dB/°C for light
   vehicles and 0.04 dB/°C for heavy ones.
+- **Units** (§2.1.1, re-read 2026-11-05). The list of noise parameters gives the 'in situ'
+  sound power level of a point source, L_W, and its directional level per octave band,
+  L_W,i,dir, in "[dB] (re. 10–12 W)", and sound pressure levels in "[dB] (re. 2 10–5 Pa)", as
+  extracted (10⁻¹² W and 2·10⁻⁵ Pa). After equation 2.2.1, "LW′,m is expressed in dB (re. 10–12
+  W/m)"; equation 2.2.2's L_WR,i,m "is the sound power level for rolling noise". No unit is
+  printed for the coefficients themselves.
+- **A-weighting** (§2.1.1; §2.5.5, re-read 2026-11-05). Octave-band results are summed into
+  "the A-weighted long term average sound pressure level for the day, evening and night
+  period, as defined in Annex I and referred to in Art. 5 of Directive 2002/49/EC", with "Ai
+  denotes the A-weighting correction according to IEC 61672-1" (equation 2.1.1). The
+  propagation section closes on the same sum at the receiver, L_Aeq,LT = 10·lg Σ
+  10^((L_tot,LT,i + AWC_f,i)/10) (equation 2.5.11), "the long-term A-weighted sound pressure
+  level at the receiver point on a specific reference time interval (e.g. day or evening, or
+  night ...)". The weighting is applied to receiver levels, not to source sound power.
+- **The periods** (§2.4.1, re-read 2026-11-05). The only durations given are an example in the
+  industrial working-hours correction: "(e.g. day is 12 hours, evening is 4 hours, night is 8
+  hours)". How the three period levels combine into Lden is left to Annex I of Directive
+  2002/49/EC, which was not read.
 - **Propulsion noise**. L_WP = A_P + B_P·(v_m − v_ref)/v_ref + ΔL_WP (2.2.11), with v_ref = 70 km/h;
   the corrections are for road surface, gradient and acceleration.
 
@@ -62,10 +82,12 @@ read. References below are to sections of the Annex.
 - **That a map was made with it.** The directive prescribes a method. It says nothing about
   whether any member state's strategic noise maps follow it.
 - **Accuracy.** The text does not report how far computed levels agree with measurements.
+- **Lden.** The Annex computes period levels; the Lden formula, with its evening and night
+  weightings and period lengths, is in Annex I of Directive 2002/49/EC, not here.
 
 ## What else it holds, unread
 
-The propagation method (§2.5), the railway, industrial and aircraft source sections, the
+The propagation method (§2.5) up to its closing summation, the railway, industrial and aircraft source sections, the
 assessment of the number of people exposed, and the appendices. A corrigendum (CELEX
 32015L0996R(01)) appears in the archive's index of the address and was not read.
 
