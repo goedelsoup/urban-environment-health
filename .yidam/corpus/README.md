@@ -85,9 +85,9 @@ Sorted by: kind, then alphabetically.
 | [cnossos-rolling-noise-v-ref.yml](parameter/cnossos-rolling-noise-v-ref.yml) | parameter | CNOSSOS-EU rolling noise reference speed v_ref | 3 | 1v / 0i / 0o | — | 21 |
 | [road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml](parameter/road-vehicle-non-exhaust-pm25-ef-pm25-road-tier-1.yml) | parameter | EMEP/EEA Tier 1 PM2.5 factor, road surface wear, passenger cars | 3 | 1v / 0i / 0o | — | 23 |
 | [road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml](parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml) | parameter | EMEP/EEA Tier 1 PM2.5 factor, tyre and brake wear, passenger cars | 3 | 1v / 0i / 0o | — | 23 |
-| [road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, road surface wear, medium ICE passenger car | 3 | 3v / 1i / 0o | — | 31 |
-| [road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, brake wear, medium ICE passenger car | 3 | 2v / 0i / 0o | — | 26 |
-| [road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, tyre wear, medium ICE passenger car | 3 | 2v / 0i / 0o | — | 26 |
+| [road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, road surface wear, medium ICE passenger car | 3 | 4v / 2i / 0o | — | 37 |
+| [road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, brake wear, medium ICE passenger car | 3 | 3v / 1i / 0o | — | 32 |
+| [road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml) | parameter | EMEP/EEA Tier 2 TSP factor, tyre wear, medium ICE passenger car | 3 | 3v / 1i / 0o | — | 32 |
 | [road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, brake wear | 3 | 1v / 0i / 0o | — | 21 |
 | [road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, road surface wear | 3 | 1v / 0i / 0o | — | 21 |
 | [road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-f-t-pm25-tier-2.yml) | parameter | EMEP/EEA Tier 2 PM2.5 mass fraction, tyre wear | 3 | 1v / 0i / 0o | — | 21 |
@@ -121,7 +121,7 @@ Sorted by: kind, then alphabetically.
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 4i / 2o | 0v / 1i / 0o | 43 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
-| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 60 |
+| [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 6v / 7i / 0o | 0v / 1i / 0o | 72 |
 <!-- /REGEN -->
 
 ## Semantic index status
