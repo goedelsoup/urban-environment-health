@@ -96,6 +96,16 @@ description: |
   only. [inference]
   [open] A process attribution of the air heat island in European cities, and how much
   pavement albedo in particular adds once canyon geometry is counted, are not held.
+  No relative risk per degree is held for this pathway. Both dose-responses held are curves:
+  risk is relative to a city's own minimum-mortality temperature, a percentile of its
+  temperatures, over a 21-day lag in Gasparrini et al. 2015 and a lag in Masselot et al.'s
+  unread appendix. [verified] Source:
+  [Gasparrini et al. 2015](../../catalog/gasparrini-2015-temperature-attributable-mortality.md);
+  [Masselot et al. 2023](../../catalog/masselot-2023-european-cities-temperature-mortality.md).
+  So a per-degree magnitude with a single threshold and lag would be a linearisation this
+  corpus has not made, and the pathway's magnitude stays the modelled share of summer deaths.
+  [inference] No relation from a surface's albedo to air temperature is held either; see the
+  albedo term. [inference]
 properties:
   chain: |
     Surface materials and cover (land-cover owner [open]) → less evaporation by day, and heat

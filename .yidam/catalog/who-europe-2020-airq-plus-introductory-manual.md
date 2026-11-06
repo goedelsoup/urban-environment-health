@@ -22,8 +22,9 @@ that "require increasing levels of expertise". It does not state the software's 
 
 ## What was read
 
-The front matter, the overview, the PM2.5 long-term adult-mortality example and its results
-(pp. 10–11), and the note on integrated exposure–response (IER) functions (p. 19), as text
+The front matter, the overview (p. 1), the colour-coded data-entry fields (p. 4), the sample data
+files (pp. 6–8), the PM2.5 long-term adult-mortality example and its results (pp. 9–11), the
+interim-target example (p. 21), and the note on integrated exposure–response (IER) functions (p. 19), as text
 extracted from the PDF. The companion *AirQ+: burden of disease due to air pollution manual*
 (WHO/EURO:2020-1560-41311-56213) was searched for the risk equations and does not print them;
 it is not catalogued.
@@ -41,6 +42,22 @@ it is not catalogued.
 - **The example's inputs** (p. 10). Adults aged 30 and over; natural-cause mortality incidence
   939.73 per 100 000; "the default relative risk values for all-cause mortality: 1.062 (95% CI:
   1.040–1.083)", from the meta-analysis of 13 cohorts by Hoek et al. 2013.
+- **Who is counted** (pp. 9–10). The example's population is adults aged 30 and over: "AirQ+
+  uses the total number of adults (≥ 30 years) exposed to the pollutant, a value the user enters
+  when creating a new Impact Analysis" (footnote 6), and "AirQ+ does not use the total population
+  for the analysis". The population at risk can be entered as a number or as a percentage
+  (footnote 8); the interim-target example enters "100% (default value)" (p. 21).
+- **Baseline incidence is entered, not supplied** (pp. 9–10). The example lists the incidence,
+  939.73 per 100 000, among the data to "enter", while the relative risk and cut-off are "the
+  default" values. The manual names no incidence database.
+- **Mandatory fields** (p. 4). "Mandatory fields must be filled for AirQ+ computations. When a new
+  analysis is created, mandatory fields contain correct default data. For example, the
+  concentration mean value is initially set to zero."
+- **Sample data are for testing** (pp. 6–8). The CityData, life-table and multiple-area files
+  are sample data; the age-group file is by five-year bands, for example "30;34;4234400;3344".
+- **Where the defaults come from** (p. 1). "The software uses default values based on the
+  scientific evidence on health effects from ambient air pollution that mainly comes from
+  studies conducted in western Europe and North America."
 - **How uncertainty is carried** (p. 11). "The values in the Lower and Upper columns correspond
   to the estimates calculated with, respectively, the lower and upper confidence interval limits
   of the relative risk."
@@ -52,12 +69,16 @@ it is not catalogued.
 - **The equations.** Neither the relative-risk scaling with concentration nor the attributable
   proportion formula is printed in what was read.
 - **The concentration increment of the default RR.** The example does not state it.
+- **A default baseline incidence or population.** None is given; both are the user's.
+- **A route from emissions to concentration.** The manual takes concentrations as entered (a
+  mean value or a frequency distribution) and describes no dispersion or intake-fraction step.
 - **A cut-off for the 2021 guidelines.** The manual predates the 2021 WHO AQG and names only the
   2005 value.
 
 ## What else it holds, unread
 
-Installation, the data-entry windows, the ozone and other worked examples, and the glossary
+Installation, the window-by-window walkthrough beyond the PM2.5 examples, the ozone and other
+worked examples, and the glossary
 inside the software that the manual refers to.
 
 ## Defects
