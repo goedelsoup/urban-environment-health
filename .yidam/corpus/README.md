@@ -35,7 +35,7 @@ Sorted by: kind, then alphabetically.
 | [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 9 | 6v / 6i / 1o | 0v / 1i / 0o | 76 |
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
-| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 24 | 20v / 22i / 2o | 0v / 6i / 0o | 261 |
+| [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 25 | 20v / 23i / 2o | 0v / 6i / 0o | 273 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 17 | 13v / 14i / 2o | 0v / 4i / 0o | 182 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 10v / 11i / 3o | 0v / 5i / 0o | 148 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 10 | 8v / 8i / 1o | 0v / 3i / 0o | 91 |
@@ -55,22 +55,30 @@ Sorted by: kind, then alphabetically.
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
 | [asphalt-pavement-albedo-solar-reflectance-seven-years.yml](parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml) | parameter | Conventional asphalt solar reflectance after seven years | 3 | 1v / 0i / 0o | — | 21 |
-| [cnossos-rolling-noise-a-r-1000hz.yml](parameter/cnossos-rolling-noise-a-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 1000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-125hz.yml](parameter/cnossos-rolling-noise-a-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 125 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-2000hz.yml](parameter/cnossos-rolling-noise-a-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 2000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-250hz.yml](parameter/cnossos-rolling-noise-a-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 250 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-4000hz.yml](parameter/cnossos-rolling-noise-a-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 4000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-500hz.yml](parameter/cnossos-rolling-noise-a-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 500 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-63hz.yml](parameter/cnossos-rolling-noise-a-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 63 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-a-r-8000hz.yml](parameter/cnossos-rolling-noise-a-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 8000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-1000hz.yml](parameter/cnossos-rolling-noise-b-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 1000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-125hz.yml](parameter/cnossos-rolling-noise-b-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 125 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-2000hz.yml](parameter/cnossos-rolling-noise-b-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 2000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-250hz.yml](parameter/cnossos-rolling-noise-b-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 250 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-4000hz.yml](parameter/cnossos-rolling-noise-b-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 4000 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-500hz.yml](parameter/cnossos-rolling-noise-b-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 500 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-63hz.yml](parameter/cnossos-rolling-noise-b-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 63 Hz | 3 | 1v / 0i / 0o | — | 23 |
-| [cnossos-rolling-noise-b-r-8000hz.yml](parameter/cnossos-rolling-noise-b-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 8000 Hz | 3 | 1v / 0i / 0o | — | 23 |
+| [cnossos-rolling-noise-a-r-1000hz.yml](parameter/cnossos-rolling-noise-a-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 1000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-125hz.yml](parameter/cnossos-rolling-noise-a-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 125 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-2000hz.yml](parameter/cnossos-rolling-noise-a-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 2000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-250hz.yml](parameter/cnossos-rolling-noise-a-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 250 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-4000hz.yml](parameter/cnossos-rolling-noise-a-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 4000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-500hz.yml](parameter/cnossos-rolling-noise-a-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 500 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-63hz.yml](parameter/cnossos-rolling-noise-a-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 63 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-a-r-8000hz.yml](parameter/cnossos-rolling-noise-a-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient A_R, category 1, 8000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-awc-1000hz.yml](parameter/cnossos-rolling-noise-awc-1000hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 1000 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-125hz.yml](parameter/cnossos-rolling-noise-awc-125hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 125 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-2000hz.yml](parameter/cnossos-rolling-noise-awc-2000hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 2000 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-250hz.yml](parameter/cnossos-rolling-noise-awc-250hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 250 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-4000hz.yml](parameter/cnossos-rolling-noise-awc-4000hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 4000 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-500hz.yml](parameter/cnossos-rolling-noise-awc-500hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 500 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-63hz.yml](parameter/cnossos-rolling-noise-awc-63hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 63 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-awc-8000hz.yml](parameter/cnossos-rolling-noise-awc-8000hz.yml) | parameter | CNOSSOS-EU A-weighting correction AWC, 8000 Hz | 4 | 2v / 1i / 0o | — | 29 |
+| [cnossos-rolling-noise-b-r-1000hz.yml](parameter/cnossos-rolling-noise-b-r-1000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 1000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-125hz.yml](parameter/cnossos-rolling-noise-b-r-125hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 125 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-2000hz.yml](parameter/cnossos-rolling-noise-b-r-2000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 2000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-250hz.yml](parameter/cnossos-rolling-noise-b-r-250hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 250 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-4000hz.yml](parameter/cnossos-rolling-noise-b-r-4000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 4000 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-500hz.yml](parameter/cnossos-rolling-noise-b-r-500hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 500 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-63hz.yml](parameter/cnossos-rolling-noise-b-r-63hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 63 Hz | 4 | 1v / 1i / 0o | — | 28 |
+| [cnossos-rolling-noise-b-r-8000hz.yml](parameter/cnossos-rolling-noise-b-r-8000hz.yml) | parameter | CNOSSOS-EU rolling noise coefficient B_R, category 1, 8000 Hz | 4 | 1v / 1i / 0o | — | 28 |
 | [cnossos-rolling-noise-k-m.yml](parameter/cnossos-rolling-noise-k-m.yml) | parameter | CNOSSOS-EU rolling noise temperature coefficient K_m, category 1 | 3 | 1v / 0i / 0o | — | 22 |
 | [cnossos-rolling-noise-source-height.yml](parameter/cnossos-rolling-noise-source-height.yml) | parameter | CNOSSOS-EU road vehicle source height | 3 | 1v / 0i / 0o | — | 21 |
 | [cnossos-rolling-noise-tau-ref.yml](parameter/cnossos-rolling-noise-tau-ref.yml) | parameter | CNOSSOS-EU reference air temperature τ_ref | 3 | 1v / 0i / 0o | — | 20 |
@@ -104,7 +112,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 2v / 1i / 0o | — | 29 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 40 |
-| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 4v / 4i / 0o | 1v / 0i / 0o | 48 |
+| [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 60 |
 <!-- /REGEN -->
 
