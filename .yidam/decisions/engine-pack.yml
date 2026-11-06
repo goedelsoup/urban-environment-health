@@ -117,8 +117,16 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  At b8fc37d the run exports 2 models, 3 source terms, 7 parameter sets, 58 parameters,
-  4 effects, 1 scenario and 1 fixture. Omitted: 0 parameters, 0 models, 0 source terms.
+  At 2d04b46 the run exports 2 models, 3 source terms, 7 parameter sets, 65 parameters,
+  4 effects, 1 scenario and 1 fixture. Omitted: 1 parameter, 0 models, 0 source terms.
+  New are WHO HEAT's cycling reference volume (100 min/week), benefit cap (45%), cap volume
+  (447 min/week), age band (20–64) and speed (14 km/h), all verified in kahlmeier-2017, and
+  AirQ+'s adult lower age (30 yr), verified in who-europe-2020. The omitted parameter is the
+  4.1 km cycling trip distance, whose unit km/trip has no engine unit. The run at 1729a39
+  also omitted the three Tier 2 TSP factors: a paragraph added to each moved its value more
+  than 600 bytes from its first [verified] line, and the paragraph was moved to the source
+  term (2d04b46).
+  At b8fc37d the run exported 7 sets and 58 parameters, and omitted none.
   The CNOSSOS-EU A_R and B_R, omitted until then as unstated (Table F-1 gives no unit), go out
   as [inference] in dB, in a set eu-2021 named from the amending act, with the eight A-weighting
   corrections, verified in dB, beside them.
