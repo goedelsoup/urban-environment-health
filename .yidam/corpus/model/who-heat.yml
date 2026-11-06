@@ -14,6 +14,19 @@ description: |
   Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md).
   The cap is an advisory-group decision informed by inspecting the meta-analyses, not a fitted
   estimate. [verified]
+  Cycling applies to ages 20–64 at a reference of 100 minutes a week (at 14 km/h) and is capped
+  at a 45% risk reduction, which is reached at 447 minutes a week. [verified] Source:
+  [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9 and Table 1.
+  Volumes enter per person per day, as a duration, distance, trip count, frequency, mode share
+  or step count, and are converted with defaults by mode: speeds (cycling 14 km/h) between
+  duration and distance, and average trip distances (4.1 km per bicycle trip, 1.3 per walking
+  trip) from trips to distance. Trip or count data "need to be combined with an estimate of
+  average trip length". Its one default trip count, three trips a day in all modes, turns a
+  frequency answer ("one to three days per week") into distance. [verified] Source:
+  [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md), §3.7–3.8 and Table 7.
+  So HEAT holds no default number of bicycle trips a week: a trip count, and the days it is
+  made on, are the scenario's, and by default the tool turns one bicycle trip into about 17.6
+  minutes. [inference]
   The 2024 update keeps all of it for walking: RR 0.89 at 168 minutes a week, ages 20–74, the
   30% cap at 460 minutes a week, and the five-year build-up. It changes the walking reference
   speed, now 5.3 km/hour. It prints the formula as 1 – RR × (local / reference volume), but its

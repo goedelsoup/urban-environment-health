@@ -1,0 +1,23 @@
+class: parameter
+label: WHO HEAT cycling reference speed
+description: |
+  The cycling speed [WHO HEAT](../model/who-heat.yml)'s reference volume assumes, and its default for converting between
+  duration and distance: 14 km/hour. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9.2, pp. 30–31, and Table 6, p. 46.
+  The 2024 update keeps it. [verified] Source: [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md), §3.10.2, p. 45, and Table 7, p. 62.
+properties:
+  symbol: cycling_speed
+  value: 14
+  unit: km/hour
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-europe-2024-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
