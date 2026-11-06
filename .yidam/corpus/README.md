@@ -51,7 +51,7 @@ Sorted by: kind, then alphabetically.
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 3v / 3i / 0o | 0v / 3i / 0o | 45 |
-| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 12v / 1i / 1o | 2v / 1i / 0o | 94 |
+| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 14v / 2i / 1o | 2v / 1i / 0o | 107 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
 | [asphalt-pavement-albedo-solar-reflectance-seven-years.yml](parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml) | parameter | Conventional asphalt solar reflectance after seven years | 3 | 1v / 0i / 0o | — | 21 |
@@ -101,15 +101,22 @@ Sorted by: kind, then alphabetically.
 | [road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
 | [who-airq-plus-cut-off-pm25-default.yml](parameter/who-airq-plus-cut-off-pm25-default.yml) | parameter | WHO AirQ+ default PM2.5 cut-off value | 3 | 1v / 0i / 0o | — | 21 |
 | [who-airq-plus-rr-all-cause-pm25-default.yml](parameter/who-airq-plus-rr-all-cause-pm25-default.yml) | parameter | WHO AirQ+ default all-cause mortality relative risk for PM2.5 | 4 | 3v / 1i / 0o | — | 29 |
+| [who-heat-age-lower-cycling.yml](parameter/who-heat-age-lower-cycling.yml) | parameter | WHO HEAT cycling age band, lower bound | 3 | 1v / 0i / 0o | — | 19 |
 | [who-heat-age-lower-walking.yml](parameter/who-heat-age-lower-walking.yml) | parameter | WHO HEAT walking age band, lower bound | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-age-upper-cycling.yml](parameter/who-heat-age-upper-cycling.yml) | parameter | WHO HEAT cycling age band, upper bound | 3 | 1v / 0i / 0o | — | 19 |
 | [who-heat-age-upper-walking.yml](parameter/who-heat-age-upper-walking.yml) | parameter | WHO HEAT walking age band, upper bound | 3 | 1v / 0i / 0o | — | 20 |
+| [who-heat-benefit-cap-cycling.yml](parameter/who-heat-benefit-cap-cycling.yml) | parameter | WHO HEAT cycling benefit cap | 3 | 2v / 0i / 0o | — | 21 |
 | [who-heat-benefit-cap-walking.yml](parameter/who-heat-benefit-cap-walking.yml) | parameter | WHO HEAT walking benefit cap | 3 | 2v / 0i / 0o | — | 21 |
 | [who-heat-build-up-years.yml](parameter/who-heat-build-up-years.yml) | parameter | WHO HEAT build-up time to full effect | 4 | 2v / 0i / 0o | — | 27 |
+| [who-heat-cap-volume-cycling.yml](parameter/who-heat-cap-volume-cycling.yml) | parameter | WHO HEAT cycling volume at the cap | 4 | 2v / 1i / 0o | — | 28 |
 | [who-heat-cap-volume-walking.yml](parameter/who-heat-cap-volume-walking.yml) | parameter | WHO HEAT walking volume at the cap | 4 | 2v / 1i / 0o | — | 28 |
+| [who-heat-cycling-speed.yml](parameter/who-heat-cycling-speed.yml) | parameter | WHO HEAT cycling reference speed | 4 | 2v / 0i / 0o | — | 23 |
+| [who-heat-reference-volume-cycling.yml](parameter/who-heat-reference-volume-cycling.yml) | parameter | WHO HEAT cycling reference volume | 4 | 2v / 0i / 0o | — | 23 |
 | [who-heat-reference-volume-walking.yml](parameter/who-heat-reference-volume-walking.yml) | parameter | WHO HEAT walking reference volume | 3 | 1v / 0i / 0o | — | 21 |
 | [who-heat-rr-cycling.yml](parameter/who-heat-rr-cycling.yml) | parameter | WHO HEAT cycling relative risk | 4 | 2v / 0i / 0o | — | 25 |
 | [who-heat-rr-walking.yml](parameter/who-heat-rr-walking.yml) | parameter | WHO HEAT walking relative risk | 5 | 3v / 0i / 0o | — | 28 |
-| [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 2v / 1i / 0o | — | 29 |
+| [who-heat-trip-distance-cycling.yml](parameter/who-heat-trip-distance-cycling.yml) | parameter | WHO HEAT default distance per bicycle trip | 4 | 2v / 1i / 0o | — | 27 |
+| [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 3v / 1i / 0o | — | 32 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 40 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
