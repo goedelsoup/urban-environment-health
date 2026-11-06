@@ -1,11 +1,11 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 1729a39b49437ec94660386c2a140c65fa85906d
+input_commit: 2d04b4626de614d094e28dcb1c3170f2789b720a
 exported:
   models: 2
   source_terms: 3
   parameter_sets: 7
-  parameters: 62
+  parameters: 65
   scenarios: 1
   fixtures: 1
   effects: 4
@@ -22,16 +22,9 @@ source_terms:
   - source_term: source-term/road-vehicle-non-exhaust-pm25.yml
     sets: [tier-1, tier-2]
 omitted_parameter_reasons:
-  "no [verified] within 600 bytes of its value": 3
   "unit 'km/trip' has no engine unit": 1
 omitted_models: []
 omitted_source_terms: []
 omitted_parameters:
-  - node: parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml
-    reason: "no [verified] within 600 bytes of its value"
-  - node: parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml
-    reason: "no [verified] within 600 bytes of its value"
-  - node: parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml
-    reason: "no [verified] within 600 bytes of its value"
   - node: parameter/who-heat-trip-distance-cycling.yml
     reason: "unit 'km/trip' has no engine unit"
