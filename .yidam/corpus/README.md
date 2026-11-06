@@ -36,8 +36,8 @@ Sorted by: kind, then alphabetically.
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 5 | 2v / 4i / 1o | 0v / 2i / 0o | 40 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 25 | 20v / 23i / 2o | 0v / 6i / 0o | 273 |
-| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 17 | 13v / 14i / 2o | 0v / 4i / 0o | 182 |
-| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 10v / 11i / 3o | 0v / 5i / 0o | 148 |
+| [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 18 | 14v / 15i / 2o | 0v / 4i / 0o | 192 |
+| [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 11v / 13i / 3o | 0v / 5i / 0o | 158 |
 | [walking-mortality-benefit.yml](exposure-pathway/walking-mortality-benefit.yml) | exposure-pathway | Walking and all-cause mortality — the active-travel benefit | 10 | 8v / 8i / 1o | 0v / 3i / 0o | 91 |
 | [chen-2022-elapse-traffic-pm25-mortality.yml](finding/chen-2022-elapse-traffic-pm25-mortality.yml) | finding | ELAPSE 2022 — traffic-source PM2.5 and natural-cause mortality, per microgram | 6 | 5v / 3i / 0o | 1v / 3i / 0o | 54 |
 | [elapse-2021-pm25-mortality.yml](finding/elapse-2021-pm25-mortality.yml) | finding | ELAPSE 2021 — PM2.5 and natural-cause mortality in eight European cohorts | 9 | 14v / 7i / 1o | 1v / 3i / 0o | 91 |
@@ -50,7 +50,7 @@ Sorted by: kind, then alphabetically.
 | [ischaemic-heart-disease-incidence.yml](health-outcome/ischaemic-heart-disease-incidence.yml) | health-outcome | Ischaemic heart disease incidence | 6 | 4v / 1i / 0o | 0v / 1i / 0o | 34 |
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
-| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 3v / 3i / 0o | 0v / 3i / 0o | 45 |
+| [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 54 |
 | [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 14v / 2i / 1o | 2v / 1i / 0o | 107 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
@@ -99,6 +99,7 @@ Sorted by: kind, then alphabetically.
 | [road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-40-to-90-slope-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, slope from 40 to 90 km/h | 3 | 1v / 1i / 0o | — | 26 |
 | [road-vehicle-non-exhaust-pm25-s-t-v-above-90-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-above-90-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, above 90 km/h | 3 | 2v / 0i / 0o | — | 24 |
 | [road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml](parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml) | parameter | EMEP/EEA Tier 2 speed correction for tyre wear, below 40 km/h | 3 | 1v / 0i / 0o | — | 22 |
+| [who-airq-plus-age-lower-adults.yml](parameter/who-airq-plus-age-lower-adults.yml) | parameter | WHO AirQ+ adult population lower age, PM2.5 long-term mortality | 3 | 1v / 1i / 0o | — | 24 |
 | [who-airq-plus-cut-off-pm25-default.yml](parameter/who-airq-plus-cut-off-pm25-default.yml) | parameter | WHO AirQ+ default PM2.5 cut-off value | 3 | 1v / 0i / 0o | — | 21 |
 | [who-airq-plus-rr-all-cause-pm25-default.yml](parameter/who-airq-plus-rr-all-cause-pm25-default.yml) | parameter | WHO AirQ+ default all-cause mortality relative risk for PM2.5 | 4 | 3v / 1i / 0o | — | 29 |
 | [who-heat-age-lower-cycling.yml](parameter/who-heat-age-lower-cycling.yml) | parameter | WHO HEAT cycling age band, lower bound | 3 | 1v / 0i / 0o | — | 19 |
@@ -118,7 +119,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-trip-distance-cycling.yml](parameter/who-heat-trip-distance-cycling.yml) | parameter | WHO HEAT default distance per bicycle trip | 4 | 2v / 1i / 0o | — | 27 |
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 3v / 1i / 0o | — | 32 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 40 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 3v / 4i / 2o | 0v / 1i / 0o | 43 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 60 |
 <!-- /REGEN -->
