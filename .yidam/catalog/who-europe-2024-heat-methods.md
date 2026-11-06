@@ -26,7 +26,9 @@ WHO IRIS served it on 6 February 2026.
 ## What was read
 
 As text extracted from the snapshot: the abstract, §1.2.2 (epidemiological literature, printed
-p. 7), §3.10 with Table 1 (pp. 44–45), Table 7 of §3.14.1 (p. 62) and the assumptions on p. 79.
+p. 7), §3.10 with Table 1 (pp. 44–45), Table 7 of §3.14.1 (p. 62) and the assumptions on p. 79;
+on 2026-11-05, the data requirements and conversions of §3.7 and §3.8 (pp. 37–40) and all of
+Table 7.
 Page 45 was also checked as an image. Page references below are printed page numbers.
 
 ## What it establishes
@@ -51,6 +53,22 @@ Page 45 was also checked as an image. Page references below are printed page num
   RR: 100 minutes of cycling a week gives 10%, a third as much about 3%, twice as much 20%.
 - **E-biking** (§3.10, p. 44; Table 1). New since 2017: the cycling RR at 5.5 METs, a
   124 min/week reference, capped at 45% (554 minutes).
+
+- **Volume per person per day** (§3.7 and §3.8, pp. 37–40; read 2026-11-05). "HEAT requires
+  volume data to be inserted as per person and day", and accepts duration, distance, trips
+  ("such as two bicycle trips per day"), frequency, mode share or steps, converting them as the
+  2017 edition does: trips into distance by "average trip distances by mode of transport",
+  duration and distance by average speeds, frequency categories into days a year by their
+  midpoints. "Trip or count data need to be combined with an estimate of average trip length"
+  (§3.8.4). Bike-share data are system trips a day, "multiplied by the average duration of
+  trips" (§3.8.5).
+- **The cycling reference speed** (§3.10.2, p. 45; read 2026-11-05). "The reference volume of
+  cycling per person is calculated based on 100 minutes per week for 52 weeks per year at an
+  estimated speed of 14 km/hour."
+- **Table 7, general defaults** (p. 62; read 2026-11-05). 3 trips (all modes) per person per
+  day; average cycling speed 14.0 km/h and e-biking 17.0 km/h; 1.3 km per walking trip and
+  4.1 km per bicycle trip; a 10-year time frame for the mean annual benefit; a 5% discount
+  rate.
 
 ## What it does not establish
 
