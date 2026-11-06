@@ -65,8 +65,13 @@ decision: |
       inference, not a unit written to fit the schema. The EMEP/EEA tyre and brake slopes go out
       this way, at [inference]. Asked by city-engine 2026-10-21, whose vehicles run free near
       72 km/h, inside both bands.
-    - Omitted with a named reason: unit `unstated` (the cited source states no unit) with no
-      per-km/h statement. An observed range is no longer omitted: it goes out as
+    - `unstated` is dB where the node states "It is in dB" instead, by the same rule. The
+      CNOSSOS-EU A_R and B_R go out this way, at [inference]: Table F-1 prints no unit, and
+      each node reads dB from the Annex's units for sound power levels (§2.1.1). B_R is dB per
+      unit of a dimensionless logarithm, so dB is its unit as the pack spells units. Asked by
+      city-engine three times, last 2026-11-05.
+    - Omitted with a named reason: unit `unstated` (the cited source states no unit) with
+      neither statement. An observed range is no longer omitted: it goes out as
       `observed-range`, never as uniform.
     - Source span: the parameter's own `value:` line, governed by the first description line
       carrying its tag within 600 bytes, cut through the tag.

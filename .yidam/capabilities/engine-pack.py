@@ -60,19 +60,19 @@ UNITS = {
     "minutes/week": "min/week",
 }
 
-# A unit the node writes that names no engine unit by itself, and the statement that makes it
+# A unit the node writes that names no engine unit by itself, and the statements that make it
 # one: `g/km` is g/(veh*km) only where the node says the figure is per vehicle, and `unstated`
-# is 1/(km/h) (city-engine 49565d1) only where the node says the coefficient is per km/h. The
-# node must hold the text, governed by a [verified] or [inference] tag, or the parameter is
-# omitted.
+# is 1/(km/h) (city-engine 49565d1) only where the node says the coefficient is per km/h, or dB
+# only where it says the coefficient is in dB. The node must hold the text, governed by a
+# [verified] or [inference] tag, or the parameter is omitted. The first statement found wins.
 STATED_UNITS = {
-    "g/km": ("g/(veh*km)", "It is per vehicle-kilometre"),
-    "unstated": ("1/(km/h)", "it is per km/h"),
+    "g/km": [("g/(veh*km)", "It is per vehicle-kilometre")],
+    "unstated": [("1/(km/h)", "it is per km/h"), ("dB", "It is in dB")],
 }
 
 # Units that are omitted for a reason more specific than having no engine unit.
 UNIT_REASONS = {
-    "unstated": "unit 'unstated': the cited source states no unit for it",
+    "unstated": "unit 'unstated': the cited source states no unit for it, and the node states none",
     "g/km": "unit 'g/km' with no per-vehicle statement on the node",
 }
 
@@ -400,11 +400,13 @@ def parameter(path, node):
     if raw_unit in STATED_UNITS:
         # The statement may carry either tag (decisions/engine-pack.yml). An [inference] one
         # makes the exported parameter [inference], whatever the node's standing.
-        engine_unit, phrase = STATED_UNITS[raw_unit]
-        for t in dict.fromkeys((tier, "inference")):
-            statement = src(path, phrase, following_tag(text, t, phrase))
-            if span_problem(statement, t) is None:
-                unit, stated, unit_tier = engine_unit, statement, t
+        for engine_unit, phrase in STATED_UNITS[raw_unit]:
+            for t in dict.fromkeys((tier, "inference")):
+                statement = src(path, phrase, following_tag(text, t, phrase))
+                if span_problem(statement, t) is None:
+                    unit, stated, unit_tier = engine_unit, statement, t
+                    break
+            if stated is not None:
                 break
     if unit is None:
         return None, UNIT_REASONS.get(raw_unit, f"unit {raw_unit!r} has no engine unit")
