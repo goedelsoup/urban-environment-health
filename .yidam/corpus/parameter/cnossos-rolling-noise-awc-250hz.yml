@@ -1,0 +1,29 @@
+class: parameter
+label: CNOSSOS-EU A-weighting correction AWC, 250 Hz
+description: |
+  The A-weighting correction AWC for the 250 Hz octave band, by which CNOSSOS-EU sums band
+  levels into an A-weighted level: −8.6 dB. [verified]
+  Source: [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), §2.5.5 as amended.
+  The act applies it to the long-term level at the receiver (equation 2.5.11), "according to
+  the international standard IEC 61672-1:2003". [verified] Source:
+  [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.5.5.
+  It is held on the [rolling noise emission](../source-term/cnossos-rolling-noise.yml) term
+  because it weights that term's octave bands; it is not a property of the source, and is the
+  same for every source the act covers. [inference]
+properties:
+  symbol: AWC
+  value: -8.6
+  unit: dB
+  distribution: point
+  basis: standard
+  octave_band_hz: 250
+  standing: verified
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: parameter-of
+  - target: ../../catalog/eu-2021-1226-cnossos-amendment.md
+    relationship: cites
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -188,6 +188,16 @@ description: |
   It has not been repeated in other people: the second report, 8% for noise and low income
   together, comes from the same imaging pool.
   The field's leading groups list physiological biomarkers as a priority, not a finding.
+  The propagation link of the chain, from sound power along a road to the Lden at a façade,
+  lies outside this pathway, as dispersion does for PM2.5. The
+  [CNOSSOS-EU term](../source-term/cnossos-rolling-noise.yml) holds the source's sound power and
+  the A-weighting, not the act's propagation method, which was not read; and no node holds the
+  Lden formula of Directive 2002/49/EC's Annex I. The
+  [Lden exposure](../exposure/road-traffic-noise-lden.yml) holds its 5 dB evening and 10 dB
+  night penalties, but not the period lengths:
+  [the CNOSSOS-EU directive](../../catalog/eu-2015-996-cnossos-eu-directive.md) gives 12, 4 and 8
+  hours only as an example. So a façade Lden is a scenario's to bring, from a strategic noise map or a
+  propagation model, not this corpus's to supply. [inference]
 properties:
   chain: |
     Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
@@ -224,6 +234,8 @@ links:
     relationship: quantified-by
     claim_tag: inference
   - target: ../../catalog/van-kempen-2018-noise-cardiometabolic-review.md
+    relationship: cites
+  - target: ../../catalog/eu-2015-996-cnossos-eu-directive.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
     relationship: cites

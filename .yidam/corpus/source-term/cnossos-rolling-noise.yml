@@ -27,6 +27,15 @@ description: |
   [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.1.1 and §2.2.1.
   Which range a mapping uses is left to the implementation, and the crossover above does not
   depend on it. [inference]
+  The act prints no unit for A_R or B_R. It gives sound power levels in dB re 10⁻¹² W and calls
+  L_WR the rolling-noise sound power level, so A_R is in dB and B_R in dB per unit of
+  lg(v_m/v_ref). [inference] Band levels are summed into an A-weighted level with corrections
+  the act tabulates in dB, from −26.2 at 63 Hz to +1.2 at 2 kHz; it applies them to the
+  levels at the receiver, after propagation (equation 2.5.11). [verified] Source:
+  [Directive (EU) 2015/996](../../catalog/eu-2015-996-cnossos-eu-directive.md), §2.1.1, §2.2.2
+  and §2.5.5; [Delegated Directive (EU) 2021/1226](../../catalog/eu-2021-1226-cnossos-amendment.md), §2.5.5 as amended.
+  Applied to the source bands instead, they give an A-weighted sound power, as the crossover
+  above does; that is a summary of the source, not the act's façade level. [inference]
 properties:
   emitted_quantity: sound power level (rolling)
   source_kind: rolling-noise
