@@ -1,11 +1,11 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: a4a940becc2654d33fc036aa5a6556d789ea114f
+input_commit: b8fc37d11bbfe49f335ac0d61c00ae2cc15a7865
 exported:
   models: 2
   source_terms: 3
-  parameter_sets: 6
-  parameters: 34
+  parameter_sets: 7
+  parameters: 58
   scenarios: 1
   fixtures: 1
   effects: 4
@@ -18,43 +18,10 @@ source_terms:
   - source_term: source-term/asphalt-pavement-albedo.yml
     sets: [epa-2012]
   - source_term: source-term/cnossos-rolling-noise.yml
-    sets: [eu-2015]
+    sets: [eu-2021, eu-2015]
   - source_term: source-term/road-vehicle-non-exhaust-pm25.yml
     sets: [tier-1, tier-2]
-omitted_parameter_reasons:
-  "unit 'unstated': the cited source states no unit for it": 16
+omitted_parameter_reasons: {}
 omitted_models: []
 omitted_source_terms: []
-omitted_parameters:
-  - node: parameter/cnossos-rolling-noise-a-r-1000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-125hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-2000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-250hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-4000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-500hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-63hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-a-r-8000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-1000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-125hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-2000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-250hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-4000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-500hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-63hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
-  - node: parameter/cnossos-rolling-noise-b-r-8000hz.yml
-    reason: "unit 'unstated': the cited source states no unit for it"
+omitted_parameters: []

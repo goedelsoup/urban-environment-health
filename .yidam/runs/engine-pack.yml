@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 23ed8f0f96e6b8d2d98cfb0bb80bf86d23376dd2751947c6fa06059da1341c8c
+input_state: a5611c55a1693c2d233e3cbf7bd857d9967fd2e5d66933948f00d35683b9fadb
 input:
-  commit: a4a940becc2654d33fc036aa5a6556d789ea114f
+  commit: b8fc37d11bbfe49f335ac0d61c00ae2cc15a7865
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -28,9 +28,9 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 923b7fa8f0830ca49c0b24757075824814d601eca05047752d6c0e2bb582d854
+    sha256: 8293f7330303c250dc8c6a973f535678f46802acaaf092b8b1c5ad75eadad82b
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
-    sha256: 4119176cf346136b6ed4592c62d34fd25e8996b469293732acc4c4a32ac2177e
+    sha256: b955c544feac271ca93a2b3efb46dcff3d495c85b94ebd0e2243b6bd6bc74142
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
     sha256: 9a8784ff042d4c4c2d2c0c2881e91ee005fd11baf4ca18e9e71e89fb1e95363f
   - path: .yidam/corpus/exposure-pathway/urban-heat-mortality.yml
@@ -70,37 +70,53 @@ input:
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml
     sha256: d2f537e4c48e121a288f883cd39838d0b829385f33285545c962b3e1ffc9990b
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-1000hz.yml
-    sha256: aa9fb77caf7e5d3dd008ff757cf8f655f4924f39bab3f850bb3a9cdc006e159b
+    sha256: 8ce8f56d8221f165e92023c773abfb90988cbebfcd09c40692845ddae62e5a6d
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-125hz.yml
-    sha256: c2f47d3064b843c1e46ebca0e2497f1dc1d9c0d3ae3e1f00c06f80ae7e4c0075
+    sha256: d8656604371c940a911b6781dfe6eb8008b26de368d3b0373a0910d81454cafb
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-2000hz.yml
-    sha256: f88b879d542a511e7e39fcd6c1601c715a9c04c2e99ba01265af9771fc818856
+    sha256: 727c163ff195d985d71702ac92dfc27cf369038fc89a7557c9d47edb77cf6ec6
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-250hz.yml
-    sha256: 203025c2cf5e12842c11739a365edaa9412a40ccce6d722ded72b37159a6a859
+    sha256: beff73c0810c7877016d7f45c38252c43bf354a76b0bd26d5cfb959091684ed4
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-4000hz.yml
-    sha256: bf11787b49662ae31390d3c0c84b650bd376267fbcfec2df963715bef8a28f6c
+    sha256: b07b6bd65585ab46486dab5ef96f8483957219ffec1d92d01aab850ea3ab81f0
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-500hz.yml
-    sha256: 135ad9e7973f847b81adcb66ae62de47b83e1e054d741007f298c029db60ac9f
+    sha256: 9105b9fd781854e651ea5d71a8d6314369a0bb3aa479396e4e75a78a676a785e
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-63hz.yml
-    sha256: 4f9840e7b23c017a5c6893ef9f82292a596faf6db651c3450fa198d2e314677c
+    sha256: 57b771a9db20d8c2e3f9a2e5c3ec6d7ec225fdf1fb0b8aac0093250158060f39
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-a-r-8000hz.yml
-    sha256: 4009b95bc0b49a58477ecf61b0eb61795439794ce29a6a6673053a0e70c01cd7
+    sha256: 553c2b306420258d8869b2bef644cde3fe4e0dc933cd012b6dc30c6766421ad9
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-1000hz.yml
+    sha256: a533cfd312f761efae454a2302986d6c6985f2be250328e887e1c4cd8075b891
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-125hz.yml
+    sha256: 9904364bc715bb6c8b28a7b7bfc0bc7ab07e5a390b48e4aef5ca986ac84b9eae
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-2000hz.yml
+    sha256: 53a6959859d492048055c3f68bcfddb9bdc0d684d2b1a47c3396b9159903d980
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-250hz.yml
+    sha256: 1eb397a11ea50c6e00fdeb935e037f38b000f18d763960f553ccc5b2c1dcb841
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-4000hz.yml
+    sha256: 97cbd08cc01eb6e9eedbae37c079b0102278658ec74e8b5d31addf97256efeee
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-500hz.yml
+    sha256: b8f5b0d920bcad82b2e5b891e8c5006e7503329d780f97b6bb306164eef6ad2e
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-63hz.yml
+    sha256: 221552746978999e99a5ea04bb2e560a3a7c82e28fd62e583ffebdc542b3e182
+  - path: .yidam/corpus/parameter/cnossos-rolling-noise-awc-8000hz.yml
+    sha256: 83ceb71b4f973285feb248ed6bc48c6b7fbd7722f134efc486eb3252f29666e4
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-1000hz.yml
-    sha256: e5d044ed6cf172f41374b91628f0507589aa7f0e176f592e5f36c3aaa3bbe703
+    sha256: ffd2c4063a734125f62aef85d8ce129f6e03627d420e6f4cc9df59cc37301fab
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-125hz.yml
-    sha256: e91fafcfc1e6ef41dc478311b9fbf01f3259761df3dae1e117dcd2754df37be2
+    sha256: efbec93524f50ce86f79f3490dfcb7c2ce5af1150d5a7cf6eeaa387efea597df
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-2000hz.yml
-    sha256: d08750cf81e27d14853d3600d3089ae3fd5aa2dba49a12e78c9c0073b11252dc
+    sha256: 6ce05be42710d3a2f94b7d0492d4c42be6cf17770eaad7633ed10d8594db63be
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-250hz.yml
-    sha256: cd7ac31c4c40195cbb0eebf23236037c790cc696df11754f6eac7f59746452db
+    sha256: f76076209ca91efc818e8ac9b50dcffc556ce30dfee9eafa7402ac01b52ba8bb
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-4000hz.yml
-    sha256: d814b9d923a5dbbeb9d76b8d2e024963a2777efb41f03241321b27b860de63e3
+    sha256: b3bf973e4bc54b03ed6e096770ea021009f213fe51f02a9c2b1f858f841eb159
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-500hz.yml
-    sha256: bf15b95a12c3d45101504b103abd25f74b3e247a39e91b8b358650530046568c
+    sha256: 451b7c26a2dd64e0754ec55796972e5febcc2191204a50ec7abc1ec84877df41
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-63hz.yml
-    sha256: bc4146c4eef1a395a319ed38085d00f7074025be2edcf6366478c9351f88ed3b
+    sha256: dbaff397843d91d144dfe57e27f606a032daa91f10a91f1d2bd0dd1a05bb6de1
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-b-r-8000hz.yml
-    sha256: ea42d7b4ebe70d1e79f938ea640f2da5fcb35137575d4fc1066a2183ff80e646
+    sha256: 3e5ea9e68eddfbb477bb01774285943f9ee0554200e6743ff7cc43595776dfcb
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-k-m.yml
     sha256: 48c43e7e9482d880b2b445679316966ab791c4b08e991a329d2efef7a103253f
   - path: .yidam/corpus/parameter/cnossos-rolling-noise-source-height.yml
@@ -170,15 +186,15 @@ input:
   - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
     sha256: 8c5b55be1b8236445dc1553ac2a392a99a322de43c517409ee89371ea27e5b7d
   - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
-    sha256: f78b8f93c7213c7b458d86f7aae849a1d384bcad5af4e9ab5162e5fac8d67373
+    sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
     sha256: ffd360b4fd6d82c694d520fb5d4d6d08a9e3a39fd982770001bfd75215f32dbd
-  resolved_graph_sha256: 373b56c592f5899a2fb749310fee0b00a50407979cdd265bf680c6c8ff7e17d4
+  resolved_graph_sha256: 3cf68a85294f1a680cf7acc055880f4a85ec232f3c66f08dcfdf36eda0a5bfb8
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: afc92de128b85ddf32c06cc2c8cbff23d83a7f9f770093b096c9a54d293686f1
+  sha256: a2b8c2954a7bda2893fa026911f6a76481f0cfe7bd2a76a0a3b8cd59cda36f46
 - path: .yidam/computed/engine-pack.json
-  sha256: f16a10fecf265ebfd95c3772cf8bdfd4ee14d4aca4db6085a8aa279a845eac1f
+  sha256: 1056dff0b9432e60ad86cd564601903f405848a7553b21b1eb8c65b341fd0c2b

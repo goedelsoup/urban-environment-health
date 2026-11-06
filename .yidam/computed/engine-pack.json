@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "a4a940becc2654d33fc036aa5a6556d789ea114f",
+  "corpus_commit": "b8fc37d11bbfe49f335ac0d61c00ae2cc15a7865",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -253,6 +253,316 @@
         "tier_span": "falls as air temperature rises, by 0.08 dB/°C for light vehicles. [verified]"
       },
       "parameter_sets": [
+        {
+          "id": "eu-2021",
+          "label": "eu-2021-1226-cnossos-amendment",
+          "parameters": [
+            {
+              "name": "a_r_1000hz",
+              "symbol": "A_R",
+              "value": 100.1,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-1000hz.yml",
+                "span": "value: 100.1",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_125hz",
+              "symbol": "A_R",
+              "value": 89.2,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-125hz.yml",
+                "span": "value: 89.2",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_2000hz",
+              "symbol": "A_R",
+              "value": 96.7,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-2000hz.yml",
+                "span": "value: 96.7",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_250hz",
+              "symbol": "A_R",
+              "value": 87.7,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-250hz.yml",
+                "span": "value: 87.7",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_4000hz",
+              "symbol": "A_R",
+              "value": 86.8,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-4000hz.yml",
+                "span": "value: 86.8",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_500hz",
+              "symbol": "A_R",
+              "value": 93.1,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-500hz.yml",
+                "span": "value: 93.1",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_63hz",
+              "symbol": "A_R",
+              "value": 83.1,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-63hz.yml",
+                "span": "value: 83.1",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "a_r_8000hz",
+              "symbol": "A_R",
+              "value": 76.2,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-a-r-8000hz.yml",
+                "span": "value: 76.2",
+                "tier_span": "It is in dB re 10⁻¹² W: the act gives sound power levels in \"[dB]\n  (re. 10⁻¹² W)\" and calls L_WR \"the sound power level for rolling noise\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "awc_1000hz",
+              "symbol": "AWC",
+              "value": 0.0,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-1000hz.yml",
+                "span": "value: 0.0",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_125hz",
+              "symbol": "AWC",
+              "value": -16.1,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-125hz.yml",
+                "span": "value: -16.1",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_2000hz",
+              "symbol": "AWC",
+              "value": 1.2,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-2000hz.yml",
+                "span": "value: 1.2",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_250hz",
+              "symbol": "AWC",
+              "value": -8.6,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-250hz.yml",
+                "span": "value: -8.6",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_4000hz",
+              "symbol": "AWC",
+              "value": 1.0,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-4000hz.yml",
+                "span": "value: 1.0",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_500hz",
+              "symbol": "AWC",
+              "value": -3.2,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-500hz.yml",
+                "span": "value: -3.2",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_63hz",
+              "symbol": "AWC",
+              "value": -26.2,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-63hz.yml",
+                "span": "value: -26.2",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "awc_8000hz",
+              "symbol": "AWC",
+              "value": -1.1,
+              "unit": "dB",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-awc-8000hz.yml",
+                "span": "value: -1.1",
+                "tier_span": "the international standard IEC 61672-1:2003\". [verified]"
+              }
+            },
+            {
+              "name": "b_r_1000hz",
+              "symbol": "B_R",
+              "value": 32.5,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-1000hz.yml",
+                "span": "value: 32.5",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_125hz",
+              "symbol": "B_R",
+              "value": 41.5,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-125hz.yml",
+                "span": "value: 41.5",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_2000hz",
+              "symbol": "B_R",
+              "value": 37.2,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-2000hz.yml",
+                "span": "value: 37.2",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_250hz",
+              "symbol": "B_R",
+              "value": 38.9,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-250hz.yml",
+                "span": "value: 38.9",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_4000hz",
+              "symbol": "B_R",
+              "value": 39.0,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-4000hz.yml",
+                "span": "value: 39.0",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_500hz",
+              "symbol": "B_R",
+              "value": 25.7,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-500hz.yml",
+                "span": "value: 25.7",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_63hz",
+              "symbol": "B_R",
+              "value": 30.0,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-63hz.yml",
+                "span": "value: 30.0",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            },
+            {
+              "name": "b_r_8000hz",
+              "symbol": "B_R",
+              "value": 40.0,
+              "unit": "dB",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/cnossos-rolling-noise-b-r-8000hz.yml",
+                "span": "value: 40.0",
+                "tier_span": "It is in dB, per unit of the dimensionless lg(v_m/v_ref): it scales\n  a term added to a sound power level, which the act gives in \"[dB] (re. 10⁻¹² W)\". [inference]",
+                "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
+              }
+            }
+          ]
+        },
         {
           "id": "eu-2015",
           "label": "eu-2015-996-cnossos-eu-directive",
