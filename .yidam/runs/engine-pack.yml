@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: a5611c55a1693c2d233e3cbf7bd857d9967fd2e5d66933948f00d35683b9fadb
+input_state: 8f7ebeb58245bb5994e6c4686c3497e1445462ac8c3f3e7147d2f93f2cc3a198
 input:
-  commit: b8fc37d11bbfe49f335ac0d61c00ae2cc15a7865
+  commit: 1729a39b49437ec94660386c2a140c65fa85906d
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -32,9 +32,9 @@ input:
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
     sha256: b955c544feac271ca93a2b3efb46dcff3d495c85b94ebd0e2243b6bd6bc74142
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
-    sha256: 9a8784ff042d4c4c2d2c0c2881e91ee005fd11baf4ca18e9e71e89fb1e95363f
+    sha256: 2427be9207d3f522b6b59eac3537fbc9c10efaf0cf2aa13ddfef8a695884eb0e
   - path: .yidam/corpus/exposure-pathway/urban-heat-mortality.yml
-    sha256: 83ef38ea23e57c07994583fa1a60cc1dc059db37afb857bf4277affc4eb30568
+    sha256: 756fbf48c36f8ecf401c1c3c099827003130408ba39c653457dfb07c6743e4c2
   - path: .yidam/corpus/exposure-pathway/walking-mortality-benefit.yml
     sha256: 4d41863067e8b10e9c834bb0a37d06fd6434310984be7e83975aaf13a2ec0840
   - path: .yidam/corpus/exposure/daily-mean-temperature.yml
@@ -56,9 +56,9 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: b6e57edcd6d66f487c8d331ca16b9f2b4cc2aadd6f04cd529fec1b17194ef8ba
   - path: .yidam/corpus/model/who-airq-plus.yml
-    sha256: bee35913bdf16bf6221a205b512704a887d1fb16380e244ddee4487f739c44e9
+    sha256: 504bcca67f24fbe1b25cbb33ac6db9a5bd949d10ce48620c1dfd57282f6c4b56
   - path: .yidam/corpus/model/who-heat.yml
-    sha256: ff6d0cd8d8a5a7a9576222560c7aabb5b00bd5bcd58d98e4ebce0a6e73b5f1f8
+    sha256: e4b7451537221b2bb9b85dfe6ac33a96cfa327cc0a53df936eae0895132966e9
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: cb15ac007609c8600e538b0356ab03b480a4c7cf6e44ea6d2b1c3567b81b3614
   - path: .yidam/corpus/parameter/README.md
@@ -130,11 +130,11 @@ input:
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-pm25-tyre-and-brake-tier-1.yml
     sha256: b495d017c6b6dd338815254261cf6f9c8c6a6c23c763a874f8955bf5329b7864
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml
-    sha256: a6a33dd0eb8216f6c8d987a95cc2474ccb0ccfa0379623514b1af3d09319dd87
+    sha256: e9efa80a8d69b438a122b01ee3316c795f66295fe4615204ab3d8f9fdeb82f12
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml
-    sha256: 6d20c12b2c2a7aadcd1882f0d2e802395289b63beef072bafb814e10ce3c1782
+    sha256: 52fb95bc7da877b0bd3c0eab40a2076f9e14538dc5fd43decae08a90139d87cf
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml
-    sha256: e00ad816955057dcf1731635d6e1e9b3654849ea0aa4bbc6ca9a8ecf0c35276f
+    sha256: 939b1f323b68f5c94056d760231297c375057b9e6c7d001578d086ec4a911599
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-f-b-pm25-tier-2.yml
     sha256: 88be6954e01ccab4b19fa2843a11ff47fdddff153b48246706781fd113b460ef
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-f-r-pm25-tier-2.yml
@@ -157,44 +157,60 @@ input:
     sha256: ec10e1750a423acee471aab71486752f1e5ffa05e453698162942863e38e66d4
   - path: .yidam/corpus/parameter/road-vehicle-non-exhaust-pm25-s-t-v-below-40-tier-2.yml
     sha256: a75a271e122a7f2320da787cbd4c218d32ce1365ac38ed677d6bcafc7c575fe2
+  - path: .yidam/corpus/parameter/who-airq-plus-age-lower-adults.yml
+    sha256: 7afed8000022000119ec18d86dbaf4869ffcacc0f9c0b04cb8dc12bfd7100f62
   - path: .yidam/corpus/parameter/who-airq-plus-cut-off-pm25-default.yml
     sha256: b6c10640121f884de94a443b78b56088a258b0a57d40428e0acec524e12b29c3
   - path: .yidam/corpus/parameter/who-airq-plus-rr-all-cause-pm25-default.yml
     sha256: 36c1ce682177c39db14652fc74f5d753046c520a3efe26bd82c81d18d395f578
+  - path: .yidam/corpus/parameter/who-heat-age-lower-cycling.yml
+    sha256: 52ac0376b31e60c9c91dbee061f56d1542a57d85d8e5abb5e6a6dcfa99576f21
   - path: .yidam/corpus/parameter/who-heat-age-lower-walking.yml
     sha256: 35a9f844fe6aef136d6c2942f86d7bd8784479909772276a255ba80099cb73d2
+  - path: .yidam/corpus/parameter/who-heat-age-upper-cycling.yml
+    sha256: 06e1ab47ffc170900a443c0e2cc719e6945f460df9aa438abba60a2e20ee4fbd
   - path: .yidam/corpus/parameter/who-heat-age-upper-walking.yml
     sha256: 70af2396749d019e1fc9d183dd74505866ce060538723f90653b7969e4e80cc2
+  - path: .yidam/corpus/parameter/who-heat-benefit-cap-cycling.yml
+    sha256: 3abc0ba83ded8b00a60cb47a5529dbeb6c105ec5b0d69463513ed2a4dd2a88bb
   - path: .yidam/corpus/parameter/who-heat-benefit-cap-walking.yml
     sha256: 6f0f3eb79b763caec20569ffa4df74d166a79f03cbb46582f800e27663cf829a
   - path: .yidam/corpus/parameter/who-heat-build-up-years.yml
     sha256: 96dec8ad3b01a70a357026c659114f4747277ae4eeb2376a56dbdc3288a25934
+  - path: .yidam/corpus/parameter/who-heat-cap-volume-cycling.yml
+    sha256: 9ce8a25f6b3f4c853a9105ad04c960c04a0e0ff797ed76045a9ddb478e551d3f
   - path: .yidam/corpus/parameter/who-heat-cap-volume-walking.yml
     sha256: 19b104ff21ccfbd915e2a461e5213380f3a023e93a4b3a98a1dd84e25f49b3f5
+  - path: .yidam/corpus/parameter/who-heat-cycling-speed.yml
+    sha256: 3d64b1530966765542b11c13efe06cd1dd417ccb990e0cbab92431f35bc3712f
+  - path: .yidam/corpus/parameter/who-heat-reference-volume-cycling.yml
+    sha256: 95c4a37415d715c9d9434e21c77a0d08236fccf94101ce3b4d022c5734bd87ce
   - path: .yidam/corpus/parameter/who-heat-reference-volume-walking.yml
     sha256: bb5f1b3287601e35a0a72c3d91b01e73a2234be48b3a3b346bc7e38742ca1b7a
   - path: .yidam/corpus/parameter/who-heat-rr-cycling.yml
     sha256: e4d39b4ad62a0fb1c82c13ac82db879585f5645aa166e478182c0344cae254d7
   - path: .yidam/corpus/parameter/who-heat-rr-walking.yml
     sha256: df6584f0da2eca3c947f711a385806c2b1bfbac55997a0f7b3e2917b1c311261
+  - path: .yidam/corpus/parameter/who-heat-trip-distance-cycling.yml
+    sha256: a1a8c211ff44bd6f768f3ba2a26405af966322ba7a9c735240ef98d0b1fc2b60
   - path: .yidam/corpus/parameter/who-heat-walking-speed.yml
-    sha256: 71adc7341dc3cb4526b7ed65117b3bfe2909022b94a7fc0ae0c5839ca980a6ad
+    sha256: 34eb3bf4f8659a81df201a1445803307a4b7ee75057b65752428ec5c696d2324
   - path: .yidam/corpus/source-term/ACTIONS.md
     sha256: 34c4617e0a7b46968f53fc7f4525fe95628981ada2119bb136a0b9d1e677ae82
   - path: .yidam/corpus/source-term/README.md
     sha256: 4ae63f6eef168369d1f0728c835d5d6040f5dc4abf0777dc29b2c0e9fe0860bc
   - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
-    sha256: 8c5b55be1b8236445dc1553ac2a392a99a322de43c517409ee89371ea27e5b7d
+    sha256: f565b356a1c5a99b09d10d55d1864a7b52803a129f07dd73e80ab098ea681344
   - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
     sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
-    sha256: ffd360b4fd6d82c694d520fb5d4d6d08a9e3a39fd982770001bfd75215f32dbd
-  resolved_graph_sha256: 3cf68a85294f1a680cf7acc055880f4a85ec232f3c66f08dcfdf36eda0a5bfb8
+    sha256: 96f11cf4385febf9af94778bda2fe8d773c65f3b7c6370bd2c360d898f81ca57
+  resolved_graph_sha256: 9db2fa3cdcd338a7a5d45a070c18c4495aca46b0b5534cecfb2137737fc781be
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: a2b8c2954a7bda2893fa026911f6a76481f0cfe7bd2a76a0a3b8cd59cda36f46
+  sha256: 70cf0687ff73b1290c848ae4d07319f856df7d23276aaf92e497821ed7d64b43
 - path: .yidam/computed/engine-pack.json
-  sha256: 1056dff0b9432e60ad86cd564601903f405848a7553b21b1eb8c65b341fd0c2b
+  sha256: ae3c0f0a391f1f54791ea874b8c0772052bfab068e0a8fb88507db76c33ac253

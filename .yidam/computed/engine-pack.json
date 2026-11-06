@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "b8fc37d11bbfe49f335ac0d61c00ae2cc15a7865",
+  "corpus_commit": "1729a39b49437ec94660386c2a140c65fa85906d",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -24,6 +24,18 @@
           "id": "who-europe-2020",
           "label": "who-europe-2020-airq-plus-introductory-manual",
           "parameters": [
+            {
+              "name": "age_lower_adults",
+              "symbol": "age_lower_adults_pm25",
+              "value": 30,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-airq-plus-age-lower-adults.yml",
+                "span": "value: 30",
+                "tier_span": "is for adults aged 30 and over. [verified]"
+              }
+            },
             {
               "name": "cut_off_pm25_default",
               "symbol": "cut-off value (PM2.5, long-term)",
@@ -69,6 +81,18 @@
           "label": "kahlmeier-2017-who-heat-methods",
           "parameters": [
             {
+              "name": "age_lower_cycling",
+              "symbol": "age_lower_cycling",
+              "value": 20,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-age-lower-cycling.yml",
+                "span": "value: 20",
+                "tier_span": "The lowest age to which [WHO HEAT](../model/who-heat.yml)'s cycling module applies: 20 years, of a 20–64 band. [verified]"
+              }
+            },
+            {
               "name": "age_lower_walking",
               "symbol": "age_lower_walking",
               "value": 20,
@@ -81,6 +105,18 @@
               }
             },
             {
+              "name": "age_upper_cycling",
+              "symbol": "age_upper_cycling",
+              "value": 64,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-age-upper-cycling.yml",
+                "span": "value: 64",
+                "tier_span": "The highest age to which [WHO HEAT](../model/who-heat.yml)'s cycling module applies: 64 years, of a 20–64 band. [verified]"
+              }
+            },
+            {
               "name": "age_upper_walking",
               "symbol": "age_upper_walking",
               "value": 74,
@@ -90,6 +126,18 @@
                 "node": "parameter/who-heat-age-upper-walking.yml",
                 "span": "value: 74",
                 "tier_span": "of a 20–74 band. [verified]"
+              }
+            },
+            {
+              "name": "benefit_cap_cycling",
+              "symbol": "benefit_cap_cycling",
+              "value": 45,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-benefit-cap-cycling.yml",
+                "span": "value: 45",
+                "tier_span": "The cap on the mortality risk reduction from cycling in [WHO HEAT](../model/who-heat.yml): 45%. [verified]"
               }
             },
             {
@@ -117,6 +165,18 @@
               }
             },
             {
+              "name": "cap_volume_cycling",
+              "symbol": "cap_volume_cycling",
+              "value": 447,
+              "unit": "min/week",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-cap-volume-cycling.yml",
+                "span": "value: 447",
+                "tier_span": "and 465 minutes a week. [verified]"
+              }
+            },
+            {
               "name": "cap_volume_walking",
               "symbol": "cap_volume_walking",
               "value": 460,
@@ -126,6 +186,30 @@
                 "node": "parameter/who-heat-cap-volume-walking.yml",
                 "span": "value: 460",
                 "tier_span": "was at it. [verified]"
+              }
+            },
+            {
+              "name": "cycling_speed",
+              "symbol": "cycling_speed",
+              "value": 14,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-cycling-speed.yml",
+                "span": "value: 14",
+                "tier_span": "duration and distance: 14 km/hour. [verified]"
+              }
+            },
+            {
+              "name": "reference_volume_cycling",
+              "symbol": "reference_volume_cycling",
+              "value": 100,
+              "unit": "min/week",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/who-heat-reference-volume-cycling.yml",
+                "span": "value: 100",
+                "tier_span": "minutes/week, for 52 weeks a year, at an estimated 14 km/hour. [verified]"
               }
             },
             {
@@ -173,7 +257,7 @@
               "source": {
                 "node": "parameter/who-heat-walking-speed.yml",
                 "span": "value: 4.8",
-                "tier_span": "health benefit, and keeps the reference at 168 minutes a week. [verified]"
+                "tier_span": "walking speed. [verified]"
               }
             }
           ]
@@ -665,45 +749,6 @@
           "id": "tier-2",
           "label": "Tier 2 (ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear)",
           "parameters": [
-            {
-              "name": "ef_r",
-              "symbol": "EF_R",
-              "value": 0.015,
-              "unit": "g/(veh*km)",
-              "tier": "inference",
-              "source": {
-                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-r-tier-2.yml",
-                "span": "value: 0.015",
-                "tier_span": "It is per vehicle-kilometre: the Tier 2 value is the Tier 1 per-vehicle factor, and only that\n  reading keeps equation (9)'s units with Nj counting vehicles. [inference]",
-                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [inference]."
-              }
-            },
-            {
-              "name": "ef_tsp_b",
-              "symbol": "EF_TSP,B",
-              "value": 0.0122,
-              "unit": "g/(veh*km)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-b-tier-2.yml",
-                "span": "value: 0.0122",
-                "tier_span": "uncertainty range 0.0073–0.0165 g/km, quality code B. [verified]",
-                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [verified]."
-              }
-            },
-            {
-              "name": "ef_tsp_t",
-              "symbol": "EF_TSP,T",
-              "value": 0.0107,
-              "unit": "g/(veh*km)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/road-vehicle-non-exhaust-pm25-ef-tsp-t-tier-2.yml",
-                "span": "value: 0.0107",
-                "tier_span": "uncertainty range 0.0067–0.0162 g/km, quality code B. [verified]",
-                "note": "The node writes g/km; it is g/(veh*km) because the node states \"It is per vehicle-kilometre\" under [verified]."
-              }
-            },
             {
               "name": "f_b_pm25",
               "symbol": "f_B,PM2.5",
