@@ -16,6 +16,9 @@ description: |
   and the net-radiation term lowered the daytime surface island by about 0.4–1.2 °C. [verified]
   Source: [Li et al. 2019](../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md), Table S1 and Figure 1B. So the term's
   effect on urban temperature cannot be read from its value alone. [inference]
+  No relation from albedo to air temperature is held: no coefficient in °C per unit of albedo,
+  and no model that takes a pavement's albedo and returns a canopy-layer air temperature. The
+  attribution above is of surface temperature, and its albedo term is the whole city's. [inference]
   This term converts a surface into a radiative forcing. The
   surface itself, as an extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
   materials as extents) is held open across three corpora: this one, land-use-activity, and

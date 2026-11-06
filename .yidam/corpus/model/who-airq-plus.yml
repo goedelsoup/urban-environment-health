@@ -13,6 +13,15 @@ description: |
   outside it. [inference] The manual does not state the increment the default relative risk is
   per; its source does, as 10 µg/m³. [verified]
   Source: [Hoek et al. 2013](../../catalog/hoek-2013-long-term-air-pollution-mortality-review.md).
+  The population at risk in that example is adults aged 30 and over, entered by the user as a
+  number or a percentage, and the total population is not used in the analysis. The baseline
+  incidence, 939.73 per 100 000 for natural-cause deaths at 30 and over, is listed among the
+  data to enter, while the relative risk and cut-off are called defaults; the manual names no
+  incidence database. Its sample data files are for testing. [verified] Source:
+  [WHO Europe 2020](../../catalog/who-europe-2020-airq-plus-introductory-manual.md), pp. 4, 6–10.
+  So AirQ+ supplies a relative risk and a cut-off but no baseline incidence or population: both
+  must come from local data for the place and year assessed, for adults aged 30 and over, and
+  this corpus holds neither for any city. [inference]
 properties:
   model_family: health-impact-assessment
   spatial_scale: city
