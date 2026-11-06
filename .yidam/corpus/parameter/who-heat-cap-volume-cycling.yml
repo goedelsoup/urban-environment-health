@@ -1,0 +1,28 @@
+class: parameter
+label: WHO HEAT cycling volume at the cap
+description: |
+  The cycling volume at which [WHO HEAT](../model/who-heat.yml)'s 45% cap on the risk
+  reduction is reached: 447 minutes/week. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.9, p. 29.
+  The running calculator applies RR 0.903 and caps the reduction, not the volume, between 450
+  and 465 minutes a week. [verified] Source:
+  [HEAT cycling, e-bike and air-pollution runs](../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md).
+  Neither RR gives 447: 0.45 / (1 − 0.90) × 100 is 450, and with 0.903 it is about 464, which
+  is where the tool's cap bites. So 447 is the documented figure, not the one the tool reaches.
+  [inference]
+properties:
+  symbol: cap_volume_cycling
+  value: 447
+  unit: minutes/week
+  distribution: point
+  basis: derived
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

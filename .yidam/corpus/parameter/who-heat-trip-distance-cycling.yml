@@ -1,0 +1,27 @@
+class: parameter
+label: WHO HEAT default distance per bicycle trip
+description: |
+  The average distance per bicycle trip by which [WHO HEAT](../model/who-heat.yml) turns a count of trips into a distance,
+  where no local trip length is entered: 4.1 km/trip. [verified]
+  Source: [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.7, pp. 26–27, and Table 6, p. 46.
+  The 2024 update keeps it, and keeps 1.3 km per walking trip. [verified] Source: [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md),
+  §3.7, p. 38, and Table 7, p. 62.
+  The tool takes volumes per person per day; a trip count enters only through this distance
+  and then the speed, so a trip is worth 4.1 / 14 × 60, about 17.6 minutes of cycling, by
+  default. [inference]
+properties:
+  symbol: trip_distance_cycling
+  value: 4.1
+  unit: km/trip
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/who-heat.yml
+    relationship: parameter-of
+  - target: ../../catalog/kahlmeier-2017-who-heat-methods.md
+    relationship: cites
+  - target: ../../catalog/who-europe-2024-heat-methods.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

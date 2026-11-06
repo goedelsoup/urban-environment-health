@@ -8,7 +8,10 @@ description: |
   health benefit, and keeps the reference at 168 minutes a week. [verified]
   Source: [WHO Europe 2024](../../catalog/who-europe-2024-heat-methods.md), §3.10.2, p. 45,
   and Table 7, p. 62.
-  The value here is the 2017 edition's. Since the reference is set in minutes, the speed only
+  The 2017 edition's own table of general defaults already gives 5.3 km/h as the average
+  walking speed. [verified] Source:
+  [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), Table 6, p. 46.
+  The value here is the 2017 edition's reference speed. Since the reference is set in minutes, the speed only
   matters where a volume is entered as distance, and there the 2024 speed gives about 9% fewer
   minutes for the same kilometres. [inference]
 properties:
