@@ -73,6 +73,14 @@ skimmed.
   0.0229, is the Medium ICE tyre and brake sum (0.0107 + 0.0122), as the road TSP 0.0150 is the
   Medium ICE road value. The chapter gives no fleet shares by segment or powertrain and no
   fleet-weighted factor.
+- **Which tier to use** (§3.1, Figure 3-1; re-read 2026-11-10). "If these source categories
+  (when combined) represent a key source or disaggregated activity data are available, then
+  the Tier 2 method must be used for estimating emissions, otherwise, the Tier 1 method can be
+  used." The decision tree's first question is "Are vehicle km data disaggregated by speed
+  available?", answered yes by "Use Tier 2 emission factors"; Tier 1 is "default EFs based on
+  vehicle km". The activity data Tier 2 needs, "vehicle-km for different vehicle categories
+  disaggregated by speed", are those the exhaust inventory already needs, so "it is
+  anticipated that no new activity data would be required".
 - **The contribution to total emissions is unsettled** (§2.4). CEPMEIP (2003) put the three
   sources at 24.7% of TSP in the EU-15 but only 3.1% of PM10 and 1.7% of PM2.5. Rauterberg-Wulff
   (1999) put German tyre-wear PM10 at 56–98 kt a year against about 76 kt from diesel exhaust,

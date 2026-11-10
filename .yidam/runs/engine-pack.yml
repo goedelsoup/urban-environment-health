@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 59b12bfe789c23de69efab5140f21da4bb9a36acdc93c2038212fcfd30184eea
+input_state: 6b12d92f28941aa685353885f4e46874d596ae0379865421adcba8893bded46d
 input:
-  commit: 2d04b4626de614d094e28dcb1c3170f2789b720a
+  commit: 0362e2c4a18c641fad337f2ffa9a993279ed8c92
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -28,9 +28,9 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 8293f7330303c250dc8c6a973f535678f46802acaaf092b8b1c5ad75eadad82b
+    sha256: 3c38e0d039597b73022c9a48a39a4b4821df20782f02c6adc41ff3c229ce0237
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
-    sha256: b955c544feac271ca93a2b3efb46dcff3d495c85b94ebd0e2243b6bd6bc74142
+    sha256: c928ce2d62528c5ddbd80f1024c7050ba6a6eeecd0b43bbb9072075eb9f97ce4
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
     sha256: 2427be9207d3f522b6b59eac3537fbc9c10efaf0cf2aa13ddfef8a695884eb0e
   - path: .yidam/corpus/exposure-pathway/urban-heat-mortality.yml
@@ -42,7 +42,7 @@ input:
   - path: .yidam/corpus/exposure/pm25-annual-mean.yml
     sha256: 4fae969bfd2bdffeaa367abda786a751312a1537b4d7de7693ab1086c8145c0b
   - path: .yidam/corpus/exposure/road-traffic-noise-lden.yml
-    sha256: 559952b8acb259bc323e366269a558971621448e89a95f6402c116c012922e38
+    sha256: 489abbcb1d8d223078e830d5e08ea41f7da72dced0611073395757a011b03852
   - path: .yidam/corpus/exposure/walking-met-hours.yml
     sha256: f09c2ab5d9dd000cfecf5d82360bda6f56563658b26883b2626a54924d1fd873
   - path: .yidam/corpus/health-outcome/all-cause-mortality.yml
@@ -58,11 +58,13 @@ input:
   - path: .yidam/corpus/model/who-airq-plus.yml
     sha256: 504bcca67f24fbe1b25cbb33ac6db9a5bd949d10ce48620c1dfd57282f6c4b56
   - path: .yidam/corpus/model/who-heat.yml
-    sha256: e4b7451537221b2bb9b85dfe6ac33a96cfa327cc0a53df936eae0895132966e9
+    sha256: b172a869575b6332643c686fe50028bd4c02dcfd755d3bf662d12b2124265add
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: cb15ac007609c8600e538b0356ab03b480a4c7cf6e44ea6d2b1c3567b81b3614
   - path: .yidam/corpus/parameter/README.md
     sha256: 3e83d1dec37d6701613bea5b39c67d0468da45622db9333b331984b86a53c69b
+  - path: .yidam/corpus/parameter/asphalt-pavement-albedo-seven-year-age.yml
+    sha256: 3403d373d8844af641f6d77dadcc09d210cafb782693bf13bf99753ce8839ea3
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml
     sha256: 3266c67931fd8a2727b8ee25b4c011e5b7ddf2b54d60cfde7523d41e98f850d8
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml
@@ -200,17 +202,17 @@ input:
   - path: .yidam/corpus/source-term/README.md
     sha256: 4ae63f6eef168369d1f0728c835d5d6040f5dc4abf0777dc29b2c0e9fe0860bc
   - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
-    sha256: f565b356a1c5a99b09d10d55d1864a7b52803a129f07dd73e80ab098ea681344
+    sha256: a9832d8089b4c00b6ee97b83589a15d3441eee0b60c787d4dccc54652ef53ea6
   - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
     sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
-    sha256: 96f11cf4385febf9af94778bda2fe8d773c65f3b7c6370bd2c360d898f81ca57
-  resolved_graph_sha256: 9db2fa3cdcd338a7a5d45a070c18c4495aca46b0b5534cecfb2137737fc781be
+    sha256: 26b21d3e86b6b8c06f3ed33dd74e1b7e7a3d4c3b4e87be560e255e0f0d434925
+  resolved_graph_sha256: 3a965ae8f6d3f1d0c7bb803149ee94582fe7e50c12da5f22b7c0defa594d9e80
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0d5526f468f02e96ae461e29f2d2c63dc54c4ca71ecd42ea020aa7df5ac5184e
+  sha256: a8adac9e96dac132750eef12c3c9e14856a156ffd1474936c6ed7ecee603a928
 - path: .yidam/computed/engine-pack.json
-  sha256: 074c80dda14ed6b6c87ef22203443fa328f216412382324bf6c632dadd0765b1
+  sha256: f98ddf914b6381b24c7ad66f85ca24754edc80e07538d1f575f4a02e19111b71

@@ -1,0 +1,22 @@
+class: parameter
+label: Conventional asphalt's age at its seven-year solar reflectance
+description: |
+  The age at which conventional asphalt may reach its 20% solar reflectance, behind the
+  [asphalt pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: seven years.
+  [verified] A summary of a cited US study, not a measurement, and not a rate: no reflectance
+  is given between the initial 5% and this age.
+  Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), Table 2, p. 15.
+properties:
+  symbol: age (seven-year reflectance)
+  value: 7
+  unit: years
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

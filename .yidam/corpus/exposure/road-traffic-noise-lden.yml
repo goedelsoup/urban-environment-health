@@ -6,8 +6,17 @@ description: |
   added to the evening and 10 dB to the night, held as a long-term, typically annual, average.
   It is the indicator of WHO's 2018 guideline level for average road traffic noise. [verified]
   Source: [WHO 2018](../../catalog/who-2018-environmental-noise-guidelines.md), §2.2.2.
-  It is also the indicator of the EU Environmental Noise Directive's strategic maps.
-  [inference]
+  It is also the indicator of the EU Environmental Noise Directive's strategic maps. Its
+  Annex I builds it from Lday, Levening and Lnight, A-weighted long-term averages over all the
+  day, evening and night periods of a year. The day is 12 hours, the evening 4 and the night 8,
+  by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time. A Member State
+  chooses when the day starts, and may shorten the evening by one or two hours and lengthen
+  the day or night to match, the same for all sources. The façade level is of incident sound,
+  without the reflection from the façade itself. [verified] Source:
+  [Directive 2002/49/EC](../../catalog/eu-2002-49-environmental-noise-directive.md), Annex I §1.
+  So the hours are the act's default, not a fixed part of the indicator: a city's Lden is
+  computed over its own state's periods. The act prints its formula as an image, not read
+  here, so the penalties above are WHO's statement of it. [inference]
   It co-occurs with traffic air pollution because both are emitted by the same road traffic,
   so the dwellings near busy roads that are loud also tend to be polluted. [inference] In nine
   Danish and Swedish cohorts road-noise Lden correlated 0.62 with NO2 at the address, and its
@@ -35,6 +44,8 @@ links:
   - target: ../../catalog/who-2018-environmental-noise-guidelines.md
     relationship: cites
   - target: ../../catalog/pyko-2023-transport-noise-ihd-scandinavian-cohorts.md
+    relationship: cites
+  - target: ../../catalog/eu-2002-49-environmental-noise-directive.md
     relationship: cites
   - target: ../exposure.ont.yml
     relationship: instance-of
