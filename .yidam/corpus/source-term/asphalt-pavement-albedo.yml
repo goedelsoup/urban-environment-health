@@ -7,6 +7,11 @@ description: |
   asphalt and concrete pavements reflect 5 to 40 percent. [verified]
   Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), §1.2 (p. 5) and Table 2 (p. 15).
   These are the chapter's summaries of US studies it cites, which were not read. [verified]
+  No course between the initial and the seven-year value is held: the chapter's Figure 4 plots
+  typical reflectance over six years as a chart without stated values, and what was read of
+  the chapter says nothing of resurfacing. [verified] So any line from 5% to 20% is a reader's
+  assumption, and that a resurfaced street restarts at the initial value rests only on
+  reading "initially" as "when laid". [inference]
   So asphalt absorbs most of the sunlight that falls on it, stores it and re-emits it into the
   urban canopy layer. [inference] A surface's albedo is not a city's: in a land model of 60
   North American cities, the cities' effective albedo, facets and geometry combined, made them
