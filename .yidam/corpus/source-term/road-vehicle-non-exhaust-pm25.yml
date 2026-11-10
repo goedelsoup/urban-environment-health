@@ -31,6 +31,12 @@ description: |
   Large rows 10–17% above, so a segment mix moves the value by less than that; a powertrain mix
   can move brake wear far more, the medium BEV row being 0.0035 against 0.0122. The mix is a
   scenario's to bring. [inference]
+  The guidebook names the tier: Tier 2 must be used where the wear sources are a key category
+  or disaggregated activity data are available, and its decision tree sends vehicle-km
+  disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km alone. [verified]
+  Source: [Ntziachristos & Boulter 2024](../../catalog/ntziachristos-boulter-2024-emep-eea-tyre-brake-road-wear.md), §3.1 and Figure 3-1.
+  So a model that knows each vehicle's distance and mean speed is in the guidebook's Tier 2
+  case, and Tier 1 is its fallback, not an alternative of equal standing. [inference]
   The guidebook does not settle whether non-exhaust emissions match exhaust. One inventory it
   cites puts the three sources at 1.7% of the EU-15's PM2.5 emissions; another finds German tyre-wear PM10 alone
   comparable to diesel exhaust PM10. It attributes the spread to differing methods. [verified]
