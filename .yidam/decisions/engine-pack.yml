@@ -89,9 +89,17 @@ decision: |
     - A parameter set's optional `context` carries the conditions it holds under, curated in
       the script as the source term's own sentence through its tag, whitespace collapsed; the
       check refuses the pack unless the text is in the node and ends in [verified] or
-      [inference]. EMEP/EEA Tier 2 carries "V is the mean trip speed, not the constant
-      travelling speed …", so an engine does not apply the speed corrections to an
-      instantaneous or free-flow speed.
+      [inference]. A context may be several of the node's sentences, each through its own
+      tag, joined with a space; the check holds each one to the node separately, so no join
+      of them need appear there. EMEP/EEA Tier 2 carries "V is the mean trip speed, not the
+      constant travelling speed …", so an engine does not apply the speed corrections to an
+      instantaneous or free-flow speed; then "The Tier 2 factors held are each one vehicle
+      class, the medium ICE passenger car …", so the set says which car it is for and that
+      the chapter gives no fleet-weighted factor; then the guidebook's choice of tier. Tier 1
+      carries that choice alone: Tier 2 where vehicle-km are disaggregated by speed, Tier 1's
+      defaults for vehicle-km alone. CNOSSOS-EU eu-2021 carries "The coefficients below are
+      for category 1 (light motor vehicles) …". Asked by city-engine 2026-11-10, whose
+      defaults stood in for which vehicle each set is for and which tier to run.
     - Fidelity by model_family: health-impact-assessment → macro. Both models multiply a
       relative risk, a baseline rate and a population over a city and a year: an analytical
       citywide calculation, with no network loading (meso) and no agents (micro).
@@ -117,9 +125,21 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  At 2d04b46 the run exports 2 models, 3 source terms, 7 parameter sets, 65 parameters,
+  Against the corpus at 3ab6ea8 the run exports 2 models, 3 source terms, 7 parameter sets,
+  66 parameters, 4 effects, 1 scenario and 1 fixture, and omits the same 1 parameter. New is
+  asphalt's seven-year age (7 yr, verified in epa-2012), which the aged reflectance's name
+  alone carried. Asked by city-engine 2026-11-10 and not answerable under pack_format 1:
+    - the Lden evening and night penalties (5 and 10 dB, WHO 2018) and the period hours
+      (07.00, 19.00, 23.00 by default, Directive 2002/49/EC Annex I), which the
+      road-traffic-noise-lden exposure holds: the format has no section for an exposure, and
+      neither is a parameter of a model or source term here;
+    - the noise effect's 54 dB threshold: an effect's magnitude holds value, unit, relative
+      and basis and nothing else, so the threshold stays in the effect's words.
+  Either would travel once the format names a place for it; a parameter node invented to carry
+  them would put an exposure's definition under a model it does not belong to.
+  At 2d04b46 the run exported 2 models, 3 source terms, 7 parameter sets, 65 parameters,
   4 effects, 1 scenario and 1 fixture. Omitted: 1 parameter, 0 models, 0 source terms.
-  New are WHO HEAT's cycling reference volume (100 min/week), benefit cap (45%), cap volume
+  New then were WHO HEAT's cycling reference volume (100 min/week), benefit cap (45%), cap volume
   (447 min/week), age band (20–64) and speed (14 km/h), all verified in kahlmeier-2017, and
   AirQ+'s adult lower age (30 yr), verified in who-europe-2020. The omitted parameter is the
   4.1 km cycling trip distance, whose unit km/trip has no engine unit. The run at 1729a39

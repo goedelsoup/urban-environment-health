@@ -127,13 +127,35 @@ FORMULATIONS = {
 }
 
 
-# A parameter set's context: the conditions the set holds under, in the source term's own words
-# through the tag that governs them, whitespace collapsed. Keyed by (source term, set id); the
-# check holds each to the node. EMEP/EEA's speed corrections take the mean trip speed.
+# A parameter set's context: the conditions the set holds under, in the source term's own words,
+# as one or more of its sentences each through the tag that governs it, whitespace collapsed and
+# joined by a space. Keyed by (source term, set id); the check holds each part to the node.
+# EMEP/EEA's speed corrections take the mean trip speed, and its Tier 2 factors are one vehicle
+# class; its Tier 1 is the fallback where vehicle-km are not split by speed; CNOSSOS-EU's
+# Table F-1 coefficients held are category 1's.
 CONTEXTS = {
+    ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-1"): (
+        "The guidebook names the tier: Tier 2 must be used where the wear sources are a key "
+        "category or disaggregated activity data are available, and its decision tree sends "
+        "vehicle-km disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km "
+        "alone. [verified]",),
     ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-2"): (
         "V is the mean trip speed, not the constant travelling speed, and the corrections, "
-        "measured on passenger cars, are to be used for all vehicle categories. [verified]"),
+        "measured on passenger cars, are to be used for all vehicle categories. [verified]",
+        "The Tier 2 factors held are each one vehicle class, the medium ICE passenger car. "
+        "Tables 3-4, 3-6 and 3-8 give a row per segment (Mini, Small, Medium, Large) and "
+        "powertrain (ICE, Hybrid, PHEV, BEV), as well as two-wheelers, light-commercial and "
+        "heavy-duty vehicles. Tier 1's \"Passenger cars\" are \"small or larger family cars\", "
+        "and its TSP factors equal the Medium ICE rows: tyre and brake 0.0229 = 0.0107 + 0.0122, "
+        "and road 0.0150. The chapter gives no fleet shares and no fleet-weighted factor. "
+        "[verified]",
+        "The guidebook names the tier: Tier 2 must be used where the wear sources are a key "
+        "category or disaggregated activity data are available, and its decision tree sends "
+        "vehicle-km disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km "
+        "alone. [verified]"),
+    ("source-term/cnossos-rolling-noise.yml", "eu-2021"): (
+        "The coefficients below are for category 1 (light motor vehicles), from the table as "
+        "replaced by Delegated Directive (EU) 2021/1226. [verified]",),
 }
 
 
@@ -587,7 +609,7 @@ def source_terms(graph, sets, omitted):
         entry["parameter_sets"] = sets[term]
         for s in entry["parameter_sets"]:
             if (term, s["id"]) in CONTEXTS:
-                s["context"] = CONTEXTS[(term, s["id"])]
+                s["context"] = " ".join(CONTEXTS[(term, s["id"])])
         out.append(entry)
     return out
 
@@ -632,15 +654,15 @@ def check(pack, graph):
                 if r and "value" in p and not r["min"] <= p["value"] <= r["max"]:
                     problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
         for s in m["parameter_sets"]:
-            c = s.get("context")
-            if c is None:
+            if s.get("context") is None:
                 continue
             flat = " ".join(body(m["node"]).decode().split())
-            if "[open]" in c or not re.search(r"\[(verified|inference)\]$", c):
-                problems.append(f"{m['node']}#{s['id']}: context ends in no [verified] "
-                                "or [inference]")
-            elif c not in flat:
-                problems.append(f"{m['node']}#{s['id']}: context not in the node: {c!r}")
+            for c in CONTEXTS.get((m["node"], s["id"]), (s["context"],)):
+                if "[open]" in c or not re.search(r"\[(verified|inference)\]$", c):
+                    problems.append(f"{m['node']}#{s['id']}: context part ends in no [verified] "
+                                    "or [inference]")
+                elif c not in flat:
+                    problems.append(f"{m['node']}#{s['id']}: context not in the node: {c!r}")
         ids = [s["id"] for s in m["parameter_sets"]]
         problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
     return problems
