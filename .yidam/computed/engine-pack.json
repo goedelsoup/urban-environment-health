@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "2d04b4626de614d094e28dcb1c3170f2789b720a",
+  "corpus_commit": "0362e2c4a18c641fad337f2ffa9a993279ed8c92",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -281,6 +281,18 @@
           "id": "epa-2012",
           "label": "epa-2012-cool-pavements",
           "parameters": [
+            {
+              "name": "seven_year_age",
+              "symbol": "age (seven-year reflectance)",
+              "value": 7,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-seven-year-age.yml",
+                "span": "value: 7",
+                "tier_span": "[verified]"
+              }
+            },
             {
               "name": "solar_reflectance_aged",
               "symbol": "solar reflectance (aged)",
@@ -645,7 +657,8 @@
                 "note": "The node writes unstated; it is dB because the node states \"It is in dB\" under [inference]."
               }
             }
-          ]
+          ],
+          "context": "The coefficients below are for category 1 (light motor vehicles), from the table as replaced by Delegated Directive (EU) 2021/1226. [verified]"
         },
         {
           "id": "eu-2015",
@@ -743,7 +756,8 @@
                 "tier_span": "term: 0.0093 g km-1 vehicle-1, 95% CI 0.0034–0.0150. [verified]"
               }
             }
-          ]
+          ],
+          "context": "The guidebook names the tier: Tier 2 must be used where the wear sources are a key category or disaggregated activity data are available, and its decision tree sends vehicle-km disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km alone. [verified]"
         },
         {
           "id": "tier-2",
@@ -923,7 +937,7 @@
               }
             }
           ],
-          "context": "V is the mean trip speed, not the constant travelling speed, and the corrections, measured on passenger cars, are to be used for all vehicle categories. [verified]"
+          "context": "V is the mean trip speed, not the constant travelling speed, and the corrections, measured on passenger cars, are to be used for all vehicle categories. [verified] The Tier 2 factors held are each one vehicle class, the medium ICE passenger car. Tables 3-4, 3-6 and 3-8 give a row per segment (Mini, Small, Medium, Large) and powertrain (ICE, Hybrid, PHEV, BEV), as well as two-wheelers, light-commercial and heavy-duty vehicles. Tier 1's \"Passenger cars\" are \"small or larger family cars\", and its TSP factors equal the Medium ICE rows: tyre and brake 0.0229 = 0.0107 + 0.0122, and road 0.0150. The chapter gives no fleet shares and no fleet-weighted factor. [verified] The guidebook names the tier: Tier 2 must be used where the wear sources are a key category or disaggregated activity data are available, and its decision tree sends vehicle-km disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km alone. [verified]"
         }
       ]
     }
