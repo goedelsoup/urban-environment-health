@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 664de1fafdb93b2cb349cefd474c7e0d5e9933fed5984d5526ea660ca17b7e8e
+input_state: ffe634aaaea2c325ca6e8157d6a802e6730d5240924bf8659cb8ef016d95705d
 input:
-  commit: 9c71a0d53c5f7d197ee2b53902d999c6ff64a1cb
+  commit: 5ad1102259b4c2a31d0503ed6263d0dd5d8c4746
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -66,7 +66,7 @@ input:
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-seven-year-age.yml
     sha256: 3403d373d8844af641f6d77dadcc09d210cafb782693bf13bf99753ce8839ea3
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml
-    sha256: b41d7d983e46541bf4466ad2f1e818a855d218578e60b90436b410350016edbd
+    sha256: 3266c67931fd8a2727b8ee25b4c011e5b7ddf2b54d60cfde7523d41e98f850d8
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml
     sha256: 7be049abfcc9ebb03ed15175497c284008c61b3e40ef7f9311a13e4340d3f30c
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-seven-years.yml
@@ -207,12 +207,12 @@ input:
     sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
     sha256: 26b21d3e86b6b8c06f3ed33dd74e1b7e7a3d4c3b4e87be560e255e0f0d434925
-  resolved_graph_sha256: 95a54317b3b6c365ecfeaff6c6ac3074b69399f416b0c286a765ca06410edd52
+  resolved_graph_sha256: ed20a264eee4d07390fb2e3a5e42ce05a18eb6a08ac887b75cd95b1c68a22898
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 09f971c88845013cee7a780119321ee1864acfb27b5d4014e8c13cb94517f59c
+  sha256: bc88a719f1abe6f319e5e6a3acff58bc3c972274302443d7b698186ef8a8bfb0
 - path: .yidam/computed/engine-pack.json
-  sha256: 71e755cdbdffd4ea0a2a104631ac943000b15df942f3215cc561c42394bcc0c8
+  sha256: fb1a16ad4a99624f81fa8533ef655f8a588530fb8a019f50e70fef01e0215c8f
