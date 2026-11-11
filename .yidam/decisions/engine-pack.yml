@@ -105,7 +105,15 @@ decision: |
       with asphalt concrete starts again at the fresh value, at [inference], since the study
       counts age from resurfacing; and that a chip seal does not, its albedo about 67 ± 10% of
       its aggregate's. Asked by city-engine at b1993c83 (`asphalt-albedo-course`), whose
-      straight line and restart stood in for both.
+      straight line and restart stood in for both. Asphalt's roesler-sen-2016 set, the fitted
+      α(N) = α0 + A·N^B as aging_alpha_0, aging_a and aging_b, carries the fit and its four
+      sections [verified]; that the curve is nearly a step, its first year the functional
+      form's, and the data flat after it [inference]; that the age-zero point is a new overlay
+      on an older section [verified], so an overlay restarts the course [inference]; and that
+      the fit is one site's, its at-construction 0.12 not the fresh 0.04–0.05, so the set is a
+      course of its own and not one to splice between epa-2012's values [inference]. Asked by
+      city-engine at 3503c53a (`asphalt-albedo-course`), whose straight line still stood in
+      for a course.
     - Fidelity by model_family: health-impact-assessment → macro. Both models multiply a
       relative risk, a baseline rate and a population over a city and a year: an analytical
       citywide calculation, with no network loading (meso) and no agents (micro).
@@ -131,7 +139,11 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
-  Against the corpus at 3ab6ea8 the run exports 2 models, 3 source terms, 7 parameter sets,
+  Against the corpus at 0fe1303 the run exports 2 models, 3 source terms, 8 parameter sets,
+  69 parameters, 4 effects, 1 scenario and 1 fixture, and omits the same 1 parameter. New is
+  asphalt's roesler-sen-2016 set: α0 0.1214, A 0.1056 and B 0.0152, each verified in unit 1,
+  fitted to four Rantoul sections aged 0 to 8 years.
+  Against the corpus at 3ab6ea8 the run exported 2 models, 3 source terms, 7 parameter sets,
   66 parameters, 4 effects, 1 scenario and 1 fixture, and omits the same 1 parameter. New is
   asphalt's seven-year age (7 yr, verified in epa-2012), which the aged reflectance's name
   alone carried. Asked by city-engine 2026-11-10 and not answerable under pack_format 1:

@@ -1,0 +1,23 @@
+class: parameter
+label: Asphalt aging albedo model, at-construction albedo (α0)
+description: |
+  The at-construction albedo in the aging model α(N) = α0 + A·N^B behind the [asphalt pavement
+  albedo](../source-term/asphalt-pavement-albedo.yml) term: 0.1214, the measured albedo of a new
+  asphalt overlay at the Rantoul test track, as a fraction. [verified] It is one site's and well
+  above the fresh 0.04–0.05 Pomerantz et al. 2000 report; it belongs with A and B of the same
+  fit, not with another source's endpoints. [inference]
+  Source: [Roesler & Sen 2016](../../catalog/roesler-sen-2016-impact-of-pavements-urban-heat-island.md), §5.3.3, Equation 5.3, p. 52.
+properties:
+  symbol: α0
+  value: 0.1214
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/roesler-sen-2016-impact-of-pavements-urban-heat-island.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

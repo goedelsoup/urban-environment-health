@@ -1,0 +1,23 @@
+class: parameter
+label: Asphalt aging albedo model, weathering coefficient (A)
+description: |
+  The coefficient A in the aging model α(N) = α0 + A·N^B behind the [asphalt pavement
+  albedo](../source-term/asphalt-pavement-albedo.yml) term: 0.1056, in albedo as a fraction, fitted
+  to four Rantoul asphalt sections aged 0 to 8 years and said to depend on the local climate and
+  weathering. [verified] With B near zero, α0 + A is about the albedo the fit reaches within the
+  first year. [inference]
+  Source: [Roesler & Sen 2016](../../catalog/roesler-sen-2016-impact-of-pavements-urban-heat-island.md), §5.3.3, Equation 5.3, p. 52.
+properties:
+  symbol: A
+  value: 0.1056
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../source-term/asphalt-pavement-albedo.yml
+    relationship: parameter-of
+  - target: ../../catalog/roesler-sen-2016-impact-of-pavements-urban-heat-island.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

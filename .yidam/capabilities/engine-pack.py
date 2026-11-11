@@ -133,7 +133,9 @@ FORMULATIONS = {
 # EMEP/EEA's speed corrections take the mean trip speed, and its Tier 2 factors are one vehicle
 # class; its Tier 1 is the fallback where vehicle-km are not split by speed; CNOSSOS-EU's
 # Table F-1 coefficients held are category 1's; asphalt's EPA set holds no course between its values,
-# and restarts on an asphalt-concrete resurfacing but not on a chip seal.
+# and restarts on an asphalt-concrete resurfacing but not on a chip seal; asphalt's Roesler and Sen
+# set is one site's fitted course, nearly a step, restarted by an overlay, and not to be spliced
+# onto the EPA set's values.
 CONTEXTS = {
     ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-1"): (
         "The guidebook names the tier: Tier 2 must be used where the wear sources are a key "
@@ -163,6 +165,24 @@ CONTEXTS = {
         "fresh. [inference]",
         "A chip seal is a resurfacing that does not: its albedo is about 67 ± 10% of its "
         "aggregate's, in Pomerantz et al. 2000 (p. 11). [verified]"),
+    ("source-term/asphalt-pavement-albedo.yml", "roesler-sen-2016"): (
+        "A course is held for one site. Roesler and Sen 2016 fit α(N) = α0 + A·N^B, N the age in "
+        "years, to asphalt sections of known age at a test track in Rantoul, Illinois, and "
+        "calibrate it as α(N) = 0.1214 + 0.1056·N^0.0152 from four sections aged 0, 1, 7 and 8 "
+        "years, of albedo 0.1214, 0.2272, 0.2266 and 0.2338, with an RMSE of 0.0025. [verified]",
+        "With an exponent that small the curve is nearly a step: 0.121 at construction, 0.227 at "
+        "one year, 0.230 at seven and eight. No section was measured between construction and "
+        "one year, so the first year's shape is the functional form's and not the data's, and "
+        "after the first year the data show no rise beyond ASTM E1918's precision of 0.01. "
+        "[inference]",
+        "The age-zero section is a new asphalt overlay, laid in 2014 on a section built in 2007, "
+        "and it measured 0.1214 where the older surface measured 0.2338. [verified]",
+        "So an asphalt overlay restarts the course at its at-construction albedo, as Pomerantz et "
+        "al. 2000's counting of age from resurfacing implies. [inference]",
+        "The fit is one site's, with aggregate and binder from the same sources, and its "
+        "at-construction 0.12 is not the fresh 0.04–0.05 of Pomerantz et al. 2000 and the "
+        "chapter, so its three values are a course of their own and not a course between the "
+        "chapter's initial and aged values. [inference]"),
     ("source-term/cnossos-rolling-noise.yml", "eu-2021"): (
         "The coefficients below are for category 1 (light motor vehicles), from the table as "
         "replaced by Delegated Directive (EU) 2021/1226. [verified]",),

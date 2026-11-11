@@ -52,6 +52,9 @@ Sorted by: kind, then alphabetically.
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 54 |
 | [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 14v / 3i / 1o | 2v / 1i / 0o | 111 |
+| [asphalt-pavement-albedo-aging-a.yml](parameter/asphalt-pavement-albedo-aging-a.yml) | parameter | Asphalt aging albedo model, weathering coefficient (A) | 3 | 1v / 1i / 0o | — | 23 |
+| [asphalt-pavement-albedo-aging-alpha-0.yml](parameter/asphalt-pavement-albedo-aging-alpha-0.yml) | parameter | Asphalt aging albedo model, at-construction albedo (α0) | 3 | 1v / 1i / 0o | — | 23 |
+| [asphalt-pavement-albedo-aging-b.yml](parameter/asphalt-pavement-albedo-aging-b.yml) | parameter | Asphalt aging albedo model, weathering exponent (B) | 3 | 1v / 1i / 0o | — | 23 |
 | [asphalt-pavement-albedo-seven-year-age.yml](parameter/asphalt-pavement-albedo-seven-year-age.yml) | parameter | Conventional asphalt's age at its seven-year solar reflectance | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-aged.yml](parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml) | parameter | Conventional asphalt solar reflectance, aged | 3 | 1v / 0i / 0o | — | 22 |
 | [asphalt-pavement-albedo-solar-reflectance-initial.yml](parameter/asphalt-pavement-albedo-solar-reflectance-initial.yml) | parameter | Conventional asphalt solar reflectance, initial | 3 | 1v / 0i / 0o | — | 21 |
@@ -120,7 +123,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-trip-distance-cycling.yml](parameter/who-heat-trip-distance-cycling.yml) | parameter | WHO HEAT default distance per bicycle trip | 4 | 2v / 1i / 0o | — | 27 |
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 3v / 1i / 0o | — | 32 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 5 | 7v / 6i / 2o | 0v / 1i / 0o | 62 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 6 | 9v / 9i / 2o | 0v / 1i / 0o | 83 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 7v / 8i / 0o | 0v / 1i / 0o | 78 |
 <!-- /REGEN -->
