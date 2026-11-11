@@ -5,6 +5,10 @@ description: |
   pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 15–20%. [verified] A summary
   of cited US studies, not a measurement.
   Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), Table 2, p. 15.
+  The study it cites for the range measured less: pavements more than five years old averaged
+  0.12 ± 0.03, and none was above about 0.16. [verified] Source: [Pomerantz et al.
+  2000](../../catalog/pomerantz-2000-pavement-temperatures-air-temperatures.md), p. 4. The range
+  stands as the chapter states it; its upper end is not the cited study's. [inference]
 properties:
   symbol: solar reflectance (aged)
   unit: "%"
@@ -17,6 +21,8 @@ links:
   - target: ../source-term/asphalt-pavement-albedo.yml
     relationship: parameter-of
   - target: ../../catalog/epa-2012-cool-pavements.md
+    relationship: cites
+  - target: ../../catalog/pomerantz-2000-pavement-temperatures-air-temperatures.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
