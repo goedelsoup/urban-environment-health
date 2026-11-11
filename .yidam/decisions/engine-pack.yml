@@ -155,6 +155,20 @@ decision: |
       and basis and nothing else, so the threshold stays in the effect's words.
   Either would travel once the format names a place for it; a parameter node invented to carry
   them would put an exposure's definition under a model it does not belong to.
+  Proposed to city-engine as the places, and not written there: both optional, so a pack
+  without them stays valid under pack_format 1.
+    - a top-level `exposures` array, one entry per exposure node: `node`, `label`, `metric`
+      (Lden), `unit` (dB), `parameters` as a parameter set's are (name, value, unit, tier,
+      source), here evening_penalty 5 dB and night_penalty 10 dB, and `periods`, each a
+      name, a local `start` and `end` and a source, with a `movable` flag and note where the
+      corpus says a jurisdiction may move them, as Annex I says of all three;
+    - `magnitude.threshold` on an effect: `value`, `unit`, `tier` and `source`, here 54 dB
+      Lden verified in the noise pathway, read as the level below which `value` is not
+      applied, and silent on what holds below it, which the basis states.
+  Until then the generator curates the six figures, span-checks them as it does the pack's,
+  and writes them to engine-pack-omissions.yml under `awaiting_format`, each with its
+  proposed place, so that once the schema accepts them emitting them is a move and not a
+  new reading. [inference]
   At 2d04b46 the run exported 2 models, 3 source terms, 7 parameter sets, 65 parameters,
   4 effects, 1 scenario and 1 fixture. Omitted: 1 parameter, 0 models, 0 source terms.
   New then were WHO HEAT's cycling reference volume (100 min/week), benefit cap (45%), cap volume

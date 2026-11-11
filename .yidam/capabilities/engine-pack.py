@@ -263,6 +263,40 @@ EFFECTS = [
                    "exported.")},
 ]
 
+# Figures city-engine asked for (2026-11-10) that pack_format 1 has no place for. They are
+# curated and span-checked like the rest, and written to the omissions file under
+# `awaiting_format`, each with the place .yidam/decisions/engine-pack.yml proposes for it, so
+# that emitting them once the schema accepts them is a move and not a new reading.
+LDEN = "exposure/road-traffic-noise-lden.yml"
+LDEN_WHO = src(LDEN, "with a 5 dB penalty",
+               "It is the indicator of WHO's 2018 guideline level for average road traffic noise. "
+               "[verified]")
+LDEN_ANNEX = src(LDEN, "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time.",
+                 "without the reflection from the façade itself. [verified]",
+                 "The act's default; a Member State chooses when the day starts and may shorten "
+                 "the evening by one or two hours, lengthening the day or night to match.")
+AWAITING = [
+    {"place": f"exposures[{LDEN}].parameters.evening_penalty", "value": 5, "unit": "dB",
+     "tier": "verified",
+     "source": LDEN_WHO},
+    {"place": f"exposures[{LDEN}].parameters.night_penalty", "value": 10, "unit": "dB",
+     "tier": "verified",
+     "source": src(LDEN, "added to the evening and 10 dB to the night",
+                   LDEN_WHO["tier_span"])},
+    {"place": f"exposures[{LDEN}].periods.day", "value": "07:00-19:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": f"exposures[{LDEN}].periods.evening", "value": "19:00-23:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": f"exposures[{LDEN}].periods.night", "value": "23:00-07:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": "effects[road-noise-raises-ihd-incidence].magnitude.threshold", "value": 54,
+     "unit": "dB", "tier": "verified",
+     "source": src(NOISE, "The curve suggests a threshold at 54 dB,",
+                   "with 1.05 (1.02–1.08) per 10 dB above it. [verified]",
+                   "Suggested by the curve, not estimated as a parameter; the effect's basis "
+                   "also says none below about 55 dB.")},
+]
+
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -730,6 +764,10 @@ def main():
         "fixtures": FIXTURES,
     }
     problems = check(pack, graph)
+    problems += [f"awaiting/{a['place']} ({a['source']['node']}): {problem}"
+                 for a in AWAITING if (problem := span_problem(a["source"], a["tier"]))]
+    problems += [f"awaiting/{a['place']}: {a['source']['node']} is not a node in the input tree"
+                 for a in AWAITING if a["source"]["node"] not in graph]
     if problems:
         raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
 
@@ -768,6 +806,14 @@ def main():
     for kind in ("models", "source_terms", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    lines.append("awaiting_format:" + ("" if AWAITING else " []"))
+    for a in AWAITING:
+        v = a["value"] if isinstance(a["value"], (int, float)) else yaml_str(a["value"])
+        lines += [f"  - place: {yaml_str(a['place'])}", f"    value: {v}",
+                  f"    unit: {yaml_str(a['unit'])}", f"    tier: {a['tier']}",
+                  f"    node: {a['source']['node']}", f"    span: {yaml_str(a['source']['span'])}"]
+        if "note" in a["source"]:
+            lines.append(f"    note: {yaml_str(a['source']['note'])}")
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
