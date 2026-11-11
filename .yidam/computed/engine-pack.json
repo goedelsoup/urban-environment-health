@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "0362e2c4a18c641fad337f2ffa9a993279ed8c92",
+  "corpus_commit": "9c71a0d53c5f7d197ee2b53902d999c6ff64a1cb",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -306,7 +306,7 @@
               "source": {
                 "node": "parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml",
                 "span": "lower: 15\n  upper: 20",
-                "tier_span": "pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 15–20%. [verified]"
+                "tier_span": "0.12 ± 0.03, and none was above about 0.16. [verified]"
               }
             },
             {
@@ -333,7 +333,8 @@
                 "tier_span": "pavement albedo](../source-term/asphalt-pavement-albedo.yml) term: 20%. [verified]"
               }
             }
-          ]
+          ],
+          "context": "No course from asphalt's initial to its aged reflectance is held, in the chapter or in Pomerantz et al. 2000, so a straight line between them is a reader's assumption. [inference] A street resurfaced with asphalt concrete starts again at the fresh value: Pomerantz et al. 2000 counts a pavement's age from its resurfacing, and a pavement of age zero is fresh. [inference] A chip seal is a resurfacing that does not: its albedo is about 67 ± 10% of its aggregate's, in Pomerantz et al. 2000 (p. 11). [verified]"
         }
       ]
     },
