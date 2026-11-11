@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "5ad1102259b4c2a31d0503ed6263d0dd5d8c4746",
+  "corpus_commit": "0fe1303299f51cb0ebbcf56c25616b8f73e213a3",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -277,6 +277,48 @@
         "tier_span": "asphalt and concrete pavements reflect 5 to 40 percent. [verified]"
       },
       "parameter_sets": [
+        {
+          "id": "roesler-sen-2016",
+          "label": "roesler-sen-2016-impact-of-pavements-urban-heat-island",
+          "parameters": [
+            {
+              "name": "aging_a",
+              "symbol": "A",
+              "value": 0.1056,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-a.yml",
+                "span": "value: 0.1056",
+                "tier_span": "weathering. [verified]"
+              }
+            },
+            {
+              "name": "aging_alpha_0",
+              "symbol": "α0",
+              "value": 0.1214,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-alpha-0.yml",
+                "span": "value: 0.1214",
+                "tier_span": "asphalt overlay at the Rantoul test track, as a fraction. [verified]"
+              }
+            },
+            {
+              "name": "aging_b",
+              "symbol": "B",
+              "value": 0.0152,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-b.yml",
+                "span": "value: 0.0152",
+                "tier_span": "weathering. [verified]"
+              }
+            }
+          ]
+        },
         {
           "id": "epa-2012",
           "label": "epa-2012-cool-pavements",

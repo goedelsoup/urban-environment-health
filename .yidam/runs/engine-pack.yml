@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: ffe634aaaea2c325ca6e8157d6a802e6730d5240924bf8659cb8ef016d95705d
+input_state: 6225aacd31b2b86f0bf1b3058c26f106d00bc0be63fff50ba4fedb1614e65816
 input:
-  commit: 5ad1102259b4c2a31d0503ed6263d0dd5d8c4746
+  commit: 0fe1303299f51cb0ebbcf56c25616b8f73e213a3
   manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -63,6 +63,12 @@ input:
     sha256: cb15ac007609c8600e538b0356ab03b480a4c7cf6e44ea6d2b1c3567b81b3614
   - path: .yidam/corpus/parameter/README.md
     sha256: 3e83d1dec37d6701613bea5b39c67d0468da45622db9333b331984b86a53c69b
+  - path: .yidam/corpus/parameter/asphalt-pavement-albedo-aging-a.yml
+    sha256: 5c8cfe7e9b4ecca0de76ad0818ecfbf11109a88e9a66f1e81061dc203f7f08ce
+  - path: .yidam/corpus/parameter/asphalt-pavement-albedo-aging-alpha-0.yml
+    sha256: 789143ef0957ac2086ef7b7d45adb9d0766d5195950bf593a52d39d27d5d3765
+  - path: .yidam/corpus/parameter/asphalt-pavement-albedo-aging-b.yml
+    sha256: f54259a4e0bb4accaee759a8de1208044b4ae386e514de8d46a63bab5300d1eb
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-seven-year-age.yml
     sha256: 3403d373d8844af641f6d77dadcc09d210cafb782693bf13bf99753ce8839ea3
   - path: .yidam/corpus/parameter/asphalt-pavement-albedo-solar-reflectance-aged.yml
@@ -202,17 +208,17 @@ input:
   - path: .yidam/corpus/source-term/README.md
     sha256: 4ae63f6eef168369d1f0728c835d5d6040f5dc4abf0777dc29b2c0e9fe0860bc
   - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
-    sha256: c006d7530114977da26f5302aa5f7209fb2b8342235ec9f6ad1d3c12a35f938b
+    sha256: 5fdc8fc54c026e50b10c71c13813e852403a05189c61c952ebfff23ef5f55467
   - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
     sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
     sha256: 26b21d3e86b6b8c06f3ed33dd74e1b7e7a3d4c3b4e87be560e255e0f0d434925
-  resolved_graph_sha256: ed20a264eee4d07390fb2e3a5e42ce05a18eb6a08ac887b75cd95b1c68a22898
+  resolved_graph_sha256: 2c5b232799f9df9bab4f2d6e29de13aa2458df3db938f2e3653909911edfc09e
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: bc88a719f1abe6f319e5e6a3acff58bc3c972274302443d7b698186ef8a8bfb0
+  sha256: d4c3099353dedbdbcc3b8201ed5893ee22cd1f2659d4dbaf33050bb5db14d036
 - path: .yidam/computed/engine-pack.json
-  sha256: fb1a16ad4a99624f81fa8533ef655f8a588530fb8a019f50e70fef01e0215c8f
+  sha256: 8ca4acbca0f2c1146007d9f2bd6db1a68d8aa4122f6b532ba53e7810c08b16f2
