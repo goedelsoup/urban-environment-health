@@ -132,7 +132,8 @@ FORMULATIONS = {
 # joined by a space. Keyed by (source term, set id); the check holds each part to the node.
 # EMEP/EEA's speed corrections take the mean trip speed, and its Tier 2 factors are one vehicle
 # class; its Tier 1 is the fallback where vehicle-km are not split by speed; CNOSSOS-EU's
-# Table F-1 coefficients held are category 1's.
+# Table F-1 coefficients held are category 1's; asphalt's EPA set holds no course between its values,
+# and restarts on an asphalt-concrete resurfacing but not on a chip seal.
 CONTEXTS = {
     ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-1"): (
         "The guidebook names the tier: Tier 2 must be used where the wear sources are a key "
@@ -153,6 +154,15 @@ CONTEXTS = {
         "category or disaggregated activity data are available, and its decision tree sends "
         "vehicle-km disaggregated by speed to Tier 2, leaving Tier 1's defaults for vehicle-km "
         "alone. [verified]"),
+    ("source-term/asphalt-pavement-albedo.yml", "epa-2012"): (
+        "No course from asphalt's initial to its aged reflectance is held, in the chapter or in "
+        "Pomerantz et al. 2000, so a straight line between them is a reader's assumption. "
+        "[inference]",
+        "A street resurfaced with asphalt concrete starts again at the fresh value: Pomerantz et "
+        "al. 2000 counts a pavement's age from its resurfacing, and a pavement of age zero is "
+        "fresh. [inference]",
+        "A chip seal is a resurfacing that does not: its albedo is about 67 ± 10% of its "
+        "aggregate's, in Pomerantz et al. 2000 (p. 11). [verified]"),
     ("source-term/cnossos-rolling-noise.yml", "eu-2021"): (
         "The coefficients below are for category 1 (light motor vehicles), from the table as "
         "replaced by Delegated Directive (EU) 2021/1226. [verified]",),

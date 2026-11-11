@@ -120,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-trip-distance-cycling.yml](parameter/who-heat-trip-distance-cycling.yml) | parameter | WHO HEAT default distance per bicycle trip | 4 | 2v / 1i / 0o | — | 27 |
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 3v / 1i / 0o | — | 32 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 4 | 4v / 5i / 2o | 0v / 1i / 0o | 48 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 5 | 7v / 6i / 2o | 0v / 1i / 0o | 62 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 7v / 8i / 0o | 0v / 1i / 0o | 78 |
 <!-- /REGEN -->

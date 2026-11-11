@@ -99,7 +99,13 @@ decision: |
       carries that choice alone: Tier 2 where vehicle-km are disaggregated by speed, Tier 1's
       defaults for vehicle-km alone. CNOSSOS-EU eu-2021 carries "The coefficients below are
       for category 1 (light motor vehicles) …". Asked by city-engine 2026-11-10, whose
-      defaults stood in for which vehicle each set is for and which tier to run.
+      defaults stood in for which vehicle each set is for and which tier to run. Asphalt's
+      epa-2012 carries, from Pomerantz et al. 2000, that no course from the initial to the aged
+      reflectance is held, so a straight line is a reader's assumption; that a street resurfaced
+      with asphalt concrete starts again at the fresh value, at [inference], since the study
+      counts age from resurfacing; and that a chip seal does not, its albedo about 67 ± 10% of
+      its aggregate's. Asked by city-engine at b1993c83 (`asphalt-albedo-course`), whose
+      straight line and restart stood in for both.
     - Fidelity by model_family: health-impact-assessment → macro. Both models multiply a
       relative risk, a baseline rate and a population over a city and a year: an analytical
       citywide calculation, with no network loading (meso) and no agents (micro).

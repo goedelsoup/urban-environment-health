@@ -6,12 +6,24 @@ description: |
   binder oxidizes and aggregate is exposed; it may reach 20% after seven years. Conventional
   asphalt and concrete pavements reflect 5 to 40 percent. [verified]
   Source: [US EPA 2012](../../catalog/epa-2012-cool-pavements.md), §1.2 (p. 5) and Table 2 (p. 15).
-  These are the chapter's summaries of US studies it cites, which were not read. [verified]
+  These are the chapter's summaries of US studies it cites; of those, only Pomerantz et al.
+  2000, below, has been read. [verified]
   No course between the initial and the seven-year value is held: the chapter's Figure 4 plots
   typical reflectance over six years as a chart without stated values, and what was read of
-  the chapter says nothing of resurfacing. [verified] So any line from 5% to 20% is a reader's
-  assumption, and that a resurfaced street restarts at the initial value rests only on
-  reading "initially" as "when laid". [inference]
+  the chapter says nothing of resurfacing. [verified]
+  The study the chapter cites for its initial and aged values measured East Bay streets of
+  known age, from Public Works records of street resurfacing, new to 18 years old: a fresh
+  pavement about 0.04 to 0.05, pavements more than five years old 0.12 ± 0.03 on average, and
+  none above about 0.16. It fits no curve to its points and tabulates no value by year.
+  [verified] Source: [Pomerantz et al. 2000](../../catalog/pomerantz-2000-pavement-temperatures-air-temperatures.md),
+  pp. 3–4 and Figure 1. No course from asphalt's initial to its aged reflectance is held, in the
+  chapter or in Pomerantz et al. 2000, so a straight line between them is a reader's
+  assumption. [inference] A street resurfaced with asphalt concrete starts again at the fresh
+  value: Pomerantz et al. 2000 counts a pavement's age from its resurfacing, and a pavement of
+  age zero is fresh. [inference] A chip seal is a resurfacing that does not: its albedo is about
+  67 ± 10% of its aggregate's, in Pomerantz et al. 2000 (p. 11). [verified] The chapter's aged range stands above what it cites: the study reports
+  no ordinary pavement above about 0.16 where the chapter writes 15–20%, and the chapter's 20%
+  at seven years cites another study, Tran et al. 2008, which was not read. [verified]
   So asphalt absorbs most of the sunlight that falls on it, stores it and re-emits it into the
   urban canopy layer. [inference] A surface's albedo is not a city's: in a land model of 60
   North American cities, the cities' effective albedo, facets and geometry combined, made them
@@ -43,6 +55,8 @@ links:
   - target: ../../catalog/epa-2012-cool-pavements.md
     relationship: cites
   - target: ../../catalog/li-2019-uhi-aerodynamics-or-imperviousness.md
+    relationship: cites
+  - target: ../../catalog/pomerantz-2000-pavement-temperatures-air-temperatures.md
     relationship: cites
   - target: ../source-term.ont.yml
     relationship: instance-of
