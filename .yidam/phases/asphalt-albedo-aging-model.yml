@@ -1,0 +1,9 @@
+format_version: 1
+phase: asphalt-albedo-aging-model
+type: Investigation
+input:
+  commit: f7137b4f758b6fdfd329a4094ddd8da55b13507a
+  manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

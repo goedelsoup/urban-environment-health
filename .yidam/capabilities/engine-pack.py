@@ -133,7 +133,9 @@ FORMULATIONS = {
 # EMEP/EEA's speed corrections take the mean trip speed, and its Tier 2 factors are one vehicle
 # class; its Tier 1 is the fallback where vehicle-km are not split by speed; CNOSSOS-EU's
 # Table F-1 coefficients held are category 1's; asphalt's EPA set holds no course between its values,
-# and restarts on an asphalt-concrete resurfacing but not on a chip seal.
+# and restarts on an asphalt-concrete resurfacing but not on a chip seal; asphalt's Roesler and Sen
+# set is one site's fitted course, nearly a step, restarted by an overlay, and not to be spliced
+# onto the EPA set's values.
 CONTEXTS = {
     ("source-term/road-vehicle-non-exhaust-pm25.yml", "tier-1"): (
         "The guidebook names the tier: Tier 2 must be used where the wear sources are a key "
@@ -163,6 +165,24 @@ CONTEXTS = {
         "fresh. [inference]",
         "A chip seal is a resurfacing that does not: its albedo is about 67 ± 10% of its "
         "aggregate's, in Pomerantz et al. 2000 (p. 11). [verified]"),
+    ("source-term/asphalt-pavement-albedo.yml", "roesler-sen-2016"): (
+        "A course is held for one site. Roesler and Sen 2016 fit α(N) = α0 + A·N^B, N the age in "
+        "years, to asphalt sections of known age at a test track in Rantoul, Illinois, and "
+        "calibrate it as α(N) = 0.1214 + 0.1056·N^0.0152 from four sections aged 0, 1, 7 and 8 "
+        "years, of albedo 0.1214, 0.2272, 0.2266 and 0.2338, with an RMSE of 0.0025. [verified]",
+        "With an exponent that small the curve is nearly a step: 0.121 at construction, 0.227 at "
+        "one year, 0.230 at seven and eight. No section was measured between construction and "
+        "one year, so the first year's shape is the functional form's and not the data's, and "
+        "after the first year the data show no rise beyond ASTM E1918's precision of 0.01. "
+        "[inference]",
+        "The age-zero section is a new asphalt overlay, laid in 2014 on a section built in 2007, "
+        "and it measured 0.1214 where the older surface measured 0.2338. [verified]",
+        "So an asphalt overlay restarts the course at its at-construction albedo, as Pomerantz et "
+        "al. 2000's counting of age from resurfacing implies. [inference]",
+        "The fit is one site's, with aggregate and binder from the same sources, and its "
+        "at-construction 0.12 is not the fresh 0.04–0.05 of Pomerantz et al. 2000 and the "
+        "chapter, so its three values are a course of their own and not a course between the "
+        "chapter's initial and aged values. [inference]"),
     ("source-term/cnossos-rolling-noise.yml", "eu-2021"): (
         "The coefficients below are for category 1 (light motor vehicles), from the table as "
         "replaced by Delegated Directive (EU) 2021/1226. [verified]",),
@@ -241,6 +261,40 @@ EFFECTS = [
                    "Above each location's minimum-mortality temperature. The relation is a "
                    "curve per location, not a relative risk per degree, so no magnitude is "
                    "exported.")},
+]
+
+# Figures city-engine asked for (2026-11-10) that pack_format 1 has no place for. They are
+# curated and span-checked like the rest, and written to the omissions file under
+# `awaiting_format`, each with the place .yidam/decisions/engine-pack.yml proposes for it, so
+# that emitting them once the schema accepts them is a move and not a new reading.
+LDEN = "exposure/road-traffic-noise-lden.yml"
+LDEN_WHO = src(LDEN, "with a 5 dB penalty",
+               "It is the indicator of WHO's 2018 guideline level for average road traffic noise. "
+               "[verified]")
+LDEN_ANNEX = src(LDEN, "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time.",
+                 "without the reflection from the façade itself. [verified]",
+                 "The act's default; a Member State chooses when the day starts and may shorten "
+                 "the evening by one or two hours, lengthening the day or night to match.")
+AWAITING = [
+    {"place": f"exposures[{LDEN}].parameters.evening_penalty", "value": 5, "unit": "dB",
+     "tier": "verified",
+     "source": LDEN_WHO},
+    {"place": f"exposures[{LDEN}].parameters.night_penalty", "value": 10, "unit": "dB",
+     "tier": "verified",
+     "source": src(LDEN, "added to the evening and 10 dB to the night",
+                   LDEN_WHO["tier_span"])},
+    {"place": f"exposures[{LDEN}].periods.day", "value": "07:00-19:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": f"exposures[{LDEN}].periods.evening", "value": "19:00-23:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": f"exposures[{LDEN}].periods.night", "value": "23:00-07:00", "unit": "local time",
+     "tier": "verified", "source": LDEN_ANNEX},
+    {"place": "effects[road-noise-raises-ihd-incidence].magnitude.threshold", "value": 54,
+     "unit": "dB", "tier": "verified",
+     "source": src(NOISE, "The curve suggests a threshold at 54 dB,",
+                   "with 1.05 (1.02–1.08) per 10 dB above it. [verified]",
+                   "Suggested by the curve, not estimated as a parameter; the effect's basis "
+                   "also says none below about 55 dB.")},
 ]
 
 # ── the graph ─────────────────────────────────────────────────────────────────
@@ -710,6 +764,10 @@ def main():
         "fixtures": FIXTURES,
     }
     problems = check(pack, graph)
+    problems += [f"awaiting/{a['place']} ({a['source']['node']}): {problem}"
+                 for a in AWAITING if (problem := span_problem(a["source"], a["tier"]))]
+    problems += [f"awaiting/{a['place']}: {a['source']['node']} is not a node in the input tree"
+                 for a in AWAITING if a["source"]["node"] not in graph]
     if problems:
         raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
 
@@ -748,6 +806,14 @@ def main():
     for kind in ("models", "source_terms", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    lines.append("awaiting_format:" + ("" if AWAITING else " []"))
+    for a in AWAITING:
+        v = a["value"] if isinstance(a["value"], (int, float)) else yaml_str(a["value"])
+        lines += [f"  - place: {yaml_str(a['place'])}", f"    value: {v}",
+                  f"    unit: {yaml_str(a['unit'])}", f"    tier: {a['tier']}",
+                  f"    node: {a['source']['node']}", f"    span: {yaml_str(a['source']['span'])}"]
+        if "note" in a["source"]:
+            lines.append(f"    note: {yaml_str(a['source']['note'])}")
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 

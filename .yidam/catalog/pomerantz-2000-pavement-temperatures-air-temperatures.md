@@ -77,5 +77,7 @@ A US government-sponsored laboratory report; its terms of reuse were not read.
 ## Currency
 
 A 2000 report; it will not change. Sen & Roesler (2016, *Journal of Cleaner Production* 117)
-fit an aging albedo model to asphalt sections of known age in Illinois, and could hold the
-course this report does not; it was not obtained.
+fit an aging albedo model to asphalt sections of known age in Illinois. The journal paper was
+not obtained. Its text was read as Chapter 5 of
+[Roesler & Sen 2016](roesler-sen-2016-impact-of-pavements-urban-heat-island.md), which holds
+the course this report does not, for one site.

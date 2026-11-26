@@ -1,11 +1,11 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 5ad1102259b4c2a31d0503ed6263d0dd5d8c4746
+input_commit: f3704525b2684c6695c83866812aab35d016a16f
 exported:
   models: 2
   source_terms: 3
-  parameter_sets: 7
-  parameters: 66
+  parameter_sets: 8
+  parameters: 69
   scenarios: 1
   fixtures: 1
   effects: 4
@@ -16,7 +16,7 @@ models:
     sets: [kahlmeier-2017]
 source_terms:
   - source_term: source-term/asphalt-pavement-albedo.yml
-    sets: [epa-2012]
+    sets: [roesler-sen-2016, epa-2012]
   - source_term: source-term/cnossos-rolling-noise.yml
     sets: [eu-2021, eu-2015]
   - source_term: source-term/road-vehicle-non-exhaust-pm25.yml
@@ -28,3 +28,44 @@ omitted_source_terms: []
 omitted_parameters:
   - node: parameter/who-heat-trip-distance-cycling.yml
     reason: "unit 'km/trip' has no engine unit"
+awaiting_format:
+  - place: "exposures[exposure/road-traffic-noise-lden.yml].parameters.evening_penalty"
+    value: 5
+    unit: "dB"
+    tier: verified
+    node: exposure/road-traffic-noise-lden.yml
+    span: "with a 5 dB penalty"
+  - place: "exposures[exposure/road-traffic-noise-lden.yml].parameters.night_penalty"
+    value: 10
+    unit: "dB"
+    tier: verified
+    node: exposure/road-traffic-noise-lden.yml
+    span: "added to the evening and 10 dB to the night"
+  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.day"
+    value: "07:00-19:00"
+    unit: "local time"
+    tier: verified
+    node: exposure/road-traffic-noise-lden.yml
+    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
+    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.evening"
+    value: "19:00-23:00"
+    unit: "local time"
+    tier: verified
+    node: exposure/road-traffic-noise-lden.yml
+    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
+    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.night"
+    value: "23:00-07:00"
+    unit: "local time"
+    tier: verified
+    node: exposure/road-traffic-noise-lden.yml
+    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
+    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+  - place: "effects[road-noise-raises-ihd-incidence].magnitude.threshold"
+    value: 54
+    unit: "dB"
+    tier: verified
+    node: exposure-pathway/road-noise-ischaemic-heart-disease.yml
+    span: "The curve suggests a threshold at 54 dB,"
+    note: "Suggested by the curve, not estimated as a parameter; the effect's basis also says none below about 55 dB."

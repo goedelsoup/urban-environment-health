@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "5ad1102259b4c2a31d0503ed6263d0dd5d8c4746",
+  "corpus_commit": "f3704525b2684c6695c83866812aab35d016a16f",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -277,6 +277,49 @@
         "tier_span": "asphalt and concrete pavements reflect 5 to 40 percent. [verified]"
       },
       "parameter_sets": [
+        {
+          "id": "roesler-sen-2016",
+          "label": "roesler-sen-2016-impact-of-pavements-urban-heat-island",
+          "parameters": [
+            {
+              "name": "aging_a",
+              "symbol": "A",
+              "value": 0.1056,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-a.yml",
+                "span": "value: 0.1056",
+                "tier_span": "weathering. [verified]"
+              }
+            },
+            {
+              "name": "aging_alpha_0",
+              "symbol": "α0",
+              "value": 0.1214,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-alpha-0.yml",
+                "span": "value: 0.1214",
+                "tier_span": "asphalt overlay at the Rantoul test track, as a fraction. [verified]"
+              }
+            },
+            {
+              "name": "aging_b",
+              "symbol": "B",
+              "value": 0.0152,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/asphalt-pavement-albedo-aging-b.yml",
+                "span": "value: 0.0152",
+                "tier_span": "weathering. [verified]"
+              }
+            }
+          ],
+          "context": "A course is held for one site. Roesler and Sen 2016 fit α(N) = α0 + A·N^B, N the age in years, to asphalt sections of known age at a test track in Rantoul, Illinois, and calibrate it as α(N) = 0.1214 + 0.1056·N^0.0152 from four sections aged 0, 1, 7 and 8 years, of albedo 0.1214, 0.2272, 0.2266 and 0.2338, with an RMSE of 0.0025. [verified] With an exponent that small the curve is nearly a step: 0.121 at construction, 0.227 at one year, 0.230 at seven and eight. No section was measured between construction and one year, so the first year's shape is the functional form's and not the data's, and after the first year the data show no rise beyond ASTM E1918's precision of 0.01. [inference] The age-zero section is a new asphalt overlay, laid in 2014 on a section built in 2007, and it measured 0.1214 where the older surface measured 0.2338. [verified] So an asphalt overlay restarts the course at its at-construction albedo, as Pomerantz et al. 2000's counting of age from resurfacing implies. [inference] The fit is one site's, with aggregate and binder from the same sources, and its at-construction 0.12 is not the fresh 0.04–0.05 of Pomerantz et al. 2000 and the chapter, so its three values are a course of their own and not a course between the chapter's initial and aged values. [inference]"
+        },
         {
           "id": "epa-2012",
           "label": "epa-2012-cool-pavements",
