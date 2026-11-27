@@ -314,13 +314,14 @@ AWAITING = [
                    "the dose-response node. Value is the ratio, not ratio − 1.")},
     {"place": f"{ANNOY_OR}.magnitude.value", "value": 3.033, "unit": "1", "tier": "verified",
      "source": src(GUSKI, "3.033", "fields here hold that modelled odds ratio. [verified]",
-                   "Per 10 dB Lden, GRADE low; the review's funnel plots point to overestimation.")},
+                   "Per 10 dB Lden, from the logistic slopes of 19 studies, GRADE high; the review's "
+                   "funnel plots point to an overestimate.")},
     {"place": f"{ANNOY_CURVE}.magnitude.curve.coefficients", "value": "78.9270, -3.1162, 0.0342",
      "unit": "%", "tier": "verified",
      "source": src(GUSKI, "78.9270 − 3.1162 × Lden + 0.0342 × Lden²",
                    "%HA = 116.4304 − 4.7342 × Lden + 0.0497 × Lden². [verified]",
-                   "Ascending powers of Lden in dB; the full-dataset curve, from which WHO's "
-                   "guideline level was read.")},
+                   "Ascending powers of Lden in dB; the full-dataset curve, GRADE low and tentative, "
+                   "from which WHO's guideline level was read.")},
     {"place": f"{ANNOY_CURVE}.magnitude.curve.range", "value": "40-80", "unit": "dB",
      "tier": "verified",
      "source": src(GUSKI, "5-dB steps from 40 to 80 dB",
