@@ -71,6 +71,15 @@ description: |
   [HEAT cycling, e-bike and air-pollution runs](../../catalog/who-heat-calculator-cycling-ebike-ap-runs-2026.md).
   [open] Where the e-bike cap binds, which no accepted entry reached, and how the tool turns
   concentration and volume into the air-pollution harm.
+  city-engine asked in November 2026 how many walks or commutes a person makes a week. This
+  corpus holds no source that counts them. HEAT's methods give the conversions it uses when a
+  user has no data: 3.0 trips of all modes per person a day, 1.3 km per walking trip, 4.1 km
+  per bicycle trip and 5.3 km/h walking speed, and frequency answers scored at 5.5 days a week
+  for "daily or almost daily" and 2 for "1–3 days per week". [verified] Source:
+  [Kahlmeier et al. 2017](../../catalog/kahlmeier-2017-who-heat-methods.md), §3.7 and Table 6.
+  Those are defaults for turning a survey answer into minutes, not counts of what residents
+  do, so they are not exported as one. How many walks or commutes a week is [open] here, and
+  it is a travel-demand figure, held by a sibling corpus if anywhere. [inference]
 properties:
   model_family: health-impact-assessment
   spatial_scale: city

@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "urban-environment-health",
-  "corpus_commit": "f3704525b2684c6695c83866812aab35d016a16f",
+  "corpus_commit": "3443843a876ea9eb837c144b90f6c5de53b44aaa",
   "produced_by": {
     "kind": "capability",
     "name": "urban-environment-health/.yidam/capabilities/engine-pack.py",
@@ -986,6 +986,79 @@
       ]
     }
   ],
+  "exposures": [
+    {
+      "node": "exposure/road-traffic-noise-lden.yml",
+      "label": "Road traffic noise, Lden",
+      "metric": "Lden",
+      "unit": "dB",
+      "parameters": [
+        {
+          "name": "evening_penalty",
+          "value": 5,
+          "unit": "dB",
+          "tier": "verified",
+          "source": {
+            "node": "exposure/road-traffic-noise-lden.yml",
+            "span": "with a 5 dB penalty",
+            "tier_span": "It is the indicator of WHO's 2018 guideline level for average road traffic noise. [verified]"
+          }
+        },
+        {
+          "name": "night_penalty",
+          "value": 10,
+          "unit": "dB",
+          "tier": "verified",
+          "source": {
+            "node": "exposure/road-traffic-noise-lden.yml",
+            "span": "added to the evening and 10 dB to the night",
+            "tier_span": "It is the indicator of WHO's 2018 guideline level for average road traffic noise. [verified]"
+          }
+        }
+      ],
+      "periods": [
+        {
+          "name": "day",
+          "start": "07:00",
+          "end": "19:00",
+          "movable": true,
+          "tier": "verified",
+          "source": {
+            "node": "exposure/road-traffic-noise-lden.yml",
+            "span": "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time.",
+            "tier_span": "without the reflection from the façade itself. [verified]",
+            "note": "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+          }
+        },
+        {
+          "name": "evening",
+          "start": "19:00",
+          "end": "23:00",
+          "movable": true,
+          "tier": "verified",
+          "source": {
+            "node": "exposure/road-traffic-noise-lden.yml",
+            "span": "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time.",
+            "tier_span": "without the reflection from the façade itself. [verified]",
+            "note": "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+          }
+        },
+        {
+          "name": "night",
+          "start": "23:00",
+          "end": "07:00",
+          "movable": true,
+          "tier": "verified",
+          "source": {
+            "node": "exposure/road-traffic-noise-lden.yml",
+            "span": "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time.",
+            "tier_span": "without the reflection from the façade itself. [verified]",
+            "note": "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
+          }
+        }
+      ]
+    }
+  ],
   "effects": [
     {
       "id": "walking-lowers-all-cause-mortality",
@@ -1035,7 +1108,18 @@
         "value": 0.05,
         "unit": "1",
         "relative": true,
-        "basis": "per 10 dB Lden above a threshold suggested at 54 dB; none below about 55 dB (Pyko et al. 2023)"
+        "basis": "per 10 dB Lden above a threshold suggested at 54 dB; none below about 55 dB (Pyko et al. 2023)",
+        "threshold": {
+          "value": 54,
+          "unit": "dB",
+          "tier": "verified",
+          "source": {
+            "node": "exposure-pathway/road-noise-ischaemic-heart-disease.yml",
+            "span": "The curve suggests a threshold at 54 dB,",
+            "tier_span": "with 1.05 (1.02–1.08) per 10 dB above it. [verified]",
+            "note": "Suggested by the curve, not estimated as a parameter; the effect's basis also says none below about 55 dB."
+          }
+        }
       },
       "tier": "inference",
       "source": {

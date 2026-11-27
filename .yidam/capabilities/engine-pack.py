@@ -263,10 +263,9 @@ EFFECTS = [
                    "exported.")},
 ]
 
-# Figures city-engine asked for (2026-11-10) that pack_format 1 has no place for. They are
-# curated and span-checked like the rest, and written to the omissions file under
-# `awaiting_format`, each with the place .yidam/decisions/engine-pack.yml proposes for it, so
-# that emitting them once the schema accepts them is a move and not a new reading.
+# The Lden indicator's own figures, which city-engine asked for (2026-11-10) and its schema
+# then gave a place: the penalties are parameters of the indicator, not of any model, and the
+# periods are the hours it is taken over. Every span is checked like the rest.
 LDEN = "exposure/road-traffic-noise-lden.yml"
 LDEN_WHO = src(LDEN, "with a 5 dB penalty",
                "It is the indicator of WHO's 2018 guideline level for average road traffic noise. "
@@ -275,28 +274,60 @@ LDEN_ANNEX = src(LDEN, "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 0
                  "without the reflection from the façade itself. [verified]",
                  "The act's default; a Member State chooses when the day starts and may shorten "
                  "the evening by one or two hours, lengthening the day or night to match.")
-AWAITING = [
-    {"place": f"exposures[{LDEN}].parameters.evening_penalty", "value": 5, "unit": "dB",
-     "tier": "verified",
-     "source": LDEN_WHO},
-    {"place": f"exposures[{LDEN}].parameters.night_penalty", "value": 10, "unit": "dB",
-     "tier": "verified",
-     "source": src(LDEN, "added to the evening and 10 dB to the night",
-                   LDEN_WHO["tier_span"])},
-    {"place": f"exposures[{LDEN}].periods.day", "value": "07:00-19:00", "unit": "local time",
-     "tier": "verified", "source": LDEN_ANNEX},
-    {"place": f"exposures[{LDEN}].periods.evening", "value": "19:00-23:00", "unit": "local time",
-     "tier": "verified", "source": LDEN_ANNEX},
-    {"place": f"exposures[{LDEN}].periods.night", "value": "23:00-07:00", "unit": "local time",
-     "tier": "verified", "source": LDEN_ANNEX},
-    {"place": "effects[road-noise-raises-ihd-incidence].magnitude.threshold", "value": 54,
-     "unit": "dB", "tier": "verified",
-     "source": src(NOISE, "The curve suggests a threshold at 54 dB,",
-                   "with 1.05 (1.02–1.08) per 10 dB above it. [verified]",
-                   "Suggested by the curve, not estimated as a parameter; the effect's basis "
-                   "also says none below about 55 dB.")},
+EXPOSURES = [
+    {"node": LDEN, "label": "Road traffic noise, Lden", "metric": "Lden", "unit": "dB",
+     "parameters": [
+         {"name": "evening_penalty", "value": 5, "unit": "dB", "tier": "verified",
+          "source": LDEN_WHO},
+         {"name": "night_penalty", "value": 10, "unit": "dB", "tier": "verified",
+          "source": src(LDEN, "added to the evening and 10 dB to the night",
+                        LDEN_WHO["tier_span"])}],
+     "periods": [
+         {"name": name, "start": a, "end": b, "movable": True, "tier": "verified",
+          "source": LDEN_ANNEX}
+         for name, a, b in (("day", "07:00", "19:00"), ("evening", "19:00", "23:00"),
+                            ("night", "23:00", "07:00"))]},
 ]
+for e in EFFECTS:
+    if e["id"] == "road-noise-raises-ihd-incidence":
+        e["magnitude"]["threshold"] = {
+            "value": 54, "unit": "dB", "tier": "verified",
+            "source": src(NOISE, "The curve suggests a threshold at 54 dB,",
+                          "with 1.05 (1.02–1.08) per 10 dB above it. [verified]",
+                          "Suggested by the curve, not estimated as a parameter; the effect's "
+                          "basis also says none below about 55 dB.")}
 
+# Figures curated for a shape pack_format 1 has no place for. They are span-checked like the
+# rest, and written to the omissions file under `awaiting_format`, each with the place
+# .yidam/decisions/engine-pack.yml proposes for it, so that emitting them once the schema
+# accepts them is a move and not a new reading. The annoyance relation is proposed as two
+# effects because Guski et al. 2017 give an odds ratio and a curve from different analyses.
+ANNOY = "exposure-pathway/road-noise-high-annoyance.yml"
+GUSKI = "dose-response/guski-2017-road-noise-annoyance.yml"
+ANNOY_OR = "effects[road-noise-raises-high-annoyance-odds]"
+ANNOY_CURVE = "effects[road-noise-high-annoyance-share]"
+AWAITING = [
+    {"place": f"{ANNOY_OR}.magnitude.kind", "value": "odds-ratio", "unit": "", "tier": "inference",
+     "source": src(ANNOY, "an odds ratio of 3.033 per 10 dB Lden",
+                   "rises with road traffic noise. [inference]",
+                   "The pathway's causal reading is [inference]; the ratio itself is verified on "
+                   "the dose-response node. Value is the ratio, not ratio − 1.")},
+    {"place": f"{ANNOY_OR}.magnitude.value", "value": 3.033, "unit": "1", "tier": "verified",
+     "source": src(GUSKI, "3.033", "fields here hold that modelled odds ratio. [verified]",
+                   "Per 10 dB Lden, from the logistic slopes of 19 studies, GRADE high; the review's "
+                   "funnel plots point to an overestimate.")},
+    {"place": f"{ANNOY_CURVE}.magnitude.curve.coefficients", "value": "78.9270, -3.1162, 0.0342",
+     "unit": "%", "tier": "verified",
+     "source": src(GUSKI, "78.9270 − 3.1162 × Lden + 0.0342 × Lden²",
+                   "%HA = 116.4304 − 4.7342 × Lden + 0.0497 × Lden². [verified]",
+                   "Ascending powers of Lden in dB; the full-dataset curve, GRADE low and tentative, "
+                   "from which WHO's guideline level was read.")},
+    {"place": f"{ANNOY_CURVE}.magnitude.curve.range", "value": "40-80", "unit": "dB",
+     "tier": "verified",
+     "source": src(GUSKI, "5-dB steps from 40 to 80 dB",
+                   "The review calls both curves tentative and prefers neither. [verified]",
+                   "No curve is given outside this range; below 40 dB the corpus holds [open].")},
+]
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -390,6 +421,14 @@ def cited(pack):
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
     for e in pack["effects"]:
         yield f"effect/{e['id']}", e["source"], e["tier"]
+        if "threshold" in e.get("magnitude", {}):
+            th = e["magnitude"]["threshold"]
+            yield f"effect/{e['id']}/threshold", th["source"], th["tier"]
+    for x in pack.get("exposures", []):
+        for p in x["parameters"]:
+            yield from cited_param(f"{x['node']}/{p['name']}", p)
+        for q in x["periods"]:
+            yield f"{x['node']}/period/{q['name']}", q["source"], q["tier"]
     for f in pack["fixtures"]:
         t = f["target"]
         yield f"fixture/{f['id']}/target", t["source"], t["tier"]
@@ -692,6 +731,7 @@ def check(pack, graph):
         named |= {e["cause"], e["mechanism"], e["measure"], e["source"]["node"]}
     for f in pack["fixtures"]:
         named |= {f["finding"], f["model"]}
+    named |= {x["node"] for x in pack.get("exposures", [])}
     problems += [f"{n}: not a node in the input tree" for n in sorted(named) if n not in graph]
     sets = {m["node"]: {s["id"] for s in m["parameter_sets"]} for m in pack["models"]}
     scenarios = {s["id"] for s in pack["scenarios"]}
@@ -759,6 +799,7 @@ def main():
         },
         "models": models(graph, sets, omitted),
         "source_terms": source_terms(graph, sets, omitted),
+        "exposures": EXPOSURES,
         "effects": EFFECTS,
         "scenarios": SCENARIOS,
         "fixtures": FIXTURES,
@@ -794,6 +835,7 @@ def main():
         f"  scenarios: {len(pack['scenarios'])}",
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
+        f"  exposures: {len(pack['exposures'])}",
         "models:",
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"

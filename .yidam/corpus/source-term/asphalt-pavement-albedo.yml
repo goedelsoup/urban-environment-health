@@ -55,6 +55,14 @@ description: |
   No relation from albedo to air temperature is held: no coefficient in °C per unit of albedo,
   and no model that takes a pavement's albedo and returns a canopy-layer air temperature. The
   attribution above is of surface temperature, and its albedo term is the whole city's. [inference]
+  city-engine asked in November 2026 for two things this term does not give: the albedo of
+  what a reconstruction lays down, and how albedo changes with age at more than one site. No
+  source held here gives either. Roesler and Sen's ageing course is from one site, and its
+  surface is typed only as asphalt. Pomerantz's Figure 1 plots several East Bay pavements by
+  age but fits no course and prints no values by year. The EPA's 20% after seven years cites
+  Tran et al. 2008, which is not read here. Both are [open]. The leads are Tran et al. 2008
+  and a reading of the figure's points, and a site's own surface specification would say what
+  is laid.
   This term converts a surface into a radiative forcing. The
   surface itself, as an extent of a city, is not held here. [open] Who owns land cover (tree canopy and surface
   materials as extents) is held open across three corpora: this one, land-use-activity, and
