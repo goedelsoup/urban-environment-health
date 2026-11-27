@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: ab1df59f8dca2ebd73dc3be9c56621aff3a4a1e9f34d3fb73b8cc6994bb68dbb
+input_state: 351083ac2422640db9924ab66b3903555d943b8b7456cb0e15e46f6a06bfa9b8
 input:
-  commit: f3704525b2684c6695c83866812aab35d016a16f
-  manifest_sha256: 3ede72b0946a694db1814f25d2de123a6c9798aafa821fa0f7db3a7e312a2c61
+  commit: c8370d7890967743c0b8bd12e8341a11ef98ac9b
+  manifest_sha256: 3878cbe2fd299f2e57e6fd25e5fa6c5f63f42c0ef123eeba9f7b4525d5adf7a6
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -19,6 +19,8 @@ input:
   - .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
   - .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
   - .yidam/corpus/exposure-pathway/urban-heat-mortality.yml
+  - .yidam/corpus/exposure-pathway/road-noise-high-annoyance.yml
+  - .yidam/corpus/dose-response/guski-2017-road-noise-annoyance.yml
   - .yidam/corpus/exposure/walking-met-hours.yml
   - .yidam/corpus/exposure/pm25-annual-mean.yml
   - .yidam/corpus/exposure/road-traffic-noise-lden.yml
@@ -28,7 +30,11 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c5c85441536f20f39cbfe3bdb5350ebbaf2460aa8fb7c69a5a29db37d17507b3
+    sha256: c864a7e3717d937387d68e7bf7d675b7acba02e6ffda15140069a80d7188a49d
+  - path: .yidam/corpus/dose-response/guski-2017-road-noise-annoyance.yml
+    sha256: 34058d6c34ce4f51681f9d292f13b194048868cb86a6775da36fb5583a21e39f
+  - path: .yidam/corpus/exposure-pathway/road-noise-high-annoyance.yml
+    sha256: e65beb041c0c6eecfbc969167e666b895032eb6a0f98480e0f827c66a2e1deab
   - path: .yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml
     sha256: c928ce2d62528c5ddbd80f1024c7050ba6a6eeecd0b43bbb9072075eb9f97ce4
   - path: .yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml
@@ -58,7 +64,7 @@ input:
   - path: .yidam/corpus/model/who-airq-plus.yml
     sha256: 504bcca67f24fbe1b25cbb33ac6db9a5bd949d10ce48620c1dfd57282f6c4b56
   - path: .yidam/corpus/model/who-heat.yml
-    sha256: b172a869575b6332643c686fe50028bd4c02dcfd755d3bf662d12b2124265add
+    sha256: 3d441f44a11b599faf4a42229b6921d0e7328428d9091afedd086e565d0723cd
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: cb15ac007609c8600e538b0356ab03b480a4c7cf6e44ea6d2b1c3567b81b3614
   - path: .yidam/corpus/parameter/README.md
@@ -208,17 +214,17 @@ input:
   - path: .yidam/corpus/source-term/README.md
     sha256: 4ae63f6eef168369d1f0728c835d5d6040f5dc4abf0777dc29b2c0e9fe0860bc
   - path: .yidam/corpus/source-term/asphalt-pavement-albedo.yml
-    sha256: 5fdc8fc54c026e50b10c71c13813e852403a05189c61c952ebfff23ef5f55467
+    sha256: d15496931c532e2f37f8dc58f28f3156c72eae669d62163169d6bdfcb6926c30
   - path: .yidam/corpus/source-term/cnossos-rolling-noise.yml
     sha256: b92f969aa655c3be10acae98b7e388e69ad548b1e0d2f1e601c89e5808a6d6d7
   - path: .yidam/corpus/source-term/road-vehicle-non-exhaust-pm25.yml
     sha256: 26b21d3e86b6b8c06f3ed33dd74e1b7e7a3d4c3b4e87be560e255e0f0d434925
-  resolved_graph_sha256: 2c5b232799f9df9bab4f2d6e29de13aa2458df3db938f2e3653909911edfc09e
+  resolved_graph_sha256: b71c54e8c6e1e58ce50c7926d1882d1c8f61b6cd54b9b6fa7e9d060ef5694afc
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: fe48f18b7ec4a03ebe072e6b5c267f292cb39bb6c8d0beaf8945505461ba0db7
+  sha256: 6b8de572d82ed7316f768a78d4204f623ecab26479ec805271a24050cd656822
 - path: .yidam/computed/engine-pack.json
-  sha256: f5d2f33470632c0efa76f00dbf5c2e0588d7808fceb25774fc60506b7e6ad0e1
+  sha256: 87027cb2d17477a9a2115489ac9042ea00143b70667a9dbc6356416966a1fe37

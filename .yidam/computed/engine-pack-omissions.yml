@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: f3704525b2684c6695c83866812aab35d016a16f
+input_commit: c8370d7890967743c0b8bd12e8341a11ef98ac9b
 exported:
   models: 2
   source_terms: 3
@@ -9,6 +9,7 @@ exported:
   scenarios: 1
   fixtures: 1
   effects: 4
+  exposures: 1
 models:
   - model: model/who-airq-plus.yml
     sets: [who-europe-2020]
@@ -29,43 +30,31 @@ omitted_parameters:
   - node: parameter/who-heat-trip-distance-cycling.yml
     reason: "unit 'km/trip' has no engine unit"
 awaiting_format:
-  - place: "exposures[exposure/road-traffic-noise-lden.yml].parameters.evening_penalty"
-    value: 5
+  - place: "effects[road-noise-raises-high-annoyance-odds].magnitude.kind"
+    value: "odds-ratio"
+    unit: ""
+    tier: inference
+    node: exposure-pathway/road-noise-high-annoyance.yml
+    span: "an odds ratio of 3.033 per 10 dB Lden"
+    note: "The pathway's causal reading is [inference]; the ratio itself is verified on the dose-response node. Value is the ratio, not ratio − 1."
+  - place: "effects[road-noise-raises-high-annoyance-odds].magnitude.value"
+    value: 3.033
+    unit: "1"
+    tier: verified
+    node: dose-response/guski-2017-road-noise-annoyance.yml
+    span: "3.033"
+    note: "Per 10 dB Lden, GRADE low; the review's funnel plots point to overestimation."
+  - place: "effects[road-noise-high-annoyance-share].magnitude.curve.coefficients"
+    value: "78.9270, -3.1162, 0.0342"
+    unit: "%"
+    tier: verified
+    node: dose-response/guski-2017-road-noise-annoyance.yml
+    span: "78.9270 − 3.1162 × Lden + 0.0342 × Lden²"
+    note: "Ascending powers of Lden in dB; the full-dataset curve, from which WHO's guideline level was read."
+  - place: "effects[road-noise-high-annoyance-share].magnitude.curve.range"
+    value: "40-80"
     unit: "dB"
     tier: verified
-    node: exposure/road-traffic-noise-lden.yml
-    span: "with a 5 dB penalty"
-  - place: "exposures[exposure/road-traffic-noise-lden.yml].parameters.night_penalty"
-    value: 10
-    unit: "dB"
-    tier: verified
-    node: exposure/road-traffic-noise-lden.yml
-    span: "added to the evening and 10 dB to the night"
-  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.day"
-    value: "07:00-19:00"
-    unit: "local time"
-    tier: verified
-    node: exposure/road-traffic-noise-lden.yml
-    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
-    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
-  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.evening"
-    value: "19:00-23:00"
-    unit: "local time"
-    tier: verified
-    node: exposure/road-traffic-noise-lden.yml
-    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
-    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
-  - place: "exposures[exposure/road-traffic-noise-lden.yml].periods.night"
-    value: "23:00-07:00"
-    unit: "local time"
-    tier: verified
-    node: exposure/road-traffic-noise-lden.yml
-    span: "by default 07.00 to 19.00, 19.00 to 23.00 and 23.00 to 07.00 local time."
-    note: "The act's default; a Member State chooses when the day starts and may shorten the evening by one or two hours, lengthening the day or night to match."
-  - place: "effects[road-noise-raises-ihd-incidence].magnitude.threshold"
-    value: 54
-    unit: "dB"
-    tier: verified
-    node: exposure-pathway/road-noise-ischaemic-heart-disease.yml
-    span: "The curve suggests a threshold at 54 dB,"
-    note: "Suggested by the curve, not estimated as a parameter; the effect's basis also says none below about 55 dB."
+    node: dose-response/guski-2017-road-noise-annoyance.yml
+    span: "5-dB steps from 40 to 80 dB"
+    note: "No curve is given outside this range; below 40 dB the corpus holds [open]."
