@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 351083ac2422640db9924ab66b3903555d943b8b7456cb0e15e46f6a06bfa9b8
+input_state: 018ec651776c227e8440be0b7b119d47ada0e6ce78dfd5e7da42478b817b612f
 input:
-  commit: c8370d7890967743c0b8bd12e8341a11ef98ac9b
+  commit: 3443843a876ea9eb837c144b90f6c5de53b44aaa
   manifest_sha256: 3878cbe2fd299f2e57e6fd25e5fa6c5f63f42c0ef123eeba9f7b4525d5adf7a6
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -30,7 +30,7 @@ input:
   - .yidam/corpus/health-outcome/ischaemic-heart-disease-incidence.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c864a7e3717d937387d68e7bf7d675b7acba02e6ffda15140069a80d7188a49d
+    sha256: 376f170bf051377c92e95ab826f626682788fd83cedfdb8c48aa917c6b254a59
   - path: .yidam/corpus/dose-response/guski-2017-road-noise-annoyance.yml
     sha256: 34058d6c34ce4f51681f9d292f13b194048868cb86a6775da36fb5583a21e39f
   - path: .yidam/corpus/exposure-pathway/road-noise-high-annoyance.yml
@@ -225,6 +225,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 6b8de572d82ed7316f768a78d4204f623ecab26479ec805271a24050cd656822
+  sha256: 1b2464311fa72ac9e184bb0a4089c360bf58166044219360defd5bd456d183aa
 - path: .yidam/computed/engine-pack.json
-  sha256: 87027cb2d17477a9a2115489ac9042ea00143b70667a9dbc6356416966a1fe37
+  sha256: 2f1f61bf7f87f6bc00d2e748a14d6a48210e335f9d1fdf655c2ffa51bdd0f655

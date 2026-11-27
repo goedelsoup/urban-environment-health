@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: c8370d7890967743c0b8bd12e8341a11ef98ac9b
+input_commit: 3443843a876ea9eb837c144b90f6c5de53b44aaa
 exported:
   models: 2
   source_terms: 3
@@ -43,14 +43,14 @@ awaiting_format:
     tier: verified
     node: dose-response/guski-2017-road-noise-annoyance.yml
     span: "3.033"
-    note: "Per 10 dB Lden, GRADE low; the review's funnel plots point to overestimation."
+    note: "Per 10 dB Lden, from the logistic slopes of 19 studies, GRADE high; the review's funnel plots point to an overestimate."
   - place: "effects[road-noise-high-annoyance-share].magnitude.curve.coefficients"
     value: "78.9270, -3.1162, 0.0342"
     unit: "%"
     tier: verified
     node: dose-response/guski-2017-road-noise-annoyance.yml
     span: "78.9270 − 3.1162 × Lden + 0.0342 × Lden²"
-    note: "Ascending powers of Lden in dB; the full-dataset curve, from which WHO's guideline level was read."
+    note: "Ascending powers of Lden in dB; the full-dataset curve, GRADE low and tentative, from which WHO's guideline level was read."
   - place: "effects[road-noise-high-annoyance-share].magnitude.curve.range"
     value: "40-80"
     unit: "dB"
