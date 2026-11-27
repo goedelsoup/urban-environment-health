@@ -1,0 +1,55 @@
+class: exposure-pathway
+label: Road traffic noise and high annoyance
+description: |
+  Tyre–road contact and propulsion emit sound, and that sound raises the noise level at the
+  dwelling's façade. The share of residents who report being highly annoyed at home over the
+  past year rises with road traffic noise. [inference] The review behind WHO's 2018 guidelines
+  sizes it as an odds ratio of 3.033 per 10 dB Lden (2.592–3.549), from the logistic slopes of
+  19 studies, GRADE high, and as a tentative quadratic curve of the share highly annoyed over
+  40–80 dB, from 25 studies, GRADE low. Both funnel plots point to an overestimate. [verified]
+  Source: [Guski et al. 2017](../../catalog/guski-2017-who-noise-annoyance-review.md), §3.2.
+  The two are separate analyses of the same studies, so they are two ways to size the pathway
+  and not one figure and its curve. The odds ratio moves a share a place already has; the
+  curve gives a share from the level alone. [inference]
+  Annoyance is reported by the person on a scale with a cut-off, so the share depends on the
+  question and the cut-off as well as the noise. It is a change in wellbeing, not a diagnosis,
+  and this pathway carries no claim about disease. [inference]
+  city-engine asked in November 2026 whether this corpus would export the relation given its
+  low grade and the funnel-plot warning. It would. The grade and the warning go with each figure
+  in the pack, and the causal reading is held at [inference], like every other pathway's. What
+  shape the engine would need to carry it is proposed in
+  `.yidam/decisions/engine-pack.yml`, and until the engine adopts a shape the figures wait
+  under `awaiting_format`. [inference] Which curve is exported, and what holds outside 40–80
+  dB, is on the [dose-response](../dose-response/guski-2017-road-noise-annoyance.yml).
+properties:
+  chain: |
+    Traffic flow and speed (traffic-design) → rolling and propulsion sound power per vehicle
+    → propagation to the façade Lden → share of residents highly annoyed at home. [inference]
+  medium: noise
+  direction_of_effect: harm
+  effect:
+    - measure: high-noise-annoyance
+      sign: increases
+      magnitude: 3.033
+      unit: odds ratio per 10 dB Lden
+      horizon: long-run
+      claim_tag: verified
+      source: guski-2017-who-noise-annoyance-review
+  standing: inference
+links:
+  - target: ../source-term/cnossos-rolling-noise.yml
+    relationship: originates-in
+    claim_tag: inference
+  - target: ../exposure/road-traffic-noise-lden.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../health-outcome/high-noise-annoyance.yml
+    relationship: leads-to
+    claim_tag: inference
+  - target: ../dose-response/guski-2017-road-noise-annoyance.yml
+    relationship: quantified-by
+    claim_tag: inference
+  - target: ../../catalog/guski-2017-who-noise-annoyance-review.md
+    relationship: cites
+  - target: ../exposure-pathway.ont.yml
+    relationship: instance-of

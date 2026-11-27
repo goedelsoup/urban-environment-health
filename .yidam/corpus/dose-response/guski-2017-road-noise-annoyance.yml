@@ -18,6 +18,23 @@ description: |
   the second curve reaches 10% only at 58.9 dB. So the guideline was read from the
   full-dataset curve. [inference] That curve has its minimum near 45.6 dB, at about 7.9%, so
   it does not fall to zero and cannot attribute annoyance below about 50 dB. [inference]
+  The review computes %HA in 5-dB steps from 40 to 80 dB, each study only within the range of
+  levels it observed, and gives no curve outside that range. The HYENA and Hong Kong values at
+  40 dB were dropped because their equations may raise %HA below 45 dB. That leaves the five
+  Alpine studies as the only ones with %HA at 40 dB, which is why 40 dB reads somewhat higher
+  than 45 dB. Alpine valleys carry sound like an amphitheatre, and three of the five used a
+  looser 60% cut-off; the ten Asian studies, from air-conditioned homes, report less
+  annoyance. The review calls both curves tentative and prefers neither. [verified] Source:
+  [Guski et al. 2017](../../catalog/guski-2017-who-noise-annoyance-review.md), §3.2.1.
+  So the curve is defined over 40–80 dB only. Its rise from the minimum near 45.6 dB down to
+  40 dB comes from which studies are left at 40 dB, not from the dose. [inference] What share is
+  highly annoyed below 40 dB is [open]: the review says nothing there, and holding the curve at
+  its 40 dB value or setting it to zero is an assumption made by whoever applies it.
+  Asked by city-engine in November 2026 which curve it would export, this corpus names the
+  full-dataset curve. WHO's guideline level was read from it, and the
+  [guideline](../guideline/who-eng-2018-road-noise-lden.yml) is derived from this node. The
+  second curve stays on this node as the review's sensitivity analysis and is not exported.
+  [inference]
 properties:
   functional_form: log-linear
   relative_risk: 3.033

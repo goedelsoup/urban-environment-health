@@ -26,7 +26,7 @@ Sorted by: kind, then alphabetically.
 | [chen-hoek-2020-pm25-natural-mortality.yml](dose-response/chen-hoek-2020-pm25-natural-mortality.yml) | dose-response | Chen & Hoek 2020 — long-term PM2.5 and natural-cause mortality | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 45 |
 | [etc-he-2023-road-noise-ihd.yml](dose-response/etc-he-2023-road-noise-ihd.yml) | dose-response | Umbrella+ 2023 — road traffic noise and ischaemic heart disease incidence | 7 | 5v / 4i / 0o | 0v / 3i / 0o | 68 |
 | [gasparrini-2015-temperature-mortality.yml](dose-response/gasparrini-2015-temperature-mortality.yml) | dose-response | Gasparrini 2015 — daily mean temperature and all-cause mortality | 8 | 8v / 4i / 1o | 1v / 1i / 0o | 68 |
-| [guski-2017-road-noise-annoyance.yml](dose-response/guski-2017-road-noise-annoyance.yml) | dose-response | Guski 2017 — road traffic noise and high annoyance | 4 | 4v / 2i / 0o | 0v / 2i / 0o | 44 |
+| [guski-2017-road-noise-annoyance.yml](dose-response/guski-2017-road-noise-annoyance.yml) | dose-response | Guski 2017 — road traffic noise and high annoyance | 4 | 5v / 4i / 1o | 0v / 2i / 0o | 61 |
 | [kelly-2014-walking-all-cause-mortality.yml](dose-response/kelly-2014-walking-all-cause-mortality.yml) | dose-response | Kelly et al. 2014 — walking and all-cause mortality | 5 | 4v / 0i / 0o | 0v / 2i / 0o | 41 |
 | [masselot-2023-temperature-mortality-europe.yml](dose-response/masselot-2023-temperature-mortality-europe.yml) | dose-response | Masselot 2023 — daily mean temperature and mortality by age, 854 European cities | 8 | 8v / 3i / 1o | 1v / 1i / 0o | 75 |
 | [ukhsa-2025-road-noise-heart-disease.yml](dose-response/ukhsa-2025-road-noise-heart-disease.yml) | dose-response | UKHSA 2025 — road traffic noise and heart disease incidence | 5 | 5v / 4i / 1o | 1v / 1i / 0o | 62 |
@@ -35,6 +35,7 @@ Sorted by: kind, then alphabetically.
 | [pm25-annual-mean.yml](exposure/pm25-annual-mean.yml) | exposure | PM2.5 annual mean concentration | 9 | 6v / 6i / 1o | 0v / 1i / 0o | 76 |
 | [road-traffic-noise-lden.yml](exposure/road-traffic-noise-lden.yml) | exposure | Road traffic noise, Lden | 6 | 3v / 4i / 1o | 0v / 2i / 0o | 51 |
 | [walking-met-hours.yml](exposure/walking-met-hours.yml) | exposure | Walking, MET-hours per week | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [road-noise-high-annoyance.yml](exposure-pathway/road-noise-high-annoyance.yml) | exposure-pathway | Road traffic noise and high annoyance | 6 | 1v / 6i / 0o | 0v / 4i / 0o | 55 |
 | [road-noise-ischaemic-heart-disease.yml](exposure-pathway/road-noise-ischaemic-heart-disease.yml) | exposure-pathway | Road traffic noise and ischaemic heart disease | 26 | 20v / 23i / 2o | 0v / 6i / 0o | 276 |
 | [traffic-pm25-mortality.yml](exposure-pathway/traffic-pm25-mortality.yml) | exposure-pathway | Traffic PM2.5 and natural-cause mortality | 18 | 14v / 15i / 2o | 0v / 4i / 0o | 192 |
 | [urban-heat-mortality.yml](exposure-pathway/urban-heat-mortality.yml) | exposure-pathway | Urban heat and all-cause mortality | 13 | 11v / 13i / 3o | 0v / 5i / 0o | 158 |
@@ -51,7 +52,7 @@ Sorted by: kind, then alphabetically.
 | [natural-cause-mortality.yml](health-outcome/natural-cause-mortality.yml) | health-outcome | Natural-cause mortality | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 26 |
 | [european-union.yml](jurisdiction/european-union.yml) | jurisdiction | European Union | 4 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [who-airq-plus.yml](model/who-airq-plus.yml) | model | WHO AirQ+ | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 54 |
-| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 14v / 3i / 1o | 2v / 1i / 0o | 111 |
+| [who-heat.yml](model/who-heat.yml) | model | WHO HEAT — Health Economic Assessment Tool for walking and cycling | 11 | 15v / 4i / 2o | 2v / 1i / 0o | 120 |
 | [asphalt-pavement-albedo-aging-a.yml](parameter/asphalt-pavement-albedo-aging-a.yml) | parameter | Asphalt aging albedo model, weathering coefficient (A) | 3 | 1v / 1i / 0o | — | 23 |
 | [asphalt-pavement-albedo-aging-alpha-0.yml](parameter/asphalt-pavement-albedo-aging-alpha-0.yml) | parameter | Asphalt aging albedo model, at-construction albedo (α0) | 3 | 1v / 1i / 0o | — | 23 |
 | [asphalt-pavement-albedo-aging-b.yml](parameter/asphalt-pavement-albedo-aging-b.yml) | parameter | Asphalt aging albedo model, weathering exponent (B) | 3 | 1v / 1i / 0o | — | 23 |
@@ -123,7 +124,7 @@ Sorted by: kind, then alphabetically.
 | [who-heat-trip-distance-cycling.yml](parameter/who-heat-trip-distance-cycling.yml) | parameter | WHO HEAT default distance per bicycle trip | 4 | 2v / 1i / 0o | — | 27 |
 | [who-heat-walking-speed.yml](parameter/who-heat-walking-speed.yml) | parameter | WHO HEAT walking reference speed | 4 | 3v / 1i / 0o | — | 32 |
 | [adults-30-plus-eu.yml](population/adults-30-plus-eu.yml) | population | Adults aged 30 and over, EU | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 6 | 9v / 9i / 2o | 0v / 1i / 0o | 83 |
+| [asphalt-pavement-albedo.yml](source-term/asphalt-pavement-albedo.yml) | source-term | Asphalt pavement albedo | 6 | 9v / 9i / 3o | 0v / 1i / 0o | 91 |
 | [cnossos-rolling-noise.yml](source-term/cnossos-rolling-noise.yml) | source-term | CNOSSOS-EU rolling noise emission | 4 | 5v / 6i / 0o | 1v / 0i / 0o | 57 |
 | [road-vehicle-non-exhaust-pm25.yml](source-term/road-vehicle-non-exhaust-pm25.yml) | source-term | Road vehicle non-exhaust PM2.5 — tyre, brake and road-surface wear | 4 | 7v / 8i / 0o | 0v / 1i / 0o | 78 |
 <!-- /REGEN -->
