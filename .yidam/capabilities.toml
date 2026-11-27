@@ -90,6 +90,8 @@ reads  = [
   ".yidam/corpus/exposure-pathway/traffic-pm25-mortality.yml",
   ".yidam/corpus/exposure-pathway/road-noise-ischaemic-heart-disease.yml",
   ".yidam/corpus/exposure-pathway/urban-heat-mortality.yml",
+  ".yidam/corpus/exposure-pathway/road-noise-high-annoyance.yml",
+  ".yidam/corpus/dose-response/guski-2017-road-noise-annoyance.yml",
   ".yidam/corpus/exposure/walking-met-hours.yml",
   ".yidam/corpus/exposure/pm25-annual-mean.yml",
   ".yidam/corpus/exposure/road-traffic-noise-lden.yml",
