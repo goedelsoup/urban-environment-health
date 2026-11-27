@@ -139,6 +139,35 @@ decision: |
       the noise, PM2.5 and heat findings are not outputs of HEAT or AirQ+, and AirQ+'s manual
       example outputs are not on any node.
 
+  city-engine's schema has since taken both places proposed below: a top-level `exposures`
+  array and `magnitude.threshold`, with a `tier` on each period. So the six Lden figures now go
+  out in the pack and no longer wait. One exposure goes out, road-traffic-noise-lden, with
+  evening_penalty 5 dB and night_penalty 10 dB (WHO 2018) and day 07:00–19:00, evening
+  19:00–23:00 and night 23:00–07:00, each movable (Annex I). The noise effect carries a 54 dB
+  threshold, verified in the noise pathway. The spans are unchanged, and the check now walks
+  them as it walks the rest of the pack. Models, source terms, sets and parameters are as at
+  f370452: 2, 3, 8 and 69.
+  Asked by city-engine in November 2026, and not answerable under pack_format 1: the road
+  noise annoyance relation, which the new road-noise-high-annoyance pathway carries. This
+  corpus would export it. The curve's GRADE low and the review's funnel-plot overestimate go
+  in each figure's note. Like every effect, it is tiered at [inference]. It does not fit
+  today's magnitude, which can only state a relative rise. Guski et al. 2017 give two
+  analyses, so the proposal is two effects and not one with a curve attached:
+    - `road-noise-raises-high-annoyance-odds`: cause the Lden exposure, mechanism the
+      annoyance pathway, measure high-noise-annoyance. `magnitude.kind: odds-ratio`, with
+      `value` 3.033 as the ratio itself and not ratio − 1, per 10 dB Lden, GRADE high;
+    - `road-noise-high-annoyance-share`: the same cause, mechanism and measure, with
+      `magnitude.kind: absolute` and a `magnitude.curve`. The curve is `form: quadratic`
+      with `coefficients` in ascending powers of the argument, here 78.9270, −3.1162 and
+      0.0342. Its argument is Lden in dB and its result %HA in %. It has a `range` of 40–80
+      dB with its own tier and source, and a tier and source of its own. It is the
+      full-dataset curve, GRADE low.
+  `kind` would be optional and default to today's relative rise, so a pack without it stays
+  valid. Outside `range` the corpus says nothing: below 40 dB is [open] on the
+  dose-response, and any clamp or zero is the engine's assumption, not this corpus's claim.
+  Until a shape is adopted, the generator curates those figures, span-checks them and writes
+  them under `awaiting_format`, as it did for the Lden ones. [inference]
+
   Against the corpus at 0fe1303 the run exports 2 models, 3 source terms, 8 parameter sets,
   69 parameters, 4 effects, 1 scenario and 1 fixture, and omits the same 1 parameter. New is
   asphalt's roesler-sen-2016 set: α0 0.1214, A 0.1056 and B 0.0152, each verified in unit 1,
