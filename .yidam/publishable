@@ -1,0 +1,17 @@
+Who may read this corpus: anyone.
+
+It is published to be read at https://tonpa.rigp.ai/goedelsoup/urban-environment-health, and as a bundle that other corpora can install.
+The bundle is attached to a release here when a `v*` tag is pushed.
+
+Why that is acceptable:
+
+- This repository is already public, so publishing shows nothing that was not already readable.
+- It is about what a city's form and traffic do to air, noise, heat and health. The health findings it holds are
+  published results about groups of people, not records of patients. The people it names are the authors of work it cites.
+- The papers and guidelines it studies are not included. What is published is notes on them: figures, page references
+  and short quotations. Some are openly licensed and some are not.
+
+The repository's MIT licence covers what was written here. It does not cover the sources studied. This is research
+notes, not medical advice.
+
+Published copies cannot be recalled.
